@@ -720,8 +720,8 @@
       "image": "rust",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "e73f94f7bef9f34e4963e68f9cc04b8685888c4ea655ae28499fe81680c57d36",
-      "source_url": "https://static.rust-lang.org/dist/rustc-1.100.0-src.tar.gz",
+      "sha256": "fff58ed08276ce0b211c3a3b62483a4cb55b9c5791f19d063f6733c9d6546052",
+      "source_url": "https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -735,7 +735,7 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-140-g1cd7b3e",
+        "homebrew_version": "7.0.17-35-gf6daa52",
         "linkage_files": [
           "bin/cargo",
           "bin/cargo-clippy",
@@ -743,7 +743,7 @@
           "bin/rustc",
           "bin/rustdoc",
           "bin/rustfmt",
-          "lib/librustc_driver-7da1c84cd63b01b9.dylib",
+          "lib/librustc_driver-fd8110a7e4b28ca9.dylib",
           "libexec/rust-analyzer-proc-macro-srv"
         ],
         "runtime_dependencies": [
@@ -805,13 +805,12 @@
             "version": "5.8.4"
           },
           {
-            "bottle_rebuild": 0,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "zstd",
-            "pkg_version": "1.5.7_1",
-            "revision": 1,
-            "version": "1.5.7"
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
           },
           {
             "compatibility_version": 6,
@@ -825,17 +824,17 @@
             "compatibility_version": 2,
             "declared_directly": true,
             "full_name": "llvm",
-            "pkg_version": "23.1.5_1",
-            "revision": 1,
-            "version": "23.1.5"
+            "pkg_version": "23.1.6",
+            "revision": 0,
+            "version": "23.1.6"
           },
           {
-            "compatibility_version": 2,
+            "compatibility_version": 3,
             "declared_directly": true,
             "full_name": "pkgconf",
-            "pkg_version": "3.0.10",
+            "pkg_version": "3.0.11",
             "revision": 0,
-            "version": "3.0.10"
+            "version": "3.0.11"
           },
           {
             "compatibility_version": 1,
@@ -854,9 +853,9 @@
             "version": "3.54.1"
           }
         ],
-        "source_modified_time": 1794262315
+        "source_modified_time": 1795618288
       },
-      "version": "1.100.0"
+      "version": "1.100.1"
     },
     "sqlite": {
       "cellar": ":any",
@@ -1013,7 +1012,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-11-25T14:59:20Z",
+  "generated_at": "2026-11-28T14:30:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
