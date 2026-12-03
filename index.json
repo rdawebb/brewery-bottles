@@ -469,8 +469,8 @@
       "image": "openssl/4",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "52e73be790b871550bff75ac5297bcc6f39af8f351886f3d64c0fefec647a2e0",
-      "source_url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz",
+      "sha256": "76daddd82b401d63568e3d080a53d6e349284f392d9d4e0e40efdebb0b893235",
+      "source_url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -491,7 +491,7 @@
           "lib/pkgconfig/openssl.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-136-g9230f0e",
+        "homebrew_version": "7.0.19-2-g1cb0bdd",
         "linkage_files": [
           "bin/openssl",
           "lib/libcrypto.4.dylib",
@@ -509,9 +509,9 @@
             "version": "2026-11-05"
           }
         ],
-        "source_modified_time": 1792757804
+        "source_modified_time": 1796134114
       },
-      "version": "4.1.0"
+      "version": "4.1.1"
     },
     "pkgconf": {
       "cellar": "/usr/local/Cellar",
@@ -1012,7 +1012,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-11-28T14:30:00Z",
+  "generated_at": "2026-12-03T04:06:17Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
