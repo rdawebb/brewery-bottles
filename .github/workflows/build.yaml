@@ -23,7 +23,7 @@ jobs:
       packages: write
       id-token: write
       attestations: write
-    timeout-minutes: 330 # Under the 6h hard limit
+    timeout-minutes: 345 # Under the 6h hard limit
     env:
       FORMULA: ${{ inputs.formula }} # Via env, never interpolated into a script
       HOMEBREW_NO_INSTALL_FROM_API: 1
@@ -75,8 +75,37 @@ jobs:
             brew install "./deps/$file"
           done 3< deps.txt
 
+      # A keg that builds and passes its tests is saved if a later step fails, and retried using the
+      # already built keg; keyed on the formula file, so any change to the formula builds fresh
+      - name: Key the kept keg
+        id: keg
+        run: echo "key=keg-$FORMULA-$(shasum -a 256 "$(brew formula "$FORMULA")" | cut -c1-16)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: kept
+        with:
+          path: ${{ runner.temp }}/keg
+          key: ${{ steps.keg.outputs.key }}
+
+      - name: Restore the saved keg
+        id: restored
+        if: steps.kept.outputs.cache-hit == 'true'
+        run: |
+          rack=$(brew --cellar "$FORMULA")
+          mkdir -p "$rack"
+          mv "$RUNNER_TEMP/keg/prefix" "$rack/$(cat "$RUNNER_TEMP/keg/version")"
+          # Links it as brew install does, only into opt/ for a keg-only formula; brew passes
+          # no env through, so the name goes in ARGV
+          brew ruby -e 'f = Formula[ARGV.fetch(0)]; k = Keg.new(f.latest_installed_prefix)
+            f.keg_only? ? k.optlink : k.link(overwrite: true)' "$FORMULA"
+          mkdir -p bottle
+          cp "$RUNNER_TEMP/keg/seconds" bottle/
+          # So a failure here counts the original build's time too
+          echo $(( $(date +%s) - $(cat bottle/seconds) )) > "$RUNNER_TEMP/start"
+
       - name: Build
         id: build
+        if: steps.kept.outputs.cache-hit != 'true'
         run: |
           start=$(date +%s)
           echo "$start" > "$RUNNER_TEMP/start"
@@ -89,6 +118,16 @@ jobs:
         run: |
           brew test "$FORMULA"
           brew linkage --test "$FORMULA"
+
+      - name: Keep the keg
+        id: keep
+        if: steps.build.outcome == 'success'
+        run: |
+          keg=$(realpath "$(brew --prefix "$FORMULA")")
+          mkdir -p "$RUNNER_TEMP/keg"
+          cp -cpPR "$keg" "$RUNNER_TEMP/keg/prefix"
+          basename "$keg" > "$RUNNER_TEMP/keg/version"
+          cp bottle/seconds "$RUNNER_TEMP/keg/"
 
       - name: Bottle
         working-directory: bottle
@@ -117,10 +156,29 @@ jobs:
           path: result/
           if-no-files-found: error
 
-      # Only once the build has started: a setup or dependency failure is left without
-      # a result and retried, so not counted towards its skip
+      # A failure after this run's keg passed its tests, so the retry uses the built keg
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: ${{ !success() && steps.keep.outcome == 'success' }}
+        with:
+          path: ${{ runner.temp }}/keg
+          key: ${{ steps.keg.outputs.key }}
+
+      # Save only warns when it fails, so this checks the keg is there before not counting it
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: saved
+        if: ${{ !success() && steps.keep.outcome == 'success' }}
+        with:
+          path: ${{ runner.temp }}/keg
+          key: ${{ steps.keg.outputs.key }}
+          lookup-only: true
+
+      # Only once the build has started: a setup or dependency failure is left without a result
+      # and retried, so not counted towards its skip; one from a restored keg is counted
       - name: Record the failure
-        if: ${{ !success() && steps.build.outcome != 'skipped' }}
+        if: >-
+          ${{ !success()
+          && (steps.build.outcome != 'skipped' || steps.restored.outcome != 'skipped')
+          && steps.saved.outputs.cache-hit != 'true' }}
         env:
           REASON: ${{ job.status == 'cancelled' && 'timeout' || steps.test.outcome == 'failure' && 'test' || 'build' }}
         run: |
