@@ -112,8 +112,8 @@
       "cellar": ":any",
       "image": "libgit2",
       "rebuild": 0,
-      "revision": 2,
-      "sha256": "5d2ab761cc8379b4419bebf2c0e37afa270d4cb163c7e5fc8fad769e3b319af2",
+      "revision": 3,
+      "sha256": "e760356c5c89d537b4af95529c22b2d1dcea11cac2c4cf1f622ca9ae9d55097f",
       "source_url": "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -130,7 +130,7 @@
           "lib/pkgconfig/libgit2.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-138-g097e0b5",
+        "homebrew_version": "7.0.19-22-g9891bdc",
         "linkage_files": [
           "bin/git2",
           "lib/libgit2.1.9.7.dylib"
@@ -141,17 +141,17 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
-            "pkg_version": "2026-11-05",
+            "pkg_version": "2026-12-03",
             "revision": 0,
-            "version": "2026-11-05"
+            "version": "2026-12-03"
           },
           {
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "openssl@4",
-            "pkg_version": "4.1.0",
+            "pkg_version": "4.1.1",
             "revision": 0,
-            "version": "4.1.0"
+            "version": "4.1.1"
           },
           {
             "compatibility_version": 1,
@@ -162,12 +162,12 @@
             "version": "1.11.1"
           },
           {
-            "compatibility_version": 2,
+            "compatibility_version": 3,
             "declared_directly": true,
             "full_name": "llhttp",
-            "pkg_version": "9.4.4",
+            "pkg_version": "9.5.0",
             "revision": 0,
-            "version": "9.4.4"
+            "version": "9.5.0"
           }
         ],
         "source_modified_time": 1786651721
@@ -1011,7 +1011,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-04T05:15:52Z",
+  "generated_at": "2026-12-04T05:23:26Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
