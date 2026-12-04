@@ -228,8 +228,8 @@
       "image": "llhttp",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "4b245611d45756c42dda61f2fc3c51f98c9c0d0e8bd047898e9855051c456cbb",
-      "source_url": "https://github.com/nodejs/llhttp/archive/refs/tags/release/v9.4.4.tar.gz",
+      "sha256": "03a14300548f0d05464ad458c22dac4642fd91d66040716fafac21e9eb5d08cc",
+      "source_url": "https://github.com/nodejs/llhttp/archive/refs/tags/release/v9.5.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -245,14 +245,14 @@
           "lib/pkgconfig/libllhttp.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-138-g097e0b5",
+        "homebrew_version": "7.0.19-22-g9891bdc",
         "linkage_files": [
-          "lib/libllhttp.9.4.4.dylib"
+          "lib/libllhttp.9.5.0.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1794581943
+        "source_modified_time": 1796279759
       },
-      "version": "9.4.4"
+      "version": "9.5.0"
     },
     "llvm": {
       "cellar": ":any",
@@ -1011,7 +1011,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-03T23:04:37Z",
+  "generated_at": "2026-12-04T05:15:52Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
