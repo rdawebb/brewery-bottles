@@ -937,8 +937,8 @@
       "image": "z3",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ae7e883e52307e6f7e63a5af2e85f95d8d13e8fffc6ff6cdeacb9e6e38d96d60",
-      "source_url": "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.1.tar.gz",
+      "sha256": "77ee39e4f8eb8c52de03cfd366e90f7a054589d25346b043dc8147c8d4e1cfd9",
+      "source_url": "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -952,14 +952,14 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-138-g097e0b5",
+        "homebrew_version": "7.0.19-22-g9891bdc",
         "linkage_files": [
-          "lib/libz3.5.4.1.0.dylib"
+          "lib/libz3.5.4.2.0.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1794354107
+        "source_modified_time": 1796329180
       },
-      "version": "5.4.1"
+      "version": "5.4.2"
     },
     "zstd": {
       "cellar": ":any",
@@ -1011,7 +1011,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-04T05:23:26Z",
+  "generated_at": "2026-12-04T05:42:09Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
