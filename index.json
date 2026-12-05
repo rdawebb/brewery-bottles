@@ -902,8 +902,8 @@
       "image": "xz",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ba1ab47e12c59ee1f3093928d4c9fcdd9327f497a7ba914480360f1933a63bfb",
-      "source_url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz",
+      "sha256": "0032536b765f3ce60c8e34d1007a75b1122d2ea1c77d1bbb972951c2e3a1491e",
+      "source_url": "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -919,7 +919,7 @@
           "lib/pkgconfig/liblzma.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-136-g9230f0e",
+        "homebrew_version": "7.0.19-45-gce7857e",
         "linkage_files": [
           "bin/lzmadec",
           "bin/lzmainfo",
@@ -928,9 +928,9 @@
           "lib/liblzma.5.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1788964466
+        "source_modified_time": 1796313477
       },
-      "version": "5.8.4"
+      "version": "5.8.5"
     },
     "z3": {
       "cellar": ":any",
@@ -1011,7 +1011,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-04T05:42:09Z",
+  "generated_at": "2026-12-05T13:22:35Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
