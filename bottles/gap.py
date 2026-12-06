@@ -229,8 +229,9 @@ def find_gap(
 def closure(formulae: dict[str, dict], names: Iterable[str], index: dict) -> set[str]:
     """Return `names` plus everything needed to install them.
 
-    Runtime dependencies are always followed; build dependencies are followed only for
-    unpublished formulae; `uses_from_macos` is left out, as the system provides it.
+    Runtime dependencies are always followed; build and test dependencies are followed only
+    for unpublished formulae, as the build installs both (`--include-test`); `uses_from_macos`
+    is left out, as the system provides it.
 
     Args:
         formulae: homebrew/core's formulae by name.
@@ -251,7 +252,7 @@ def closure(formulae: dict[str, dict], names: Iterable[str], index: dict) -> set
         f = formulae[name]
         todo += f["dependencies"]
         if unpublished(name, formulae, index):
-            todo += f["build_dependencies"]
+            todo += f["build_dependencies"] + f["test_dependencies"]
 
     return seen
 

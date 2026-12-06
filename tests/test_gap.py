@@ -45,6 +45,7 @@ def formula(
         "requirements": [],
         "dependencies": [],
         "build_dependencies": [],
+        "test_dependencies": [],
         "bottle": {"stable": {"files": {t: {} for t in tags}}},
     } | extra
 
@@ -110,6 +111,17 @@ def test_chain_builds_the_leaf_first() -> None:
         "c": formula("c"),
     }
     assert waves(formulae, ["a"], {}, {}) == (["c"], ["a", "b"])
+
+
+def test_test_dependencies_of_unpublished_formulae_are_built() -> None:
+    """Test that a build's test dependency is built first; a poured bottle's isn't needed."""
+    formulae = {
+        "a": formula("a", dependencies=["intel"], test_dependencies=["t"]),
+        "intel": formula("intel", ["sonoma"], test_dependencies=["unneeded"]),
+        "t": formula("t"),
+        "unneeded": formula("unneeded"),
+    }
+    assert waves(formulae, ["a"], {}, {}) == (["t"], ["a"])
 
 
 def test_published_dependencies_dont_block() -> None:
