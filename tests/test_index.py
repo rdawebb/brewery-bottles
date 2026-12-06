@@ -64,15 +64,16 @@ def test_add_replaces_on_bump_and_leaves_other_rows() -> None:
 
 
 def test_failures_count_up_to_the_skip_threshold() -> None:
-    """Test that the first failure is retried; the second skips that version in the gap."""
+    """Test that the first two failures are retried; the third skips that version in the gap."""
     formulae = {"go": formula("go")}
     state: dict = {}
 
     fail(state, "go@1.0", "build", 60)
+    fail(state, "go@1.0", "test", 120)
     assert find_gap(formulae, ["go"], {}, state) == ["go"]
 
     fail(state, "go@1.0", "timeout", 19800)
-    assert state["go@1.0"] == {"failures": 2, "reason": "timeout", "seconds": 19800}
+    assert state["go@1.0"] == {"failures": 3, "reason": "timeout", "seconds": 19800}
     assert find_gap(formulae, ["go"], {}, state) == []
 
 

@@ -2,6 +2,7 @@
 
 import argparse
 import graphlib
+import itertools
 import json
 import sys
 import urllib.error
@@ -11,11 +12,13 @@ from pathlib import Path
 from typing import Any
 
 FORMULA_URL = "https://formulae.brew.sh/api/formula.json"
+ANALYTICS_URL = "https://formulae.brew.sh/api/analytics/{}/365d.json"
+TOP = 100
 PAGES_URL = "https://rdawebb.github.io/brewery-bottles"
 SEQUOIA = 15
 
 # Failures of one `name@pkg_version` before it's skipped until core bumps it
-SKIP_AFTER = 2
+SKIP_AFTER = 3
 
 
 def fetch_json(url: str, missing: Any = None) -> Any:
@@ -331,6 +334,44 @@ def dependencies(formulae: dict[str, dict], name: str, index: dict) -> list[str]
     ]
 
 
+def top(analytics: dict, formulae: dict[str, dict], n: int) -> list[str]:
+    """Return the `n` highest-ranked core formulae in a Homebrew analytics file.
+
+    Ignores any tap formulae and casks in the rankings.
+
+    Args:
+        analytics: a parsed `analytics/<category>/365d.json`.
+        formulae: homebrew/core's formulae by name.
+        n: how many to return.
+
+    Returns:
+        The names, highest-ranked first.
+    """
+    ranked = sorted(analytics["items"], key=lambda i: i["number"])
+    core = (i["formula"] for i in ranked if i["formula"] in formulae)
+
+    return list(itertools.islice(core, n))
+
+
+def selection(formulae: dict[str, dict], extras: Iterable[str]) -> set[str]:
+    """Return the formulae to bottle: the top installs on request, the top installs, and `extras`.
+
+    The installs ranking adds the commonly installed dependencies; closure is left to `waves`.
+
+    Args:
+        formulae: homebrew/core's formulae by name.
+        extras: manual additions.
+
+    Returns:
+        The selected names.
+    """
+    picked = set(extras)
+    for category in ("install-on-request", "install"):
+        picked |= set(top(fetch_json(ANALYTICS_URL.format(category)), formulae, TOP))
+
+    return picked
+
+
 def bottle_filename(name: str, row: dict) -> str:
     """Return brew's local filename for the bottle in an `index.json` row.
 
@@ -357,8 +398,8 @@ def run(args: argparse.Namespace) -> None:
     Args:
         args: the parsed command-line arguments.
     """
-    names = args.seed.read_text().split()
     formulae = load(fetch_json(FORMULA_URL))
+    names = selection(formulae, args.extra.read_text().split())
     index = published(args.pages, "index.json")
     state = published(args.pages, "state.json")
     claims = {
@@ -411,9 +452,11 @@ def add_parser(sub: Any) -> None:
         sub: the `argparse` subparsers object.
     """
     p = sub.add_parser(
-        "gap", help="plan the next wave of Intel builds for the seed list"
+        "gap", help="plan the next wave of Intel builds for the selection"
     )
-    p.add_argument("--seed", type=Path, default=Path("seed.txt"))
+    p.add_argument(
+        "--extra", type=Path, default=Path("extra.txt"), help="manual additions"
+    )
     p.add_argument("--pages", type=Path, help="a gh-pages checkout (default: fetch)")
     p.add_argument(
         "--claim", type=int, metavar="RUN_ID", help="claim the wave in --pages"

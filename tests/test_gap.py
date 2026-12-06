@@ -6,7 +6,14 @@ from collections.abc import Sequence
 import pytest
 
 from bottles.__main__ import main
-from bottles.gap import bottle_filename, dependencies, find_gap, load, waves
+from bottles.gap import (
+    bottle_filename,
+    dependencies,
+    find_gap,
+    load,
+    selection,
+    waves,
+)
 
 ARM = ("arm64_tahoe", "arm64_sequoia", "arm64_linux", "x86_64_linux")
 
@@ -72,7 +79,7 @@ INDEX = {
     }
 }
 
-STATE = {"skipped@3.0_2": {"failures": 2}, "failed-once@1.0": {"failures": 1}}
+STATE = {"skipped@3.0_2": {"failures": 3}, "failed-once@1.0": {"failures": 1}}
 
 
 def test_gap() -> None:
@@ -135,7 +142,7 @@ def test_unbuildable_dependency_blocks() -> None:
         "a": formula("a", dependencies=["skipped"]),
         "skipped": formula("skipped"),
     }
-    state = {"skipped@1.0": {"failures": 2}}
+    state = {"skipped@1.0": {"failures": 3}}
     assert waves(formulae, ["a"], {}, state) == ([], ["a"])
 
 
@@ -188,13 +195,16 @@ def test_bottle_filename() -> None:
 
 def test_claims_leave_live_runs_alone(tmp_path, monkeypatch, capsys) -> None:
     """Test that a live run's claim is left out and kept, a finished run's is retaken."""
-    (tmp_path / "seed.txt").write_text("busy dead new")
+    (tmp_path / "extra.txt").write_text("busy dead new")
     (tmp_path / "claims.json").write_text('{"busy": 1, "dead": 2}')
     api = [formula("busy"), formula("dead"), formula("new")]
-    monkeypatch.setattr("bottles.gap.fetch_json", lambda url, missing=None: api)
+    monkeypatch.setattr(
+        "bottles.gap.fetch_json",
+        lambda url, missing=None: {"items": []} if "analytics" in url else api,
+    )
 
     main(
-        ["gap", "--seed", str(tmp_path / "seed.txt"), "--pages", str(tmp_path)]
+        ["gap", "--extra", str(tmp_path / "extra.txt"), "--pages", str(tmp_path)]
         + ["--claim", "9", "--live", "1", "9"]
     )
 
@@ -206,3 +216,24 @@ def test_claims_leave_live_runs_alone(tmp_path, monkeypatch, capsys) -> None:
         "dead": 9,
         "new": 9,
     }
+
+
+def test_selection(monkeypatch) -> None:
+    """Test that both rankings' top core formulae are picked, by rank, plus the extras."""
+
+    def ranking(*names: str) -> dict:
+        return {"items": [{"number": i, "formula": n} for i, n in enumerate(names, 1)]}
+
+    analytics = {
+        "install-on-request": ranking("hashicorp/tap/terraform", "gh", "node", "low"),
+        "install": ranking("openssl@3", "gh", "low"),
+    }
+    analytics["install"]["items"].reverse()  # ranked by `number`, not file order
+    monkeypatch.setattr(
+        "bottles.gap.fetch_json",
+        lambda url, missing=None: analytics[url.split("/")[-2]],
+    )
+    monkeypatch.setattr("bottles.gap.TOP", 2)
+    formulae = {n: {} for n in ("gh", "node", "low", "openssl@3", "rust")}
+
+    assert selection(formulae, ["rust"]) == {"gh", "node", "openssl@3", "rust"}
