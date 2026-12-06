@@ -31,6 +31,41 @@
       },
       "version": "1.8.9"
     },
+    "brotli": {
+      "cellar": ":any",
+      "image": "brotli",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "060cc772a8c7ac819365b91895106c6566047ebd6f63acaff424dbf44e98a851",
+      "source_url": "https://github.com/google/brotli/archive/refs/tags/v1.2.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libbrotlicommon.pc",
+          "lib/pkgconfig/libbrotlidec.pc",
+          "lib/pkgconfig/libbrotlienc.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libbrotlicommon.1.2.1.dylib",
+          "lib/libbrotlidec.1.2.1.dylib",
+          "lib/libbrotlienc.1.2.1.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1792588251
+      },
+      "version": "1.2.1"
+    },
     "cmake": {
       "cellar": ":any_skip_relocation",
       "image": "cmake",
@@ -1073,7 +1108,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-06T23:51:30Z",
+  "generated_at": "2026-12-06T23:52:39Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
