@@ -428,12 +428,18 @@ def run(args: argparse.Namespace) -> None:
 def run_deps(args: argparse.Namespace) -> None:
     """Print `<image> <sha256> <filename>` for each of the bottles the formula needs, in order.
 
+    With `--core-head`, writes the homebrew/core commit these formulae come from, for the build
+    to check out: a newer core could have bumped a dependency, which brew would build from source.
+
     Args:
         args: the parsed command-line arguments.
     """
     formulae = load(fetch_json(FORMULA_URL))
     if args.formula not in formulae:
         sys.exit(f"error: {args.formula} isn't a homebrew/core formula")
+
+    if args.core_head:
+        args.core_head.write_text(formulae[args.formula]["tap_git_head"] + "\n")
 
     try:
         index = published(args.pages, "index.json")
@@ -472,4 +478,7 @@ def add_parser(sub: Any) -> None:
     )
     p.add_argument("formula")
     p.add_argument("--pages", type=Path, help="a gh-pages checkout (default: fetch)")
+    p.add_argument(
+        "--core-head", type=Path, metavar="FILE", help="write the core commit here"
+    )
     p.set_defaults(run=run_deps)

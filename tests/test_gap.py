@@ -194,6 +194,23 @@ def test_our_dependencies_refuses_unpublished() -> None:
         dependencies(formulae, "a", index)
 
 
+def test_deps_writes_the_core_commit(tmp_path, monkeypatch, capsys) -> None:
+    """Test that `deps` lists our bottles and writes the core commit they were planned from."""
+    row = {"version": "1.0", "revision": 0, "rebuild": 0, "image": "t", "sha256": "abc"}
+    (tmp_path / "index.json").write_text(json.dumps({"bottles": {"t": row}}))
+    api = [
+        formula("a", test_dependencies=["t"], tap_git_head="c0ffee"),
+        formula("t", tap_git_head="c0ffee"),
+    ]
+    monkeypatch.setattr("bottles.gap.fetch_json", lambda url, missing=None: api)
+
+    head = tmp_path / "head.txt"
+    main(["deps", "a", "--pages", str(tmp_path), "--core-head", str(head)])
+
+    assert capsys.readouterr().out == "t abc t--1.0.sequoia.bottle.tar.gz\n"
+    assert head.read_text() == "c0ffee\n"
+
+
 def test_bottle_filename() -> None:
     """Test that revision and rebuild appear as `brew bottle` writes them."""
     row = {"version": "1.0", "revision": 0, "rebuild": 0}

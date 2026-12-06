@@ -42,6 +42,16 @@ jobs:
       - name: Install oras
         uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2.0.4
 
+      # Also gives the core commit the formula data came from, for the setup to check out: a newer core
+      # could have bumped a dependency past its bottle, which brew would then build from source
+      - name: List dependencies
+        run: |
+          # gh-pages branch, not Pages, which lags a push
+          git fetch --depth=1 origin gh-pages
+          git worktree add --detach pages FETCH_HEAD
+          uv run python -m bottles deps --pages pages --core-head core-head.txt "$FORMULA" > deps.txt
+          cat core-head.txt deps.txt
+
       - name: Set up brew with a shallow homebrew/core
         run: |
           # Drops azure-cli to prevent 'brew update' migrating it to cask version
@@ -55,7 +65,10 @@ jobs:
           brew update
           core="$(brew --repository)/Library/Taps/homebrew/homebrew-core"
           rm -rf "$core"
-          git clone --depth=1 https://github.com/Homebrew/homebrew-core "$core"
+          git init -q -b main "$core"
+          git -C "$core" remote add origin https://github.com/Homebrew/homebrew-core
+          git -C "$core" fetch -q --depth=1 origin "$(cat core-head.txt)"
+          git -C "$core" reset -q --hard FETCH_HEAD
           # No PGO for faster build at the cost of a slightly slower clang; fail loudly if
           # the formula's line changes
           sed -i '' 's/^    pgo_build = .*/    pgo_build = false/' "$core/Formula/l/llvm.rb"
@@ -63,11 +76,6 @@ jobs:
 
       - name: Install dependencies
         run: |
-          # gh-pages branch, not Pages, which lags a push
-          git fetch --depth=1 origin gh-pages
-          git worktree add --detach pages FETCH_HEAD
-          uv run python -m bottles deps --pages pages "$FORMULA" > deps.txt
-          cat deps.txt
           mkdir -p deps
           # Read on fd 3, as brew reads stdin and would swallow the next lines
           while read -r image sha256 file <&3; do
