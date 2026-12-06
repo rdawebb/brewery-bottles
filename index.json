@@ -147,6 +147,63 @@
       },
       "version": "1.27.4"
     },
+    "icu4c@78": {
+      "cellar": ":any",
+      "image": "icu4c/78",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "2fa0d85780670ec99315e654d138218015921137ea05d79aa857878282bf308c",
+      "source_url": "https://github.com/unicode-org/icu/releases/download/release-78.3/icu4c-78.3-sources.tgz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/icu-config",
+          "lib/icu/78.3/Makefile.inc",
+          "lib/icu/78.3/pkgdata.inc",
+          "lib/pkgconfig/icu-i18n.pc",
+          "lib/pkgconfig/icu-io.pc",
+          "lib/pkgconfig/icu-uc.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/derb",
+          "bin/genbrk",
+          "bin/gencfu",
+          "bin/gencnval",
+          "bin/gendict",
+          "bin/genrb",
+          "bin/icuexportdata",
+          "bin/icuinfo",
+          "bin/makeconv",
+          "bin/pkgdata",
+          "bin/uconv",
+          "lib/libicudata.78.3.dylib",
+          "lib/libicui18n.78.3.dylib",
+          "lib/libicuio.78.3.dylib",
+          "lib/libicutest.78.3.dylib",
+          "lib/libicutu.78.3.dylib",
+          "lib/libicuuc.78.3.dylib",
+          "sbin/genccode",
+          "sbin/gencmn",
+          "sbin/gennorm2",
+          "sbin/gensprep",
+          "sbin/icupkg"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1773769494
+      },
+      "version": "78.3"
+    },
     "just": {
       "cellar": ":any_skip_relocation",
       "image": "just",
@@ -1193,7 +1250,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-06T23:52:56Z",
+  "generated_at": "2026-12-06T23:54:32Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
