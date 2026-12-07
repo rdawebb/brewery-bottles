@@ -2166,6 +2166,112 @@
       },
       "version": "1.59.0"
     },
+    "krb5": {
+      "cellar": "/usr/local/Cellar",
+      "image": "krb5",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "b25462748203485acdbbdcb717a727f4d8d52a1702c6f50e89571b06b3830f8e",
+      "source_url": "https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libkdb5.10.0.dylib",
+          "lib/libkrb5.3.3.dylib",
+          "sbin/kadmind",
+          "sbin/kpropd"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/compile_et",
+          "bin/krb5-config",
+          "lib/pkgconfig/gssrpc.pc",
+          "lib/pkgconfig/kadm-client.pc",
+          "lib/pkgconfig/kadm-server.pc",
+          "lib/pkgconfig/kdb.pc",
+          "lib/pkgconfig/krb5-gssapi.pc",
+          "lib/pkgconfig/krb5.pc",
+          "lib/pkgconfig/mit-krb5-gssapi.pc",
+          "lib/pkgconfig/mit-krb5.pc",
+          "share/examples/krb5/kdc.conf",
+          "share/man/man5/kdc.conf.5",
+          "share/man/man5/krb5.conf.5",
+          "share/man/man7/kerberos.7"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/gss-client",
+          "bin/kadmin",
+          "bin/kdestroy",
+          "bin/kinit",
+          "bin/klist",
+          "bin/kpasswd",
+          "bin/kswitch",
+          "bin/ktutil",
+          "bin/kvno",
+          "bin/sclient",
+          "bin/sim_client",
+          "bin/uuclient",
+          "lib/krb5/plugins/kdb/db2.so",
+          "lib/krb5/plugins/preauth/otp.so",
+          "lib/krb5/plugins/preauth/pkinit.so",
+          "lib/krb5/plugins/preauth/spake.so",
+          "lib/krb5/plugins/preauth/test.so",
+          "lib/krb5/plugins/tls/k5tls.so",
+          "lib/libcom_err.3.0.dylib",
+          "lib/libgssapi_krb5.2.2.dylib",
+          "lib/libgssrpc.4.2.dylib",
+          "lib/libk5crypto.3.1.dylib",
+          "lib/libkadm5clnt_mit.12.0.dylib",
+          "lib/libkadm5srv_mit.12.0.dylib",
+          "lib/libkdb5.10.0.dylib",
+          "lib/libkrad.0.0.dylib",
+          "lib/libkrb5.3.3.dylib",
+          "lib/libkrb5support.1.1.dylib",
+          "lib/libverto.0.0.dylib",
+          "sbin/gss-server",
+          "sbin/kadmin.local",
+          "sbin/kadmind",
+          "sbin/kdb5_util",
+          "sbin/kprop",
+          "sbin/kpropd",
+          "sbin/kproplog",
+          "sbin/krb5kdc",
+          "sbin/sim_server",
+          "sbin/sserver",
+          "sbin/uuserver"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1794006203
+      },
+      "version": "1.22.3"
+    },
     "lazygit": {
       "cellar": ":any_skip_relocation",
       "image": "lazygit",
@@ -5766,7 +5872,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T04:54:06Z",
+  "generated_at": "2026-12-07T04:54:31Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"

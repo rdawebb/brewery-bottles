@@ -9,11 +9,6 @@
     "reason": "test",
     "seconds": 100
   },
-  "krb5@1.22.3": {
-    "failures": 1,
-    "reason": "build",
-    "seconds": 261
-  },
   "openldap@2.7.2": {
     "failures": 2,
     "reason": "build",
