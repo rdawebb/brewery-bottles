@@ -4,7 +4,6 @@
   "aws-c-common": 47718249041,
   "boost": 47724129117,
   "c-ares": 47718249041,
-  "cloudflared": 47718249041,
   "curl-impersonate": 47718249041,
   "docker": 47718249041,
   "docker-compose": 47718249041,

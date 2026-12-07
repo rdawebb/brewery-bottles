@@ -465,6 +465,36 @@
       },
       "version": "1.2.1"
     },
+    "cloudflared": {
+      "cellar": ":any_skip_relocation",
+      "image": "cloudflared",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2bb4b18bbec4a81254d797dd6b4df94b118ceca2dfa21b51f72676f229f1eebe",
+      "source_url": "https://github.com/cloudflare/cloudflared/archive/refs/tags/2026.12.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "sh.brew.cloudflared.plist",
+          "sh.brew.cloudflared.service"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796308349
+      },
+      "version": "2026.12.0"
+    },
     "cmake": {
       "cellar": ":any_skip_relocation",
       "image": "cmake",
@@ -2621,7 +2651,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:45:14Z",
+  "generated_at": "2026-12-07T00:46:37Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
