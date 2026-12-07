@@ -10,9 +10,9 @@
     "seconds": 5
   },
   "awscli@2.43.3": {
-    "failures": 1,
+    "failures": 2,
     "reason": "build",
-    "seconds": 374
+    "seconds": 309
   },
   "coreutils@9.12_1": {
     "failures": 3,
