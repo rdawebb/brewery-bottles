@@ -1834,6 +1834,111 @@
       },
       "version": "1.135.0"
     },
+    "glib": {
+      "cellar": "/usr/local/Cellar",
+      "image": "glib",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "b06ac59b625a6a59fb8079c386abc6f5b4f8ab1c0d2fb5a8c1665528821b4b02",
+      "source_url": "https://download.gnome.org/sources/glib/2.90/glib-2.90.2.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/gdbus",
+          "bin/gi-compile-repository",
+          "bin/gio",
+          "bin/glib-compile-resources",
+          "bin/glib-compile-schemas",
+          "bin/gresource",
+          "bin/gsettings",
+          "lib/libgirepository-2.0.0.dylib",
+          "lib/libgirepository-2.0.a",
+          "lib/libglib-2.0.0.dylib",
+          "lib/libglib-2.0.a"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/gdbus-codegen",
+          "bin/glib-gettextize",
+          "lib/pkgconfig/gio-2.0.pc",
+          "lib/pkgconfig/gio-unix-2.0.pc",
+          "lib/pkgconfig/girepository-2.0.pc",
+          "lib/pkgconfig/glib-2.0.pc",
+          "lib/pkgconfig/gmodule-2.0.pc",
+          "lib/pkgconfig/gmodule-export-2.0.pc",
+          "lib/pkgconfig/gmodule-no-export-2.0.pc",
+          "lib/pkgconfig/gobject-2.0.pc",
+          "lib/pkgconfig/gthread-2.0.pc",
+          "share/gdb/auto-load/usr/local/Cellar/glib/2.90.2/lib/libglib-2.0.so.0.9000.2-gdb.py",
+          "share/gdb/auto-load/usr/local/Cellar/glib/2.90.2/lib/libgobject-2.0.so.0.9000.2-gdb.py"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/gdbus",
+          "bin/gi-compile-repository",
+          "bin/gi-decompile-typelib",
+          "bin/gi-inspect-typelib",
+          "bin/gio",
+          "bin/gio-querymodules",
+          "bin/glib-compile-resources",
+          "bin/glib-compile-schemas",
+          "bin/gobject-query",
+          "bin/gresource",
+          "bin/gsettings",
+          "bin/gtester",
+          "lib/libgio-2.0.0.dylib",
+          "lib/libgirepository-2.0.0.dylib",
+          "lib/libglib-2.0.0.dylib",
+          "lib/libgmodule-2.0.0.dylib",
+          "lib/libgobject-2.0.0.dylib",
+          "lib/libgthread-2.0.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          }
+        ],
+        "source_modified_time": 1795616719
+      },
+      "version": "2.90.2"
+    },
     "gmp": {
       "cellar": ":any",
       "image": "gmp",
@@ -6098,7 +6203,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T05:12:41Z",
+  "generated_at": "2026-12-07T05:14:54Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
