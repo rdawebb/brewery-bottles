@@ -10640,6 +10640,121 @@
       },
       "version": "2.20"
     },
+    "llama.cpp": {
+      "cellar": ":any",
+      "image": "llama.cpp",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "8f49c6a81fe20a545161bf45ab1baee68e57e56075665ba77c5aef7b3e39d2e1",
+      "source_url": "https://github.com/ggml-org/llama.cpp.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/llama.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "bin/llama",
+          "bin/llama-batched",
+          "bin/llama-batched-bench",
+          "bin/llama-bench",
+          "bin/llama-cli",
+          "bin/llama-completion",
+          "bin/llama-debug",
+          "bin/llama-diffusion-cli",
+          "bin/llama-embedding",
+          "bin/llama-eval-callback",
+          "bin/llama-finetune",
+          "bin/llama-fit-params",
+          "bin/llama-gen-docs",
+          "bin/llama-gguf",
+          "bin/llama-gguf-hash",
+          "bin/llama-gguf-split",
+          "bin/llama-idle",
+          "bin/llama-imatrix",
+          "bin/llama-lookahead",
+          "bin/llama-lookup",
+          "bin/llama-lookup-create",
+          "bin/llama-lookup-merge",
+          "bin/llama-lookup-stats",
+          "bin/llama-mtmd-cli",
+          "bin/llama-parallel",
+          "bin/llama-passkey",
+          "bin/llama-perplexity",
+          "bin/llama-quantize",
+          "bin/llama-results",
+          "bin/llama-retrieval",
+          "bin/llama-server",
+          "bin/llama-simple",
+          "bin/llama-simple-chat",
+          "bin/llama-speculative",
+          "bin/llama-speculative-simple",
+          "bin/llama-tokenize",
+          "bin/llama-tts",
+          "lib/libllama-batched-bench-impl.dylib",
+          "lib/libllama-bench-impl.dylib",
+          "lib/libllama-cli-impl.dylib",
+          "lib/libllama-common.1.1.1.dylib",
+          "lib/libllama-completion-impl.dylib",
+          "lib/libllama-fit-params-impl.dylib",
+          "lib/libllama-perplexity-impl.dylib",
+          "lib/libllama-quantize-impl.dylib",
+          "lib/libllama-server-impl.dylib",
+          "lib/libllama.1.1.1.dylib",
+          "lib/libmtmd.1.1.1.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libomp",
+            "pkg_version": "23.1.7",
+            "revision": 0,
+            "version": "23.1.7"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "ggml",
+            "pkg_version": "1.2.0",
+            "revision": 0,
+            "version": "1.2.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source": {
+          "scm_revision": "1579b02545274244eb159d204218d8dfab37baf0"
+        },
+        "source_modified_time": 1796368641
+      },
+      "version": "1.1.1"
+    },
     "lld": {
       "cellar": ":any",
       "image": "lld",
@@ -20245,7 +20360,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T21:53:15Z",
+  "generated_at": "2026-12-07T22:02:44Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
