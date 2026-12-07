@@ -62,9 +62,10 @@ jobs:
           find "$(brew --prefix)/etc" -mindepth 1 -delete
           # Drops rustup's toolchain to prevent the runner's rustc shadowing the built rust
           rm -rf ~/.cargo/bin ~/.rustup
-          # brew's own links went with the uninstall, so any left are the runner's and would block brew link
-          # (its Pythons', AWS CLI's); the uv venv points at its interpreter, not these links
-          sudo find /usr/local/bin -type l -delete
+          # The formulae's links went with the uninstall, so any left but brew's own launcher are the
+          # runner's and would block brew link (its Pythons', AWS CLI's); the uv venv points at its
+          # interpreter, not these links
+          sudo find /usr/local/bin -type l ! -name brew -delete
           # brew's post-install mkpaths $HOMEBREW_PREFIX/libexec, which fails in a
           # root-owned /usr/local (Homebrew/brew#24622); drop once brew stops needing it
           sudo install -d -o "$USER" -g admin /usr/local/libexec
