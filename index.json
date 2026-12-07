@@ -9501,6 +9501,77 @@
       },
       "version": "0.17.1"
     },
+    "zig@0.16": {
+      "cellar": ":any",
+      "image": "zig/0.16",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2cf537d780cebcf7a1ca3c036378809a83a22629ea6ade07bfcef91f3cfd6075",
+      "source_url": "https://ziglang.org/download/0.16.0/zig-0.16.0.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-103-g2382914",
+        "linkage_files": [
+          "bin/zig"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "llvm@21",
+            "pkg_version": "21.1.8_1",
+            "revision": 1,
+            "version": "21.1.8"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "lld@21",
+            "pkg_version": "21.1.8_1",
+            "revision": 1,
+            "version": "21.1.8"
+          }
+        ],
+        "source_modified_time": 1776106215
+      },
+      "version": "0.16.0"
+    },
     "zlib-ng-compat": {
       "cellar": ":any",
       "image": "zlib-ng-compat",
@@ -9582,7 +9653,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T09:42:25Z",
+  "generated_at": "2026-12-07T09:49:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"

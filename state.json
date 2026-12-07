@@ -83,10 +83,5 @@
     "failures": 3,
     "reason": "test",
     "seconds": 24
-  },
-  "zig@0.16@0.16.0": {
-    "failures": 2,
-    "reason": "build",
-    "seconds": 110
   }
 }
