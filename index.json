@@ -2204,6 +2204,111 @@
       },
       "version": "0.10.28"
     },
+    "ccache": {
+      "cellar": "/usr/local/Cellar",
+      "image": "ccache",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "682d7f8f81f383bfd2d18cec6b06900ab945e5723e7e010c713bba1f6f9b584e",
+      "source_url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/ccache"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "bin/ccache"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "blake3",
+            "pkg_version": "1.8.9",
+            "revision": 0,
+            "version": "1.8.9"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "fmt",
+            "pkg_version": "12.2.1",
+            "revision": 0,
+            "version": "12.2.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 3,
+            "declared_directly": true,
+            "full_name": "hiredis",
+            "pkg_version": "1.5.1",
+            "revision": 0,
+            "version": "1.5.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xxhash",
+            "pkg_version": "0.8.4",
+            "revision": 0,
+            "version": "0.8.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          }
+        ],
+        "source_modified_time": 1796068107
+      },
+      "version": "4.14.4"
+    },
     "cloudflared": {
       "cellar": ":any_skip_relocation",
       "image": "cloudflared",
@@ -13893,7 +13998,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T17:38:24Z",
+  "generated_at": "2026-12-07T17:43:32Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
