@@ -1,6 +1,10 @@
 {
   "aom": 47724967831,
   "apr-util": 47721516604,
+  "aws-c-cal": 47731011498,
+  "aws-c-compression": 47731011498,
+  "aws-c-sdkutils": 47731011498,
+  "aws-checksums": 47731011498,
   "boost": 47724129117,
   "curl": 47725474346,
   "curl-impersonate": 47718249041,
