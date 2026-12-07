@@ -1864,6 +1864,37 @@
       },
       "version": "23.1.7"
     },
+    "luajit": {
+      "cellar": ":any",
+      "image": "luajit",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "1c0630df1ecfc347df1f10a4b865888be2f06afa15836bb3ad51a525fdf12119",
+      "source_url": "https://github.com/LuaJIT/LuaJIT/archive/b82d612fe6d4d9901e63cb9fb9d7ddd201b03180.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/luajit.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libluajit-5.1.2.1.1795877850.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795877850
+      },
+      "version": "2.1.1795877850"
+    },
     "lz4": {
       "cellar": ":any",
       "image": "lz4",
@@ -2802,7 +2833,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:56:07Z",
+  "generated_at": "2026-12-07T00:59:04Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
