@@ -4832,6 +4832,48 @@
       },
       "version": "2.1.1795877850"
     },
+    "luv": {
+      "cellar": ":any",
+      "image": "luv",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2bef8d62dad49ef96cd407a7f3ef1572ca95769a41d4b8417b7881037f24fed3",
+      "source_url": "https://github.com/luvit/luv/archive/refs/tags/1.53.0-1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libluv.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-95-gaeb8a4a",
+        "linkage_files": [
+          "lib/libluv.1.53.0.dylib",
+          "lib/lua/5.1/luv.so",
+          "lib/lua/5.5/luv.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libuv",
+            "pkg_version": "1.53.0",
+            "revision": 0,
+            "version": "1.53.0"
+          }
+        ],
+        "source_modified_time": 1793313059
+      },
+      "version": "1.53.0-1"
+    },
     "lz4": {
       "cellar": ":any",
       "image": "lz4",
@@ -7824,7 +7866,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T07:35:30Z",
+  "generated_at": "2026-12-07T07:35:45Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
