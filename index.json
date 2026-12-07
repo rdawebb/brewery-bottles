@@ -4238,6 +4238,44 @@
       },
       "version": "1.11.1"
     },
+    "maturin": {
+      "cellar": ":any",
+      "image": "maturin",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "99b6b76546ed18b704b8a9458ca9b82aa26f44e3eae3e2d16de848aeb0d5c760",
+      "source_url": "https://github.com/PyO3/maturin/archive/refs/tags/v1.16.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/maturin"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          }
+        ],
+        "source_modified_time": 1793281583
+      },
+      "version": "1.16.0"
+    },
     "merve": {
       "cellar": ":any",
       "image": "merve",
@@ -6796,7 +6834,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T05:48:15Z",
+  "generated_at": "2026-12-07T06:01:04Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
