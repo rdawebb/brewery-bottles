@@ -1,6 +1,8 @@
 {
+  "aws-c-s3": 47788382879,
   "coreutils": 47786264532,
   "gobject-introspection": 47784930975,
+  "libkrunfw": 47788382879,
   "node": 47758995393,
   "ruby": 47782768951,
   "shellcheck": 47783093675,
