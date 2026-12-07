@@ -2309,6 +2309,45 @@
       },
       "version": "4.14.4"
     },
+    "cffi": {
+      "cellar": ":any_skip_relocation",
+      "image": "cffi",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "ac1aaed3561e2c45378f8539a28e3a7076751d2bf6ad761f0f4566d2419f75aa",
+      "source_url": "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/cffi-gen-src"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pycparser",
+            "pkg_version": "3.12",
+            "revision": 0,
+            "version": "3.12"
+          }
+        ],
+        "source_modified_time": 1785792081
+      },
+      "version": "2.1.1"
+    },
     "cloudflared": {
       "cellar": ":any_skip_relocation",
       "image": "cloudflared",
@@ -14143,7 +14182,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T17:49:39Z",
+  "generated_at": "2026-12-07T17:56:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
