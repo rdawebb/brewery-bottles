@@ -7615,8 +7615,8 @@
       "image": "lima",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "a6a05ef6f5a0672a5047c52f4d2ff462184fe0dc9f9dcdb05b7803a065b0467e",
-      "source_url": "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.0.tar.gz",
+      "sha256": "b0ffacd71e3da61ed55a81e8deb41404073cc05d8b05ab709bce01c4a1eeade3",
+      "source_url": "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -7630,12 +7630,12 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.20",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1793974600
+        "source_modified_time": 1796626063
       },
-      "version": "2.3.0"
+      "version": "2.3.1"
     },
     "little-cms2": {
       "cellar": ":any",
@@ -14548,7 +14548,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T18:45:43Z",
+  "generated_at": "2026-12-07T18:54:09Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
