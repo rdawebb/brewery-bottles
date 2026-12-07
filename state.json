@@ -10,7 +10,7 @@
     "seconds": 5
   },
   "coreutils@9.12_1": {
-    "failures": 2,
+    "failures": 3,
     "reason": "test",
     "seconds": 314
   },
