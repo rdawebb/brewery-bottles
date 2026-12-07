@@ -158,9 +158,9 @@ def can_build(formula: dict) -> bool:
         formula: a `formula.json` entry.
 
     Returns:
-        False if the formula is disabled or needs arm64, Linux, or another macOS.
+        False if the formula is disabled, excluded, or needs arm64, Linux, or another macOS.
     """
-    if formula["disabled"]:
+    if formula["disabled"] or formula.get("excluded"):
         return False
 
     for req in formula["requirements"]:
@@ -250,6 +250,10 @@ def closure(formulae: dict[str, dict], names: Iterable[str], index: dict) -> set
 
         seen.add(name)
         f = formulae[name]
+
+        if not can_build(f):
+            continue
+
         todo += f["dependencies"]
         if unpublished(name, formulae, index):
             todo += f["build_dependencies"] + f["test_dependencies"]
@@ -400,6 +404,15 @@ def run(args: argparse.Namespace) -> None:
         args: the parsed command-line arguments.
     """
     formulae = load(fetch_json(FORMULA_URL))
+
+    # Known not to build on Intel though core doesn't say so: treated as unbuildable, so
+    # nothing it needs is built for it, and its dependents stay blocked
+    for name in args.exclude.read_text().split():
+        if name in formulae:
+            formulae[name]["excluded"] = True
+        else:
+            print(f"::warning::Excluded {name} isn't in core", file=sys.stderr)
+
     names = selection(formulae, args.extra.read_text().split())
     index = published(args.pages, "index.json")
     state = published(args.pages, "state.json")
@@ -463,6 +476,9 @@ def add_parser(sub: Any) -> None:
     )
     p.add_argument(
         "--extra", type=Path, default=Path("extra.txt"), help="manual additions"
+    )
+    p.add_argument(
+        "--exclude", type=Path, default=Path("exclude.txt"), help="never to build"
     )
     p.add_argument("--pages", type=Path, help="a gh-pages checkout (default: fetch)")
     p.add_argument(

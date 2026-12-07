@@ -158,6 +158,20 @@ def test_unbuildable_dependency_blocks() -> None:
     assert waves(formulae, ["a"], {}, state) == ([], ["a"])
 
 
+def test_unbuildable_formulas_dependencies_arent_built() -> None:
+    """Test that an arm64-only formula's dependencies aren't built, and its dependents block."""
+    formulae = {
+        "a": formula("a", dependencies=["vm"]),
+        "vm": formula(
+            "vm",
+            requirements=[{"name": "arch", "version": "arm64"}],
+            dependencies=["firmware"],
+        ),
+        "firmware": formula("firmware"),
+    }
+    assert waves(formulae, ["a"], {}, {}) == ([], ["a"])
+
+
 def test_load_applies_sequoia_variation() -> None:
     """Test that Intel Sequoia's `variations` replace the top-level fields."""
     f = formula("a", dependencies=["x"])
@@ -226,6 +240,7 @@ def test_claims_leave_live_runs_alone(tmp_path, monkeypatch, capsys) -> None:
     """Test that a live run's claim is left out and kept, a finished run's is retaken."""
     (tmp_path / "extra.txt").write_text("busy dead new")
     (tmp_path / "claims.json").write_text('{"busy": 1, "dead": 2}')
+    (tmp_path / "exclude.txt").write_text("")
     api = [formula("busy"), formula("dead"), formula("new")]
     monkeypatch.setattr(
         "bottles.gap.fetch_json",
@@ -234,6 +249,7 @@ def test_claims_leave_live_runs_alone(tmp_path, monkeypatch, capsys) -> None:
 
     main(
         ["gap", "--extra", str(tmp_path / "extra.txt"), "--pages", str(tmp_path)]
+        + ["--exclude", str(tmp_path / "exclude.txt")]
         + ["--claim", "9", "--live", "1", "9"]
     )
 
@@ -245,6 +261,34 @@ def test_claims_leave_live_runs_alone(tmp_path, monkeypatch, capsys) -> None:
         "dead": 9,
         "new": 9,
     }
+
+
+def test_excluded_formula_blocks_and_isnt_built(tmp_path, monkeypatch, capsys) -> None:
+    """Test that an excluded formula isn't planned, nor its dependencies, and its dependents block."""
+    (tmp_path / "extra.txt").write_text("app other")
+    (tmp_path / "exclude.txt").write_text("lib\ngone\n")
+    api = [
+        formula("app", dependencies=["lib"]),
+        formula("lib", dependencies=["sub"]),
+        formula("sub"),
+        formula("other"),
+    ]
+    monkeypatch.setattr(
+        "bottles.gap.fetch_json",
+        lambda url, missing=None: {"items": []} if "analytics" in url else api,
+    )
+
+    main(
+        ["gap", "--pages", str(tmp_path)]
+        + ["--extra", str(tmp_path / "extra.txt")]
+        + ["--exclude", str(tmp_path / "exclude.txt")]
+    )
+
+    out, err = capsys.readouterr()
+    plan = json.loads(out)
+    assert "gone" in err
+    assert [leg["name"] for leg in plan["matrix"]["include"]] == ["other"]
+    assert plan["blocked"] == ["app"]
 
 
 def test_selection(monkeypatch) -> None:
