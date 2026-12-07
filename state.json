@@ -13,5 +13,10 @@
     "failures": 1,
     "reason": "timeout",
     "seconds": 20293
+  },
+  "openldap@2.7.2": {
+    "failures": 1,
+    "reason": "build",
+    "seconds": 130
   }
 }
