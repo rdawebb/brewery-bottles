@@ -9041,6 +9041,74 @@
       },
       "version": "1.4.363.0"
     },
+    "webp": {
+      "cellar": ":any",
+      "image": "webp",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "3e0c3a3b2dd989243de654012438a91b16e14a31a7473090c092f4d4c84653af",
+      "source_url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libsharpyuv.pc",
+          "lib/pkgconfig/libwebp.pc",
+          "lib/pkgconfig/libwebpdecoder.pc",
+          "lib/pkgconfig/libwebpdemux.pc",
+          "lib/pkgconfig/libwebpmux.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-105-gcc1f76f",
+        "linkage_files": [
+          "bin/cwebp",
+          "bin/dwebp",
+          "bin/gif2webp",
+          "bin/img2webp",
+          "lib/libsharpyuv.0.1.2.dylib",
+          "lib/libwebp.7.2.0.dylib",
+          "lib/libwebpdecoder.3.2.0.dylib",
+          "lib/libwebpdemux.2.0.17.dylib",
+          "lib/libwebpmux.3.1.2.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "giflib",
+            "pkg_version": "6.1.3",
+            "revision": 0,
+            "version": "6.1.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "jpeg-turbo",
+            "pkg_version": "3.2.1",
+            "revision": 0,
+            "version": "3.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libpng",
+            "pkg_version": "1.6.59",
+            "revision": 0,
+            "version": "1.6.59"
+          }
+        ],
+        "source_modified_time": 1752094414
+      },
+      "version": "1.6.0"
+    },
     "wget": {
       "cellar": "/usr/local/Cellar",
       "image": "wget",
@@ -9653,7 +9721,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T15:21:19Z",
+  "generated_at": "2026-12-07T15:35:56Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
