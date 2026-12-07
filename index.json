@@ -927,6 +927,63 @@
       },
       "version": "0.75.0"
     },
+    "ggml": {
+      "cellar": "/usr/local/Cellar",
+      "image": "ggml",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "e21c625b0b41ea5c66bfd43c5e449b69ef91287d9aec8fa53571e543b563c435",
+      "source_url": "https://github.com/ggml-org/ggml/archive/refs/tags/v1.2.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libggml.1.2.0.dylib"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/cmake/ggml/ggml-config.cmake",
+          "lib/pkgconfig/ggml.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libggml-base.1.2.0.dylib",
+          "lib/libggml.1.2.0.dylib",
+          "libexec/libggml-cpu-alderlake.so",
+          "libexec/libggml-cpu-cannonlake.so",
+          "libexec/libggml-cpu-cascadelake.so",
+          "libexec/libggml-cpu-cooperlake.so",
+          "libexec/libggml-cpu-haswell.so",
+          "libexec/libggml-cpu-icelake.so",
+          "libexec/libggml-cpu-ivybridge.so",
+          "libexec/libggml-cpu-piledriver.so",
+          "libexec/libggml-cpu-sandybridge.so",
+          "libexec/libggml-cpu-skylakex.so",
+          "libexec/libggml-cpu-sse42.so",
+          "libexec/libggml-cpu-x64.so",
+          "libexec/libggml-cpu-zen4.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libomp",
+            "pkg_version": "23.1.7",
+            "revision": 0,
+            "version": "23.1.7"
+          }
+        ],
+        "source_modified_time": 1796366844
+      },
+      "version": "1.2.0"
+    },
     "gh": {
       "cellar": ":any_skip_relocation",
       "image": "gh",
@@ -4371,7 +4428,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T03:16:12Z",
+  "generated_at": "2026-12-07T03:23:01Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
