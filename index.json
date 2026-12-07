@@ -492,6 +492,38 @@
       },
       "version": "4.5.1"
     },
+    "dav1d": {
+      "cellar": ":any",
+      "image": "dav1d",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "d9a810f1105da9b2a5e556f1fdf45f72b6310bf1b4d9c50a5010a6868691b3d1",
+      "source_url": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.5/dav1d-1.5.5.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/dav1d.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/dav1d",
+          "lib/libdav1d.7.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1794844387
+      },
+      "version": "1.5.5"
+    },
     "fmt": {
       "cellar": ":any",
       "image": "fmt",
@@ -2339,7 +2371,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:30:42Z",
+  "generated_at": "2026-12-07T00:33:47Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
