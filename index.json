@@ -10376,6 +10376,67 @@
       },
       "version": "4.1.1"
     },
+    "p11-kit": {
+      "cellar": "/usr/local/Cellar",
+      "image": "p11-kit",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2ecd83a9d3010bafab2c7363097710641860471422d97567a7c236426812a5d6",
+      "source_url": "https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/p11-kit",
+          "bin/trust",
+          "lib/libp11-kit.0.dylib",
+          "lib/pkcs11/p11-kit-trust.dylib",
+          "libexec/p11-kit/p11-kit-server"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/p11-kit-1.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "bin/p11-kit",
+          "bin/trust",
+          "lib/libp11-kit.0.dylib",
+          "lib/pkcs11/p11-kit-trust.dylib",
+          "libexec/p11-kit/p11-kit-remote",
+          "libexec/p11-kit/p11-kit-server"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libtasn1",
+            "pkg_version": "4.21.0",
+            "revision": 0,
+            "version": "4.21.0"
+          }
+        ],
+        "source_modified_time": 1794493909
+      },
+      "version": "0.26.6"
+    },
     "pandoc": {
       "cellar": ":any",
       "image": "pandoc",
@@ -14548,7 +14609,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T18:54:09Z",
+  "generated_at": "2026-12-07T18:54:24Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"

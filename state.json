@@ -28,10 +28,5 @@
     "failures": 2,
     "reason": "build",
     "seconds": 54
-  },
-  "p11-kit@0.26.6": {
-    "failures": 2,
-    "reason": "build",
-    "seconds": 17
   }
 }
