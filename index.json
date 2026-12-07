@@ -10759,6 +10759,324 @@
       },
       "version": "3.5.5"
     },
+    "openjdk@21": {
+      "cellar": ":any",
+      "image": "openjdk/21",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "7badac4b24a575028accc4ccacaaae09f612e996b20ac2367dc1d558897eb827",
+      "source_url": "https://github.com/openjdk/jdk21u/archive/refs/tags/jdk-21.0.13.1-ga.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "libexec/openjdk.jdk/Contents/Home/lib/libattach.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libawt.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libawt_lwawt.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libdt_socket.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libextnet.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libfontmanager.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libinstrument.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libj2gss.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libj2pcsc.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libj2pkcs11.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjaas.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjava.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjavajpeg.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjawt.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjdwp.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjimage.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjli.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjsig.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libjsound.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/liblcms.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/lible.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libmanagement.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libmanagement_agent.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libmanagement_ext.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libmlib_image.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libnet.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libnio.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libosx.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libosxapp.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libosxkrb5.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libosxsecurity.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libosxui.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libprefs.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/librmi.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libsaproc.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libsplashscreen.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libsyslookup.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libverify.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/libzip.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/server/libjsig.dylib",
+          "libexec/openjdk.jdk/Contents/Home/lib/server/libjvm.dylib",
+          "libexec/openjdk.jdk/Contents/MacOS/libjli.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libpng",
+            "pkg_version": "1.6.59",
+            "revision": 0,
+            "version": "1.6.59"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "freetype",
+            "pkg_version": "2.15.0",
+            "revision": 0,
+            "version": "2.15.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "giflib",
+            "pkg_version": "6.1.3",
+            "revision": 0,
+            "version": "6.1.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "fontconfig",
+            "pkg_version": "2.18.4",
+            "revision": 0,
+            "version": "2.18.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "glib",
+            "pkg_version": "2.90.2",
+            "revision": 0,
+            "version": "2.90.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xorgproto",
+            "pkg_version": "2026.1",
+            "revision": 0,
+            "version": "2026.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxau",
+            "pkg_version": "1.0.12",
+            "revision": 0,
+            "version": "1.0.12"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxdmcp",
+            "pkg_version": "1.1.5",
+            "revision": 0,
+            "version": "1.1.5"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxcb",
+            "pkg_version": "1.17.0",
+            "revision": 0,
+            "version": "1.17.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libx11",
+            "pkg_version": "1.8.14",
+            "revision": 0,
+            "version": "1.8.14"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxext",
+            "pkg_version": "1.3.7",
+            "revision": 0,
+            "version": "1.3.7"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxrender",
+            "pkg_version": "0.9.13",
+            "revision": 0,
+            "version": "0.9.13"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lzo",
+            "pkg_version": "2.10",
+            "revision": 0,
+            "version": "2.10"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pixman",
+            "pkg_version": "0.46.4",
+            "revision": 0,
+            "version": "0.46.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "cairo",
+            "pkg_version": "1.18.6",
+            "revision": 0,
+            "version": "1.18.6"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "graphite2",
+            "pkg_version": "1.3.15",
+            "revision": 0,
+            "version": "1.3.15"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "icu4c@79",
+            "pkg_version": "79.1",
+            "revision": 0,
+            "version": "79.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "harfbuzz",
+            "pkg_version": "15.2.0",
+            "revision": 0,
+            "version": "15.2.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "jpeg-turbo",
+            "pkg_version": "3.2.1",
+            "revision": 0,
+            "version": "3.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "webp",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libtiff",
+            "pkg_version": "4.7.2",
+            "revision": 0,
+            "version": "4.7.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "little-cms2",
+            "pkg_version": "2.20",
+            "revision": 0,
+            "version": "2.20"
+          }
+        ],
+        "source_modified_time": 1794784843
+      },
+      "version": "21.0.13.1"
+    },
     "openjpeg": {
       "cellar": ":any",
       "image": "openjpeg",
@@ -15688,7 +16006,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T19:34:09Z",
+  "generated_at": "2026-12-07T19:43:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
