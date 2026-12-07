@@ -8323,6 +8323,127 @@
       },
       "version": "3.12.16"
     },
+    "python@3.14": {
+      "cellar": "/usr/local/Cellar",
+      "image": "python/3.14",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f210955e3ea0132fd29b43500fe2d9dbb0e29731d8d92db78d5f441fe4aa628e",
+      "source_url": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "Frameworks/Python.framework/Versions/3.14/Python"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "Frameworks/Python.framework/Versions/3.14/bin/idle3.14",
+          "Frameworks/Python.framework/Versions/3.14/bin/pip3",
+          "Frameworks/Python.framework/Versions/3.14/bin/pip3.14",
+          "Frameworks/Python.framework/Versions/3.14/bin/pydoc3.14",
+          "Frameworks/Python.framework/Versions/3.14/bin/python3.14-config",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/config-3.14-darwin/python-config.py",
+          "IDLE 3.app/Contents/MacOS/IDLE",
+          "bin/pip3.14",
+          "bin/wheel3.14",
+          "Frameworks/Python.framework/Versions/3.14/lib/pkgconfig/python-3.14-embed.pc",
+          "Frameworks/Python.framework/Versions/3.14/lib/pkgconfig/python-3.14.pc",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/_sysconfigdata__darwin_darwin.py",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/config-3.14-darwin/Makefile",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/ctypes/macholib/dyld.py",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/sitecustomize.py"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-105-gcc1f76f",
+        "linkage_files": [
+          "Frameworks/Python.framework/Versions/3.14/Python",
+          "Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python",
+          "Frameworks/Python.framework/Versions/3.14/bin/python3.14",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_decimal.cpython-314-darwin.so",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_hashlib.cpython-314-darwin.so",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_lzma.cpython-314-darwin.so",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_sqlite3.cpython-314-darwin.so",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_ssl.cpython-314-darwin.so",
+          "Frameworks/Python.framework/Versions/3.14/lib/python3.14/lib-dynload/_zstd.cpython-314-darwin.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "sqlite",
+            "pkg_version": "3.54.1",
+            "revision": 0,
+            "version": "3.54.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          }
+        ],
+        "source_modified_time": 1792948320
+      },
+      "version": "3.14.10"
+    },
     "python@3.15": {
       "cellar": "/usr/local/Cellar",
       "image": "python/3.15",
@@ -10172,7 +10293,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T15:53:22Z",
+  "generated_at": "2026-12-07T15:55:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
