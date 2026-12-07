@@ -3871,6 +3871,44 @@
       },
       "version": "2.11.0"
     },
+    "fastfetch": {
+      "cellar": ":any",
+      "image": "fastfetch",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "4399e7d9b72a72aac13fd0bc4a1efae44d13014e684fbf6e55ba1cba95187e0b",
+      "source_url": "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.72.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "llvm_clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "bin/fastfetch"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "yyjson",
+            "pkg_version": "0.13.0",
+            "revision": 0,
+            "version": "0.13.0"
+          }
+        ],
+        "source_modified_time": 1795843371
+      },
+      "version": "2.72.0"
+    },
     "fd": {
       "cellar": ":any_skip_relocation",
       "image": "fd",
@@ -19084,7 +19122,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T20:51:35Z",
+  "generated_at": "2026-12-07T20:52:49Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
