@@ -650,6 +650,105 @@
       },
       "version": "4.0.1"
     },
+    "net-snmp": {
+      "cellar": "/usr/local/Cellar",
+      "image": "net-snmp",
+      "rebuild": 0,
+      "revision": 2,
+      "sha256": "8e3a4d85ed2344090ffd86dd7fcd71b65dea0902bd4cee3ea44d0bd8367b65c2",
+      "source_url": "https://downloads.sourceforge.net/project/net-snmp/net-snmp/5.9.5.2/net-snmp-5.9.5.2.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libnetsnmp.45.dylib",
+          "lib/libnetsnmp.a"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/mib2c",
+          "bin/net-snmp-config",
+          "bin/net-snmp-create-v3-user",
+          "bin/snmpcheck",
+          "bin/snmpconf",
+          "ChangeLog",
+          "include/net-snmp/net-snmp-config.h",
+          "lib/pkgconfig/netsnmp-agent.pc",
+          "lib/pkgconfig/netsnmp.pc",
+          "share/man/man1/mib2c.1",
+          "share/man/man1/snmpcmd.1",
+          "share/man/man3/netsnmp_config_api.3",
+          "share/man/man3/netsnmp_mib_api.3",
+          "share/man/man5/snmp.conf.5",
+          "share/man/man5/snmp_config.5",
+          "share/man/man5/snmpd.conf.5",
+          "share/man/man5/snmpd.examples.5",
+          "share/man/man5/snmpd.internal.5",
+          "share/man/man5/snmptrapd.conf.5",
+          "share/man/man5/variables.5",
+          "share/man/man8/snmpd.8"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/agentxtrap",
+          "bin/encode_keychange",
+          "bin/snmpbulkget",
+          "bin/snmpbulkwalk",
+          "bin/snmpdelta",
+          "bin/snmpdf",
+          "bin/snmpget",
+          "bin/snmpgetnext",
+          "bin/snmpnetstat",
+          "bin/snmppcap",
+          "bin/snmpping",
+          "bin/snmpps",
+          "bin/snmpset",
+          "bin/snmpstatus",
+          "bin/snmptable",
+          "bin/snmptest",
+          "bin/snmptranslate",
+          "bin/snmptrap",
+          "bin/snmpusm",
+          "bin/snmpvacm",
+          "bin/snmpwalk",
+          "lib/libnetsnmp.45.dylib",
+          "lib/libnetsnmpagent.45.dylib",
+          "lib/libnetsnmphelpers.45.dylib",
+          "lib/libnetsnmpmibs.45.dylib",
+          "lib/libnetsnmptrapd.45.dylib",
+          "sbin/snmpd",
+          "sbin/snmptrapd"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1766508875
+      },
+      "version": "5.9.5.2"
+    },
     "ninja": {
       "cellar": ":any_skip_relocation",
       "image": "ninja",
@@ -1310,7 +1409,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-06T23:56:43Z",
+  "generated_at": "2026-12-07T00:01:27Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
