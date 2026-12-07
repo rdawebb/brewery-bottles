@@ -3,7 +3,6 @@
   "apr-util": 47721516604,
   "aws-c-common": 47718249041,
   "boost": 47724129117,
-  "c-ares": 47718249041,
   "curl": 47725474346,
   "curl-impersonate": 47718249041,
   "docker-compose": 47718249041,
