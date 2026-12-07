@@ -875,6 +875,45 @@
       },
       "version": "5.3.20"
     },
+    "bat": {
+      "cellar": ":any",
+      "image": "bat",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "238790d1cf04bb4faa5bf8132d83715dc70cfd4f38ff17776d5177bf0027fab2",
+      "source_url": "https://github.com/sharkdp/bat/archive/refs/tags/v0.27.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/bat"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "oniguruma",
+            "pkg_version": "6.9.10",
+            "revision": 0,
+            "version": "6.9.10"
+          }
+        ],
+        "source_modified_time": 1795850088
+      },
+      "version": "0.27.0"
+    },
     "blake3": {
       "cellar": ":any",
       "image": "blake3",
@@ -6891,7 +6930,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T06:21:39Z",
+  "generated_at": "2026-12-07T06:25:20Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
