@@ -55,9 +55,9 @@
     "seconds": 540
   },
   "python@3.14@3.14.10": {
-    "failures": 2,
+    "failures": 3,
     "reason": "test",
-    "seconds": 835
+    "seconds": 600
   },
   "ruby@4.0.10": {
     "failures": 1,
