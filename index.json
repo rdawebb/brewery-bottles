@@ -1966,6 +1966,46 @@
       },
       "version": "4.1.1"
     },
+    "pcre2": {
+      "cellar": ":any",
+      "image": "pcre2",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ac134ec097ba76a2d2e9d6ea9901d1e0f07243a5e632348da03d550399ceba34",
+      "source_url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/pcre2-config",
+          "lib/pkgconfig/libpcre2-16.pc",
+          "lib/pkgconfig/libpcre2-32.pc",
+          "lib/pkgconfig/libpcre2-8.pc",
+          "lib/pkgconfig/libpcre2-posix.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/pcre2grep",
+          "bin/pcre2test",
+          "lib/libpcre2-16.0.dylib",
+          "lib/libpcre2-32.0.dylib",
+          "lib/libpcre2-8.0.dylib",
+          "lib/libpcre2-posix.3.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1790596947
+      },
+      "version": "10.49"
+    },
     "pkgconf": {
       "cellar": "/usr/local/Cellar",
       "image": "pkgconf",
@@ -2550,7 +2590,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:42:43Z",
+  "generated_at": "2026-12-07T00:44:12Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
