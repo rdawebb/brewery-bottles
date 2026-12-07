@@ -23,5 +23,10 @@
     "failures": 1,
     "reason": "test",
     "seconds": 226
+  },
+  "python@3.14@3.14.10": {
+    "failures": 1,
+    "reason": "test",
+    "seconds": 673
   }
 }
