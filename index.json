@@ -433,6 +433,232 @@
       },
       "version": "0.6.0"
     },
+    "ansible": {
+      "cellar": ":any",
+      "image": "ansible",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "62b9c19e0cb998c6f0328235941a12930a007ad3206d1e83b8f3f35ca6a3247c",
+      "source_url": "https://files.pythonhosted.org/packages/b9/b2/68c7d61794180ea5970855605e076b1091a3755e34bdca58fc091464a6a8/ansible-15.1.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "libexec/bin/ansible",
+          "libexec/bin/ansible-community",
+          "libexec/bin/ansible-config",
+          "libexec/bin/ansible-console",
+          "libexec/bin/ansible-doc",
+          "libexec/bin/ansible-galaxy",
+          "libexec/bin/ansible-inventory",
+          "libexec/bin/ansible-playbook",
+          "libexec/bin/ansible-pull",
+          "libexec/bin/ansible-test",
+          "libexec/bin/ansible-vault",
+          "libexec/bin/convert-json",
+          "libexec/bin/idna",
+          "libexec/bin/inv",
+          "libexec/bin/invoke",
+          "libexec/bin/jp.py",
+          "libexec/bin/jsondiff",
+          "libexec/bin/jsonpatch",
+          "libexec/bin/jsonpointer",
+          "libexec/bin/markdown-it",
+          "libexec/bin/netaddr",
+          "libexec/bin/normalizer",
+          "libexec/bin/openstack-inventory",
+          "libexec/bin/oslo-config-generator",
+          "libexec/bin/oslo-config-validator",
+          "libexec/bin/pbr",
+          "libexec/bin/pygmentize",
+          "libexec/bin/pyserial-miniterm",
+          "libexec/bin/pyserial-ports",
+          "libexec/bin/pyspnego-parse",
+          "libexec/bin/shade-inventory",
+          "libexec/bin/textfsm",
+          "libexec/bin/wsdump",
+          "libexec/lib/python3.15/site-packages/ansible_collections/community/general/plugins/modules/python_requirements_info.py",
+          "libexec/lib/python3.15/site-packages/ansible/_internal/_encryption/_crypt.py",
+          "libexec/lib/python3.15/site-packages/homebrew_deps.pth",
+          "libexec/pyvenv.cfg"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "libexec/lib/python3.15/site-packages/bcrypt/_bcrypt.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/nacl/_sodium.abi3-darwin.so",
+          "libexec/lib/python3.15/site-packages/pylibsshext/_libssh_version.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/pylibsshext/channel.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/pylibsshext/errors.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/pylibsshext/logging.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/pylibsshext/scp.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/pylibsshext/session.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/pylibsshext/sftp.cpython-315-darwin.so",
+          "libexec/lib/python3.15/site-packages/yaml/_yaml.cpython-315-darwin.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "certifi",
+            "pkg_version": "2026.11.20",
+            "revision": 0,
+            "version": "2026.11.20"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pycparser",
+            "pkg_version": "3.12",
+            "revision": 0,
+            "version": "3.12"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "cffi",
+            "pkg_version": "2.1.1_1",
+            "revision": 1,
+            "version": "2.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "cryptography",
+            "pkg_version": "51.0.1",
+            "revision": 0,
+            "version": "51.0.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libsodium",
+            "pkg_version": "1.0.22",
+            "revision": 0,
+            "version": "1.0.22"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libssh",
+            "pkg_version": "0.12.2_1",
+            "revision": 1,
+            "version": "0.12.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libyaml",
+            "pkg_version": "0.2.7",
+            "revision": 0,
+            "version": "0.2.7"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pydantic",
+            "pkg_version": "2.14.4",
+            "revision": 0,
+            "version": "2.14.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sqlite",
+            "pkg_version": "3.54.1",
+            "revision": 0,
+            "version": "3.54.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "python@3.15",
+            "pkg_version": "3.15.2",
+            "revision": 0,
+            "version": "3.15.2"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "tree",
+            "pkg_version": "2.3.2",
+            "revision": 0,
+            "version": "2.3.2"
+          }
+        ],
+        "source_modified_time": 1796161837
+      },
+      "version": "15.1.0"
+    },
     "aom": {
       "cellar": ":any",
       "image": "aom",
@@ -18858,7 +19084,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T20:38:03Z",
+  "generated_at": "2026-12-07T20:46:12Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
