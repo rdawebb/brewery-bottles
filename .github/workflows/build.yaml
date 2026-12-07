@@ -54,11 +54,17 @@ jobs:
 
       - name: Set up brew with a shallow homebrew/core
         run: |
-          # Drops azure-cli to prevent 'brew update' migrating it to cask version
-          brew uninstall --formula --force azure-cli || true
-          # Drops rustup to prevent the runner's rustc shadowing the built rust
-          brew uninstall --formula --force rustup || true
+          # Drops the runner's formulae, as a configure script that finds one links it undeclared;
+          # also stops 'brew update' migrating azure-cli to its cask; brew reinstalls what any build needs
+          brew list --formula | xargs brew uninstall --formula --force --ignore-dependencies
+          # Drops the config files uninstall keeps, as a build's `make install` may keep an old one
+          # in place of its own, so the formula's inreplace finds nothing
+          find "$(brew --prefix)/etc" -mindepth 1 -delete
+          # Drops rustup's toolchain to prevent the runner's rustc shadowing the built rust
           rm -rf ~/.cargo/bin ~/.rustup
+          # brew's own links went with the uninstall, so any left are the runner's and would block brew link
+          # (its Pythons', AWS CLI's); the uv venv points at its interpreter, not these links
+          sudo find /usr/local/bin -type l -delete
           # brew's post-install mkpaths $HOMEBREW_PREFIX/libexec, which fails in a
           # root-owned /usr/local (Homebrew/brew#24622); drop once brew stops needing it
           sudo install -d -o "$USER" -g admin /usr/local/libexec
@@ -184,6 +190,8 @@ jobs:
       - name: Test
         id: test
         run: |
+          # --build-bottle skips post-install, which some tests need (python@3.10's pip, ruby's dylib ID)
+          brew postinstall "$FORMULA"
           brew test "$FORMULA"
           brew linkage --test "$FORMULA"
 

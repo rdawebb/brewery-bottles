@@ -41,15 +41,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TOKEN: ${{ github.token }}
         run: |
-          runs() {
-            gh run list -R "$GITHUB_REPOSITORY" -w drain.yaml -s "$1" -L 1000 \
-              --json databaseId -q '.[].databaseId'
+          # Every unfinished run
+          live() {
+            gh run list -R "$GITHUB_REPOSITORY" -w drain.yaml -L 1000 --json databaseId,status \
+              -q '.[] | select(.status != "completed") | .databaseId'
           }
 
           # `-e` doesn't apply in a function called as a condition, so each step checks itself.
           # A failed listing must stop it, as it would make every claim look dead.
           plan() {
-            LIVE=$(runs queued && runs in_progress) || return
+            LIVE=$(live) || return
             export LIVE
             scripts/pages.sh bash -c 'uv run python -m bottles gap --pages pages \
               --claim "$GITHUB_RUN_ID" --live $LIVE > plan.json'
