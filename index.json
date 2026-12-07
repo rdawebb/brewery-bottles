@@ -10200,6 +10200,50 @@
       },
       "version": "3.135"
     },
+    "opencode": {
+      "cellar": ":any_skip_relocation",
+      "image": "opencode",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "6a3b4cd102a1a8ca35833e098ff0f5ccb2e613d80fca1575868d6c06f25847a7",
+      "source_url": "https://github.com/anomalyco/opencode/archive/refs/tags/v2.4.5.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ripgrep",
+            "pkg_version": "16.0.0",
+            "revision": 0,
+            "version": "16.0.0"
+          }
+        ],
+        "source_modified_time": 1796422993
+      },
+      "version": "2.4.5"
+    },
     "openexr": {
       "cellar": ":any",
       "image": "openexr",
@@ -15015,7 +15059,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T19:10:00Z",
+  "generated_at": "2026-12-07T19:17:48Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
