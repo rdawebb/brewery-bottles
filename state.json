@@ -45,9 +45,9 @@
     "seconds": 516
   },
   "python@3.14@3.14.10": {
-    "failures": 1,
+    "failures": 2,
     "reason": "test",
-    "seconds": 673
+    "seconds": 835
   },
   "webp@1.6.0": {
     "failures": 1,
