@@ -1,6 +1,7 @@
 {
   "cryptography": 47884781759,
   "curl-impersonate": 47894272431,
+  "gnutls": 47896090232,
   "harfbuzz": 47881202007,
   "jpeg-xl": 47876558938,
   "node": 47876373548,
