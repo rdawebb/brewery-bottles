@@ -540,6 +540,80 @@
       },
       "version": "1.6.6"
     },
+    "asciidoctor": {
+      "cellar": ":any_skip_relocation",
+      "image": "asciidoctor",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "3e04d370938a03191595c304716c481bdc8c3478b9fc81a70d4bed539516fc87",
+      "source_url": "https://github.com/asciidoctor/asciidoctor/archive/refs/tags/v2.0.26.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/asciidoctor",
+          "bin/asciidoctor-pdf",
+          "libexec/bin/ascii85",
+          "libexec/bin/asciidoctor",
+          "libexec/bin/asciidoctor-pdf",
+          "libexec/bin/asciidoctor-pdf-optimize",
+          "libexec/bin/coderay",
+          "libexec/bin/pdf_callbacks",
+          "libexec/bin/pdf_object",
+          "libexec/bin/pdf_text",
+          "libexec/bin/rougify",
+          "libexec/bin/tt"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libyaml",
+            "pkg_version": "0.2.7",
+            "revision": 0,
+            "version": "0.2.7"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ruby",
+            "pkg_version": "4.0.10",
+            "revision": 0,
+            "version": "4.0.10"
+          }
+        ],
+        "source_modified_time": 1761270582
+      },
+      "version": "2.0.26"
+    },
     "atuin": {
       "cellar": ":any_skip_relocation",
       "image": "atuin",
@@ -12567,7 +12641,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T17:06:47Z",
+  "generated_at": "2026-12-07T17:11:34Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
