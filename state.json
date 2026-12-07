@@ -80,8 +80,8 @@
     "seconds": 24
   },
   "zig@0.16@0.16.0": {
-    "failures": 1,
+    "failures": 2,
     "reason": "build",
-    "seconds": 78
+    "seconds": 110
   }
 }
