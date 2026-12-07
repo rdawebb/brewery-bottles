@@ -3425,6 +3425,35 @@
       },
       "version": "1.100.1"
     },
+    "sdl3": {
+      "cellar": ":any",
+      "image": "sdl3",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "e4e8ce86566e25f5e5c4524e75138cd818ebea53ff33cba00ad94d27de41148d",
+      "source_url": "https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libSDL3.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796084817
+      },
+      "version": "3.4.22"
+    },
     "snappy": {
       "cellar": ":any",
       "image": "snappy",
@@ -3681,7 +3710,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:07:09Z",
+  "generated_at": "2026-12-07T02:11:59Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
