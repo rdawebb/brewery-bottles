@@ -1556,6 +1556,40 @@
       },
       "version": "23.1.7"
     },
+    "libpng": {
+      "cellar": ":any",
+      "image": "libpng",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "5b524efd70db948b4c275c44475a1b6554c9a0fd49d6d794cbf170e4f669c7f2",
+      "source_url": "https://downloads.sourceforge.net/project/libpng/libpng16/1.6.59/libpng-1.6.59.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/libpng16-config",
+          "lib/pkgconfig/libpng.pc",
+          "lib/pkgconfig/libpng16.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/pngfix",
+          "lib/libpng16.16.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1790629090
+      },
+      "version": "1.6.59"
+    },
     "libssh": {
       "cellar": ":any",
       "image": "libssh",
@@ -2922,7 +2956,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:04:58Z",
+  "generated_at": "2026-12-07T01:07:32Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
