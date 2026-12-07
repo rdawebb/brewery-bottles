@@ -4108,6 +4108,138 @@
       },
       "version": "1.5.1"
     },
+    "httpd": {
+      "cellar": "/usr/local/Cellar",
+      "image": "httpd",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f7baa774aa5caa6b5e0becae6a7c2e7fdaa43ff24201ce6883b34dc481723661",
+      "source_url": "https://www.apache.org/dyn/closer.lua?path=httpd/httpd-2.4.71.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/httpd",
+          "bin/suexec",
+          "lib/httpd/modules/mod_mime.so",
+          "lib/httpd/modules/mod_suexec.so",
+          "lib/httpd/modules/mod_unixd.so"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/apachectl",
+          "bin/apxs",
+          "lib/httpd/build/config.nice",
+          ".bottle/etc/httpd/extra/httpd-autoindex.conf",
+          ".bottle/etc/httpd/extra/httpd-dav.conf",
+          ".bottle/etc/httpd/extra/httpd-manual.conf",
+          ".bottle/etc/httpd/extra/httpd-mpm.conf",
+          ".bottle/etc/httpd/extra/httpd-multilang-errordoc.conf",
+          ".bottle/etc/httpd/extra/httpd-ssl.conf",
+          ".bottle/etc/httpd/extra/httpd-vhosts.conf",
+          ".bottle/etc/httpd/httpd.conf",
+          ".bottle/etc/httpd/original/extra/httpd-autoindex.conf",
+          ".bottle/etc/httpd/original/extra/httpd-dav.conf",
+          ".bottle/etc/httpd/original/extra/httpd-manual.conf",
+          ".bottle/etc/httpd/original/extra/httpd-mpm.conf",
+          ".bottle/etc/httpd/original/extra/httpd-multilang-errordoc.conf",
+          ".bottle/etc/httpd/original/extra/httpd-ssl.conf",
+          ".bottle/etc/httpd/original/extra/httpd-vhosts.conf",
+          ".bottle/etc/httpd/original/httpd.conf",
+          "include/httpd/ap_config_auto.h",
+          "include/httpd/ap_config_layout.h",
+          "lib/httpd/build/config_vars.mk",
+          "sh.brew.httpd.plist",
+          "sh.brew.httpd.service"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-110-g80d61bb",
+        "linkage_files": [
+          "bin/ab",
+          "bin/checkgid",
+          "bin/fcgistarter",
+          "bin/htcacheclean",
+          "bin/htdbm",
+          "bin/htdigest",
+          "bin/htpasswd",
+          "bin/httpd",
+          "bin/httxt2dbm",
+          "bin/logresolve",
+          "bin/rotatelogs",
+          "lib/httpd/modules/mod_brotli.so",
+          "lib/httpd/modules/mod_http2.so",
+          "lib/httpd/modules/mod_ssl.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "apr",
+            "pkg_version": "1.7.6",
+            "revision": 0,
+            "version": "1.7.6"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "apr-util",
+            "pkg_version": "1.6.6",
+            "revision": 0,
+            "version": "1.6.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libnghttp2",
+            "pkg_version": "1.71.0",
+            "revision": 0,
+            "version": "1.71.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          }
+        ],
+        "source_modified_time": 1794194326
+      },
+      "version": "2.4.71"
+    },
     "icu4c@78": {
       "cellar": ":any",
       "image": "icu4c/78",
@@ -10609,7 +10741,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T16:13:43Z",
+  "generated_at": "2026-12-07T16:14:10Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
