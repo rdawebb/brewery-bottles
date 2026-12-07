@@ -927,6 +927,100 @@
       },
       "version": "0.75.0"
     },
+    "gettext": {
+      "cellar": "/usr/local/Cellar",
+      "image": "gettext",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "bd19f73c2e59215d1502149fbcc7fa9248631edc5cb1d8ddc7db067287779bbe",
+      "source_url": "https://ftpmirror.gnu.org/gettext/gettext-1.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/msgfmt",
+          "bin/msginit",
+          "bin/msgunfmt",
+          "lib/libgettextlib-1.0.dylib",
+          "lib/libgettextlib.a",
+          "lib/libgettextsrc-1.0.dylib",
+          "lib/libgettextsrc.a"
+        ],
+        "built_on": {
+          "clt": "16.2.0.0.1.1733547573",
+          "cpu_family": "penryn",
+          "os": "Macintosh",
+          "os_version": "macOS 14.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.2"
+        },
+        "changed_files": [
+          "bin/autopoint",
+          "bin/gettextize",
+          "libexec/gettext/user-email",
+          "share/doc/gettext/examples/installpaths",
+          "share/man/man1/gettext.1",
+          "share/man/man1/ngettext.1",
+          "share/man/man1/printf_gettext.1",
+          "share/man/man1/printf_ngettext.1"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "6.0.6-44-g72c1319",
+        "linkage_files": [
+          "bin/envsubst",
+          "bin/gettext",
+          "bin/msgattrib",
+          "bin/msgcat",
+          "bin/msgcmp",
+          "bin/msgcomm",
+          "bin/msgconv",
+          "bin/msgen",
+          "bin/msgexec",
+          "bin/msgfilter",
+          "bin/msgfmt",
+          "bin/msggrep",
+          "bin/msginit",
+          "bin/msgmerge",
+          "bin/msgpre",
+          "bin/msgunfmt",
+          "bin/msguniq",
+          "bin/ngettext",
+          "bin/printf_gettext",
+          "bin/printf_ngettext",
+          "bin/recode-sr-latin",
+          "bin/spit",
+          "bin/xgettext",
+          "lib/libasprintf.0.dylib",
+          "lib/libgettextlib-1.0.dylib",
+          "lib/libgettextpo.0.dylib",
+          "lib/libgettextsrc-1.0.dylib",
+          "lib/libintl.8.dylib",
+          "lib/libtextstyle.0.dylib",
+          "libexec/gettext/cldr-plurals",
+          "libexec/gettext/hostname",
+          "libexec/gettext/urlget"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "declared_directly": true,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "bottle_rebuild": 0,
+            "declared_directly": true,
+            "full_name": "libunistring",
+            "pkg_version": "1.4.2",
+            "revision": 0,
+            "version": "1.4.2"
+          }
+        ],
+        "source_modified_time": 1769644482
+      },
+      "version": "1.0"
+    },
     "ggml": {
       "cellar": "/usr/local/Cellar",
       "image": "ggml",
@@ -4479,7 +4573,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T03:34:17Z",
+  "generated_at": "2026-12-07T03:39:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
