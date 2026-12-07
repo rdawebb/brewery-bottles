@@ -8372,8 +8372,8 @@
       "image": "libgcrypt",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "3698c844a36abf8e02038e8cb376d571e4910c9b2552d6adfda62a4964c5d2bc",
-      "source_url": "https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.4.tar.bz2",
+      "sha256": "55e3498120976678f7017ca6a33033a9c8e45489b3bed256c37782438dcabd75",
+      "source_url": "https://gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.12.5.tar.bz2",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -8429,9 +8429,9 @@
             "version": "1.62"
           }
         ],
-        "source_modified_time": 1789125624
+        "source_modified_time": 1796652497
       },
-      "version": "1.12.4"
+      "version": "1.12.5"
     },
     "libgit2": {
       "cellar": ":any",
@@ -19122,7 +19122,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T20:52:49Z",
+  "generated_at": "2026-12-07T21:02:11Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
