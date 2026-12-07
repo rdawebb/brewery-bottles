@@ -65,6 +65,45 @@ def ref_name(pkg_version: str, rebuild: int) -> str:
     return f"{pkg_version}.sequoia" + (f".{rebuild}" if rebuild else "")
 
 
+def truncate_license(license: str, limit: int = 255) -> str:
+    """Shorten a licence to fit GHCR.
+
+    GHCR rejects a `licenses` annotation of 256 characters or more with "unknown error".
+
+    Args:
+        license: the SPDX licence expression.
+        limit: the longest value to return.
+
+    Returns:
+        `license` if it fits; else the top-level `AND` parts that fit, plus a truncated marker,
+        as a prefix of `A AND B AND ...` still holds; else Homebrew's cannot-represent value, as
+        dropping `OR` alternatives would change the licence.
+    """
+    if len(license) <= limit:
+        return license
+
+    # Re-join any part split inside brackets, so each stays a balanced expression
+    parts: list[str] = []
+    for segment in license.split(" AND "):
+        if parts and parts[-1].count("(") > parts[-1].count(")"):
+            parts[-1] += f" AND {segment}"
+        else:
+            parts.append(segment)
+
+    marker = "LicenseRef-Homebrew-truncated"
+    kept: list[str] = []
+    for part in parts if len(parts) > 1 else []:
+        if len(" AND ".join([*kept, part, marker])) > limit:
+            break
+        kept.append(part)
+
+    return (
+        " AND ".join([*kept, marker])
+        if kept
+        else "LicenseRef-Homebrew-cannot-represent"
+    )
+
+
 def annotations(formula: dict, source_url: str) -> dict[str, str]:
     """Return the image annotations: this repo (which links the package), version, licence and source.
 
@@ -78,7 +117,8 @@ def annotations(formula: dict, source_url: str) -> dict[str, str]:
     notes = {
         "org.opencontainers.image.source": REPO_URL,
         "org.opencontainers.image.version": formula["pkg_version"],
-        "org.opencontainers.image.licenses": formula["license"],
+        "org.opencontainers.image.licenses": formula["license"]
+        and truncate_license(formula["license"]),
         SOURCE_URL: source_url,
     }
 
