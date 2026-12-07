@@ -1560,6 +1560,63 @@
       },
       "version": "1.27"
     },
+    "libevent": {
+      "cellar": ":any",
+      "image": "libevent",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "79f2aecfc16d65b77714691212b80ab07081b0057b8f70e7aae1eecc4e1ddde8",
+      "source_url": "https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libevent.pc",
+          "lib/pkgconfig/libevent_core.pc",
+          "lib/pkgconfig/libevent_extra.pc",
+          "lib/pkgconfig/libevent_openssl.pc",
+          "lib/pkgconfig/libevent_pthreads.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libevent-2.1.7.dylib",
+          "lib/libevent_core-2.1.7.dylib",
+          "lib/libevent_extra-2.1.7.dylib",
+          "lib/libevent_openssl-2.1.7.dylib",
+          "lib/libevent_pthreads-2.1.7.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1782907824
+      },
+      "version": "2.1.13"
+    },
     "libffi": {
       "cellar": ":any",
       "image": "libffi",
@@ -3481,7 +3538,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:50:19Z",
+  "generated_at": "2026-12-07T01:52:23Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
