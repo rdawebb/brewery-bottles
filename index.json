@@ -1450,6 +1450,98 @@
       },
       "version": "12.2.1"
     },
+    "fontconfig": {
+      "cellar": "/usr/local/Cellar",
+      "image": "fontconfig",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2c2e00634e746156e18f6764690586272aa0ac3a600c25e14240d07aa77adf79",
+      "source_url": "https://gitlab.freedesktop.org/fontconfig/fontconfig/-/archive/2.18.4/fontconfig-2.18.4.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libfontconfig.1.dylib"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/fontconfig.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/fc-cache",
+          "bin/fc-cat",
+          "bin/fc-conflist",
+          "bin/fc-genconf",
+          "bin/fc-list",
+          "bin/fc-match",
+          "bin/fc-pattern",
+          "bin/fc-query",
+          "bin/fc-scan",
+          "bin/fc-validate",
+          "lib/libfontconfig.1.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libpng",
+            "pkg_version": "1.6.59",
+            "revision": 0,
+            "version": "1.6.59"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "freetype",
+            "pkg_version": "2.15.0",
+            "revision": 0,
+            "version": "2.15.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          }
+        ],
+        "source_modified_time": 1795002783
+      },
+      "version": "2.18.4"
+    },
     "freetds": {
       "cellar": "/usr/local/Cellar",
       "image": "freetds",
@@ -6492,7 +6584,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T05:38:33Z",
+  "generated_at": "2026-12-07T05:43:29Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
