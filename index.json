@@ -4169,6 +4169,81 @@
       },
       "version": "1.8.14"
     },
+    "libxrender": {
+      "cellar": ":any",
+      "image": "libxrender",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "5ecbca831a9e0aca166f92ce8be0976ef218e9de6da0424c3f7d871d154954d8",
+      "source_url": "https://xorg.freedesktop.org/archive/individual/lib/libXrender-0.9.13.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/xrender.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-95-gaeb8a4a",
+        "linkage_files": [
+          "lib/libXrender.1.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xorgproto",
+            "pkg_version": "2026.1",
+            "revision": 0,
+            "version": "2026.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxau",
+            "pkg_version": "1.0.12",
+            "revision": 0,
+            "version": "1.0.12"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxdmcp",
+            "pkg_version": "1.1.5",
+            "revision": 0,
+            "version": "1.1.5"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxcb",
+            "pkg_version": "1.17.0",
+            "revision": 0,
+            "version": "1.17.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libx11",
+            "pkg_version": "1.8.14",
+            "revision": 0,
+            "version": "1.8.14"
+          }
+        ],
+        "source_modified_time": 1792182485
+      },
+      "version": "0.9.13"
+    },
     "libyaml": {
       "cellar": ":any",
       "image": "libyaml",
@@ -7749,7 +7824,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T07:35:15Z",
+  "generated_at": "2026-12-07T07:35:30Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
