@@ -3525,6 +3525,48 @@
       },
       "version": "0.65.1"
     },
+    "vulkan-loader": {
+      "cellar": ":any",
+      "image": "vulkan-loader",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "8e5b19f8af2f78c2dab4ecdf1d9c897ade5ae781489f35d373f056600ff5596a",
+      "source_url": "https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/vulkan.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libvulkan.1.4.363.dylib",
+          "loader/vulkan.framework/Versions/A/vulkan"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "vulkan-headers",
+            "pkg_version": "1.4.363.0",
+            "revision": 0,
+            "version": "1.4.363.0"
+          }
+        ],
+        "source_modified_time": 1789748904
+      },
+      "version": "1.4.363.0"
+    },
     "xz": {
       "cellar": ":any",
       "image": "xz",
@@ -3639,7 +3681,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:06:05Z",
+  "generated_at": "2026-12-07T02:07:09Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
