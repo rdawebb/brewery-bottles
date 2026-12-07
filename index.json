@@ -2187,6 +2187,75 @@
       },
       "version": "4.5.1"
     },
+    "cocoapods": {
+      "cellar": ":any_skip_relocation",
+      "image": "cocoapods",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "6af2727adefb1b0f7c611984283b1f728b65eb6becdadc984ef30b41f659ff3a",
+      "source_url": "https://github.com/CocoaPods/CocoaPods/archive/refs/tags/1.17.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/pod",
+          "bin/xcodeproj",
+          "libexec/bin/fuzzy_match",
+          "libexec/bin/httpclient",
+          "libexec/bin/pod",
+          "libexec/bin/sandbox-pod",
+          "libexec/bin/xcodeproj"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libyaml",
+            "pkg_version": "0.2.7",
+            "revision": 0,
+            "version": "0.2.7"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ruby",
+            "pkg_version": "4.0.10",
+            "revision": 0,
+            "version": "4.0.10"
+          }
+        ],
+        "source_modified_time": 1783373749
+      },
+      "version": "1.17.0"
+    },
     "coreutils": {
       "cellar": "/usr/local/Cellar",
       "image": "coreutils",
@@ -12498,7 +12567,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T17:06:19Z",
+  "generated_at": "2026-12-07T17:06:47Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
