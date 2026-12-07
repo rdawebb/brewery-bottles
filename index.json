@@ -553,6 +553,37 @@
       },
       "version": "1.9.7"
     },
+    "libnghttp3": {
+      "cellar": ":any",
+      "image": "libnghttp3",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f24b8418ff8dabbd310f4eff959ce302615568eed51a99960e77bfa386bf94a6",
+      "source_url": "https://github.com/ngtcp2/nghttp3/releases/download/v1.19.0/nghttp3-1.19.0.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libnghttp3.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libnghttp3.9.9.1.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1793614311
+      },
+      "version": "1.19.0"
+    },
     "libngtcp2": {
       "cellar": ":any",
       "image": "libngtcp2",
@@ -1826,7 +1857,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:19:37Z",
+  "generated_at": "2026-12-07T00:21:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
