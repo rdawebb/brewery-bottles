@@ -25,9 +25,9 @@
     "seconds": 161
   },
   "p11-kit@0.26.6": {
-    "failures": 2,
+    "failures": 3,
     "reason": "test",
-    "seconds": 129
+    "seconds": 160
   },
   "python@3.10@3.10.22_1": {
     "failures": 2,
