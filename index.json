@@ -555,6 +555,101 @@
       },
       "version": "12.2.1"
     },
+    "freetds": {
+      "cellar": "/usr/local/Cellar",
+      "image": "freetds",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "819564bee4c366cf3bae643b455d1947a5b4ad135e7973b79c1d11a3c7f2545e",
+      "source_url": "https://www.freetds.org/files/stable/freetds-1.6.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/tdspool",
+          "bin/tsql",
+          "lib/libct.4.dylib",
+          "lib/libct.a",
+          "lib/libsybdb.5.dylib",
+          "lib/libsybdb.a",
+          "lib/libtdsodbc.0.so",
+          "lib/libtdsodbc.a"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "share/man/man5/freetds.conf.5"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/bsqldb",
+          "bin/bsqlodbc",
+          "bin/datacopy",
+          "bin/defncopy",
+          "bin/fisql",
+          "bin/freebcp",
+          "bin/tdspool",
+          "bin/tsql",
+          "lib/libct.4.dylib",
+          "lib/libsybdb.5.dylib",
+          "lib/libtdsodbc.0.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "m4",
+            "pkg_version": "1.4.21",
+            "revision": 0,
+            "version": "1.4.21"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libtool",
+            "pkg_version": "2.6.2",
+            "revision": 0,
+            "version": "2.6.2"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "unixodbc",
+            "pkg_version": "2.3.14",
+            "revision": 0,
+            "version": "2.3.14"
+          }
+        ],
+        "source_modified_time": 1795990787
+      },
+      "version": "1.6"
+    },
     "fzf": {
       "cellar": ":any_skip_relocation",
       "image": "fzf",
@@ -2371,7 +2466,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:33:47Z",
+  "generated_at": "2026-12-07T00:34:41Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
