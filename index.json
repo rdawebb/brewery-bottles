@@ -3334,6 +3334,166 @@
       },
       "version": "1.13.2"
     },
+    "nmap": {
+      "cellar": "/usr/local/Cellar",
+      "image": "nmap",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2993c24027d9779939fa80fca78ffcfb07debbdd24b990f05ebd084af15fbd06",
+      "source_url": "https://nmap.org/dist/nmap-7.993.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/ncat",
+          "bin/nmap"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/ndiff",
+          "share/man/de/man1/nmap.1",
+          "share/man/es/man1/nmap.1",
+          "share/man/fr/man1/nmap.1",
+          "share/man/hr/man1/nmap.1",
+          "share/man/hu/man1/nmap.1",
+          "share/man/it/man1/nmap.1",
+          "share/man/ja/man1/nmap.1",
+          "share/man/man1/nmap.1",
+          "share/man/pl/man1/nmap.1",
+          "share/man/pt_BR/man1/nmap.1",
+          "share/man/pt_PT/man1/nmap.1",
+          "share/man/ro/man1/nmap.1",
+          "share/man/ru/man1/nmap.1",
+          "share/man/sk/man1/nmap.1",
+          "share/man/zh/man1/nmap.1",
+          "share/nmap/nselib/dicom.lua",
+          "share/nmap/nselib/nmap.luadoc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/ncat",
+          "bin/nmap",
+          "bin/nping"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "liblinear",
+            "pkg_version": "2.50",
+            "revision": 0,
+            "version": "2.50"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libssh2",
+            "pkg_version": "1.11.1_7",
+            "revision": 7,
+            "version": "1.11.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "lua",
+            "pkg_version": "5.5.1",
+            "revision": 0,
+            "version": "5.5.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sqlite",
+            "pkg_version": "3.54.1",
+            "revision": 0,
+            "version": "3.54.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "python@3.15",
+            "pkg_version": "3.15.2",
+            "revision": 0,
+            "version": "3.15.2"
+          }
+        ],
+        "source_modified_time": 1792765098
+      },
+      "version": "7.993"
+    },
     "nspr": {
       "cellar": ":any",
       "image": "nspr",
@@ -5128,7 +5288,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T04:25:13Z",
+  "generated_at": "2026-12-07T04:26:09Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
