@@ -4034,6 +4034,78 @@
       },
       "version": "19.0"
     },
+    "libslirp": {
+      "cellar": ":any",
+      "image": "libslirp",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "fd7a7ce1d83a65bd8be14fcf3e8f42b3760c7b0c97424766e13b0dbddc8fe335",
+      "source_url": "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/slirp.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-95-gaeb8a4a",
+        "linkage_files": [
+          "lib/libslirp.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "glib",
+            "pkg_version": "2.90.2",
+            "revision": 0,
+            "version": "2.90.2"
+          }
+        ],
+        "source_modified_time": 1796255137
+      },
+      "version": "4.9.8"
+    },
     "libssh": {
       "cellar": ":any",
       "image": "libssh",
@@ -8039,7 +8111,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T07:50:07Z",
+  "generated_at": "2026-12-07T07:52:26Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
