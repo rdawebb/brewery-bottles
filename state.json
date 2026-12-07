@@ -1,4 +1,9 @@
 {
+  "apr-util@1.6.6": {
+    "failures": 1,
+    "reason": "test",
+    "seconds": 54
+  },
   "llvm@23.1.7_1": {
     "failures": 1,
     "reason": "timeout",
