@@ -604,6 +604,55 @@
       },
       "version": "1.26.0"
     },
+    "libssh": {
+      "cellar": ":any",
+      "image": "libssh",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "69683f815ddec120efb8a200d2b747029ecb8e9cbc9ec36804f25ecdce5a3fa1",
+      "source_url": "https://www.libssh.org/files/0.12/libssh-0.12.2.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libssh.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libssh.4.12.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1785238987
+      },
+      "version": "0.12.2"
+    },
     "libssh2": {
       "cellar": ":any",
       "image": "libssh2",
@@ -1777,7 +1826,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:18:25Z",
+  "generated_at": "2026-12-07T00:19:37Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
