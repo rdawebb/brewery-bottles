@@ -9,6 +9,11 @@
     "reason": "build",
     "seconds": 30
   },
+  "curl-impersonate@2.4.2": {
+    "failures": 1,
+    "reason": "test",
+    "seconds": 394
+  },
   "folly@2026.11.30.00": {
     "failures": 3,
     "reason": "build",
