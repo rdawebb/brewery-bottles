@@ -3596,6 +3596,33 @@
       },
       "version": "1.4.363.0"
     },
+    "xclogparser": {
+      "cellar": ":any_skip_relocation",
+      "image": "xclogparser",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "fb7a5a439d098a602ee01d44764d8f318eae35fbe1d78f1c318065501b207ace",
+      "source_url": "https://github.com/MobileNativeFoundation/XCLogParser/archive/refs/tags/v0.2.50.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1793120485
+      },
+      "version": "0.2.50"
+    },
     "xz": {
       "cellar": ":any",
       "image": "xz",
@@ -3710,7 +3737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:11:59Z",
+  "generated_at": "2026-12-07T02:18:55Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
