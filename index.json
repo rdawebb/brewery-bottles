@@ -258,6 +258,36 @@
       },
       "version": "1.27.4"
     },
+    "helm": {
+      "cellar": ":any_skip_relocation",
+      "image": "helm",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "58eec0cecfdf09ed5ea07255284f92e046f0c6e9656815d46be3856ea3319705",
+      "source_url": "https://github.com/helm/helm.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source": {
+          "scm_revision": "8346aaa55e7161f7c547212d0a87f01367976727"
+        },
+        "source_modified_time": 1794542600
+      },
+      "version": "4.3.2"
+    },
     "hiredis": {
       "cellar": ":any",
       "image": "hiredis",
@@ -1747,7 +1777,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:13:50Z",
+  "generated_at": "2026-12-07T00:18:25Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
