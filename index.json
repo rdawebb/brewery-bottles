@@ -1,5 +1,57 @@
 {
   "bottles": {
+    "automake": {
+      "cellar": ":any_skip_relocation",
+      "image": "automake",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "99d6c8f2a7f8b64cd8b1ad985f015e076ba61ccc0bcac53fbf24fe100fbd4b82",
+      "source_url": "https://ftpmirror.gnu.org/automake/automake-1.20.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/aclocal",
+          "bin/aclocal-1.20",
+          "bin/automake",
+          "bin/automake-1.20",
+          "share/automake-1.20/Automake/Config.pm"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "m4",
+            "pkg_version": "1.4.21",
+            "revision": 0,
+            "version": "1.4.21"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "autoconf",
+            "pkg_version": "2.73",
+            "revision": 0,
+            "version": "2.73"
+          }
+        ],
+        "source_modified_time": 1794064472
+      },
+      "version": "1.20"
+    },
     "blake3": {
       "cellar": ":any",
       "image": "blake3",
@@ -1611,7 +1663,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:09:50Z",
+  "generated_at": "2026-12-07T00:11:27Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
