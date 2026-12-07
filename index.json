@@ -10200,6 +10200,47 @@
       },
       "version": "3.135"
     },
+    "ollama": {
+      "cellar": ":any",
+      "image": "ollama",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "eaa8553d60a07ce9ab5d17e2df59803abfa578941f18f71c14ed6f991bcaa36d",
+      "source_url": "https://github.com/ollama/ollama.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "sh.brew.ollama.plist",
+          "sh.brew.ollama.service"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "libexec/lib/ollama/libggml-base.1.1.1.dylib",
+          "libexec/lib/ollama/libggml.1.1.1.dylib",
+          "libexec/lib/ollama/libllama-common.1.1.0.dylib",
+          "libexec/lib/ollama/libllama-quantize-impl.dylib",
+          "libexec/lib/ollama/libllama-server-impl.dylib",
+          "libexec/lib/ollama/libllama.1.1.0.dylib",
+          "libexec/lib/ollama/libmtmd.1.1.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source": {
+          "scm_revision": "e0e730131950d51c7a75b4381237212d9d1652e1"
+        },
+        "source_modified_time": 1796344146
+      },
+      "version": "0.40.21"
+    },
     "opencode": {
       "cellar": ":any_skip_relocation",
       "image": "opencode",
@@ -15059,7 +15100,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T19:17:48Z",
+  "generated_at": "2026-12-07T19:18:24Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
