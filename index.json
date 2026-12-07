@@ -584,6 +584,38 @@
       },
       "version": "29.10.1"
     },
+    "expat": {
+      "cellar": ":any",
+      "image": "expat",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "9588e9dd0dfc2beda1d04e695c77ff52d496ed6169cb44828834044d976cfa74",
+      "source_url": "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/expat.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/xmlwf",
+          "lib/libexpat.1.14.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795456618
+      },
+      "version": "2.11.0"
+    },
     "fmt": {
       "cellar": ":any",
       "image": "fmt",
@@ -2770,7 +2802,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:54:54Z",
+  "generated_at": "2026-12-07T00:56:07Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
