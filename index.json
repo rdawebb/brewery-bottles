@@ -1683,7 +1683,7 @@
       "image": "helm",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "58eec0cecfdf09ed5ea07255284f92e046f0c6e9656815d46be3856ea3319705",
+      "sha256": "4e90c022db07cb8105909d8681a7fc12a209a7ae2162df9765d79f3ee4b86291",
       "source_url": "https://github.com/helm/helm.git",
       "tab": {
         "arch": "x86_64",
@@ -1702,11 +1702,11 @@
         "linkage_files": [],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "8346aaa55e7161f7c547212d0a87f01367976727"
+          "scm_revision": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c"
         },
-        "source_modified_time": 1794542600
+        "source_modified_time": 1796594321
       },
-      "version": "4.3.2"
+      "version": "4.3.3"
     },
     "hiredis": {
       "cellar": ":any",
@@ -5090,7 +5090,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T04:03:30Z",
+  "generated_at": "2026-12-07T04:11:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
