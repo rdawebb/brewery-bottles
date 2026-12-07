@@ -11302,6 +11302,36 @@
       },
       "version": "1.29.2"
     },
+    "pydantic": {
+      "cellar": ":any",
+      "image": "pydantic",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "047466b29dd6ab24bf03064a50b28ad10006e08f4f6e25dc9515c56a26fb5ec6",
+      "source_url": "https://files.pythonhosted.org/packages/8e/25/3ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6/pydantic-2.14.4.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "lib/python3.14/site-packages/pydantic_core/_pydantic_core.cpython-314-darwin.so",
+          "lib/python3.15/site-packages/pydantic_core/_pydantic_core.cpython-315-darwin.so"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795093062
+      },
+      "version": "2.14.4"
+    },
     "pyenv": {
       "cellar": ":any",
       "image": "pyenv",
@@ -14518,7 +14548,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T18:45:07Z",
+  "generated_at": "2026-12-07T18:45:43Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"

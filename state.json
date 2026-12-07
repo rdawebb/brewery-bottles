@@ -33,10 +33,5 @@
     "failures": 2,
     "reason": "build",
     "seconds": 17
-  },
-  "pydantic@2.14.4": {
-    "failures": 1,
-    "reason": "build",
-    "seconds": 355
   }
 }
