@@ -15,9 +15,9 @@
     "seconds": 324
   },
   "folly@2026.11.30.00": {
-    "failures": 1,
+    "failures": 2,
     "reason": "build",
-    "seconds": 394
+    "seconds": 479
   },
   "hello@2.12.3": {
     "failures": 3,
