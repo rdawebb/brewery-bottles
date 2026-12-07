@@ -2489,6 +2489,114 @@
       },
       "version": "10.49"
     },
+    "pipx": {
+      "cellar": ":any_skip_relocation",
+      "image": "pipx",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "7f8162a398e55790db039f1027d622d3dab91212edad17826daf7ed5674c443c",
+      "source_url": "https://files.pythonhosted.org/packages/78/30/aaa440f5c8e4ded99cb6ad6d65415fdcca427a486c1bd867a44b4118ccc3/pipx-1.19.2.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "libexec/bin/activate-global-python-argcomplete",
+          "libexec/bin/pipx",
+          "libexec/bin/register-python-argcomplete",
+          "libexec/bin/userpath",
+          "libexec/lib/python3.15/site-packages/pipx/interpreter.py",
+          "libexec/pyvenv.cfg"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sqlite",
+            "pkg_version": "3.54.1",
+            "revision": 0,
+            "version": "3.54.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "python@3.15",
+            "pkg_version": "3.15.2",
+            "revision": 0,
+            "version": "3.15.2"
+          }
+        ],
+        "source_modified_time": 1795830876
+      },
+      "version": "1.19.2"
+    },
     "pkgconf": {
       "cellar": "/usr/local/Cellar",
       "image": "pkgconf",
@@ -3073,7 +3181,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:20:28Z",
+  "generated_at": "2026-12-07T01:23:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
