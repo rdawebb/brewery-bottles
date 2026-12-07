@@ -14,11 +14,6 @@
     "reason": "build",
     "seconds": 261
   },
-  "llvm@23.1.7_1": {
-    "failures": 1,
-    "reason": "timeout",
-    "seconds": 20293
-  },
   "openldap@2.7.2": {
     "failures": 2,
     "reason": "build",

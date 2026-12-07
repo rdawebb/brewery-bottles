@@ -2855,8 +2855,8 @@
       "cellar": ":any",
       "image": "llvm",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "25243ca399d7f6fcd3e07c7855d7378797290062eda7ec0e60b1c5607cd811e0",
+      "revision": 1,
+      "sha256": "688098eac34e1ca0dbc44c9a4d88f8243df6427c8f90e158895895355629d29e",
       "source_url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz",
       "tab": {
         "arch": "x86_64",
@@ -2879,7 +2879,7 @@
           "lib/python3.9/site-packages/clang/cindex.py"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-22-g9891bdc",
+        "homebrew_version": "7.0.19-93-g50a6743",
         "linkage_files": [
           "bin/FileCheck",
           "bin/UnicodeNameMappingGenerator",
@@ -2944,9 +2944,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "xz",
-            "pkg_version": "5.8.4",
+            "pkg_version": "5.8.5",
             "revision": 0,
-            "version": "5.8.4"
+            "version": "5.8.5"
           },
           {
             "compatibility_version": 1,
@@ -2957,12 +2957,12 @@
             "version": "1.6.0"
           },
           {
-            "compatibility_version": 6,
+            "compatibility_version": 7,
             "declared_directly": true,
             "full_name": "z3",
-            "pkg_version": "5.4.1",
+            "pkg_version": "5.5.0",
             "revision": 0,
-            "version": "5.4.1"
+            "version": "5.5.0"
           }
         ],
         "source_modified_time": 1796071322
@@ -5090,7 +5090,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T04:03:24Z",
+  "generated_at": "2026-12-07T04:03:30Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
