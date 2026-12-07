@@ -25,9 +25,9 @@
     "seconds": 88
   },
   "libkrunfw@5.6.4": {
-    "failures": 2,
+    "failures": 3,
     "reason": "build",
-    "seconds": 180
+    "seconds": 202
   },
   "mysql@26.10.0.1": {
     "failures": 1,
