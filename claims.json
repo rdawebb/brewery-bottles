@@ -1,5 +1,6 @@
 {
   "awscli": 47876373548,
+  "cryptography": 47884781759,
   "curl-impersonate": 47876373548,
   "deno": 47866199722,
   "harfbuzz": 47881202007,
