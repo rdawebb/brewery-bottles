@@ -3551,6 +3551,37 @@
       },
       "version": "3.54.1"
     },
+    "svt-av1": {
+      "cellar": ":any",
+      "image": "svt-av1",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2df721555c1da691b59a71e6bbb1d24f56c2bcfe00e6dd59cbe8592f65b05d7c",
+      "source_url": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/archive/v4.3.0/SVT-AV1-v4.3.0.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/SvtAv1Enc.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libSvtAv1Enc.4.3.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1793604012
+      },
+      "version": "4.3.0"
+    },
     "swiftlint": {
       "cellar": ":any_skip_relocation",
       "image": "swiftlint",
@@ -3910,7 +3941,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:35:45Z",
+  "generated_at": "2026-12-07T02:35:55Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
