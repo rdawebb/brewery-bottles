@@ -5,9 +5,9 @@
     "seconds": 46
   },
   "hello@2.12.3": {
-    "failures": 2,
+    "failures": 3,
     "reason": "test",
-    "seconds": 100
+    "seconds": 88
   },
   "openldap@2.7.2": {
     "failures": 3,
