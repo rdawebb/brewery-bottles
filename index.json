@@ -427,6 +427,39 @@
       },
       "version": "78.3"
     },
+    "jemalloc": {
+      "cellar": ":any",
+      "image": "jemalloc",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "33a5b0490045a4ab2f1ff2d01261d96fa6b6c35321977b6bee1c5a6f1e4b14f5",
+      "source_url": "https://github.com/jemalloc/jemalloc/releases/download/5.4.0/jemalloc-5.4.0.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/jemalloc-config",
+          "bin/jemalloc.sh",
+          "lib/pkgconfig/jemalloc.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libjemalloc.2.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1789625828
+      },
+      "version": "5.4.0"
+    },
     "jpeg-turbo": {
       "cellar": ":any",
       "image": "jpeg-turbo",
@@ -1917,7 +1950,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:26:30Z",
+  "generated_at": "2026-12-07T00:26:54Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
