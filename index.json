@@ -1052,6 +1052,37 @@
       },
       "version": "1.26.11"
     },
+    "hdrhistogram_c": {
+      "cellar": ":any",
+      "image": "hdrhistogram_c",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "0ff013be2e48200b92393540ed8b9b1949d2b68abde0999a953170b951257152",
+      "source_url": "https://github.com/HdrHistogram/HdrHistogram_c/archive/refs/tags/0.12.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/hdr_histogram.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libhdr_histogram.6.5.4.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1792150487
+      },
+      "version": "0.12.1"
+    },
     "helm": {
       "cellar": ":any_skip_relocation",
       "image": "helm",
@@ -3450,7 +3481,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:44:48Z",
+  "generated_at": "2026-12-07T01:47:33Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
