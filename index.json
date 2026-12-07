@@ -3908,6 +3908,82 @@
       },
       "version": "2.3.0"
     },
+    "lld": {
+      "cellar": ":any",
+      "image": "lld",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "6a40504934778df8931b6ceebe0f130f3766152f45ba189b058273cd25125926",
+      "source_url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/lld",
+          "lib/liblldCOFF.23.1.dylib",
+          "lib/liblldCommon.23.1.dylib",
+          "lib/liblldELF.23.1.dylib",
+          "lib/liblldMachO.23.1.dylib",
+          "lib/liblldMinGW.23.1.dylib",
+          "lib/liblldWasm.23.1.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 7,
+            "declared_directly": false,
+            "full_name": "z3",
+            "pkg_version": "5.5.0",
+            "revision": 0,
+            "version": "5.5.0"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "llvm",
+            "pkg_version": "23.1.7_1",
+            "revision": 1,
+            "version": "23.1.7"
+          }
+        ],
+        "source_modified_time": 1796071322
+      },
+      "version": "23.1.7"
+    },
     "llhttp": {
       "cellar": ":any",
       "image": "llhttp",
@@ -7211,7 +7287,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T06:26:05Z",
+  "generated_at": "2026-12-07T06:37:28Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
