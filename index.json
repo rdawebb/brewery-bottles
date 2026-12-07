@@ -428,6 +428,35 @@
       },
       "version": "1.20"
     },
+    "aws-c-common": {
+      "cellar": ":any",
+      "image": "aws-c-common",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "754f768be6dced18c1c30e305a6ec097a8c374730d30064fb817a8f5ca821f0c",
+      "source_url": "https://github.com/awslabs/aws-c-common/archive/refs/tags/v1.0.7.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libaws-c-common.1.0.7.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796235154
+      },
+      "version": "1.0.7"
+    },
     "blake3": {
       "cellar": ":any",
       "image": "blake3",
@@ -3421,7 +3450,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:40:35Z",
+  "generated_at": "2026-12-07T01:44:48Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
