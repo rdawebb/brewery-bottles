@@ -10,9 +10,9 @@
     "seconds": 5
   },
   "coreutils@9.12_1": {
-    "failures": 1,
+    "failures": 2,
     "reason": "test",
-    "seconds": 324
+    "seconds": 314
   },
   "folly@2026.11.30.00": {
     "failures": 2,
