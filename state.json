@@ -33,5 +33,10 @@
     "failures": 1,
     "reason": "test",
     "seconds": 673
+  },
+  "webp@1.6.0": {
+    "failures": 1,
+    "reason": "test",
+    "seconds": 25
   }
 }
