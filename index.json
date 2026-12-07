@@ -2309,6 +2309,37 @@
       },
       "version": "1.34.1"
     },
+    "nbytes": {
+      "cellar": ":any",
+      "image": "nbytes",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "71d85cb16006f073a4b91abe30522b832e0634d4271ae415feae14417aede2d8",
+      "source_url": "https://github.com/nodejs/nbytes/archive/refs/tags/v0.1.5.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/nbytes.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libnbytes.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795187959
+      },
+      "version": "0.1.5"
+    },
     "net-snmp": {
       "cellar": "/usr/local/Cellar",
       "image": "net-snmp",
@@ -3250,7 +3281,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:25:18Z",
+  "generated_at": "2026-12-07T01:28:31Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
