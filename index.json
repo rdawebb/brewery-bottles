@@ -1024,6 +1024,37 @@
       },
       "version": "3.2.1"
     },
+    "json-c": {
+      "cellar": ":any",
+      "image": "json-c",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "dbb6e8d09b8e564499a513ba5b47cca449f4ac5332c96e1867e51bfe70d9fe13",
+      "source_url": "https://s3.amazonaws.com/json-c_releases/releases/json-c-0.19.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.2.0.0.1.1733547573",
+          "cpu_family": "penryn",
+          "os": "Macintosh",
+          "os_version": "macOS 14.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.2"
+        },
+        "changed_files": [
+          "lib/pkgconfig/json-c.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "6.0.5-17-ga8fac8c",
+        "linkage_files": [
+          "lib/libjson-c.5.5.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1782567925
+      },
+      "version": "0.19"
+    },
     "just": {
       "cellar": ":any_skip_relocation",
       "image": "just",
@@ -2590,7 +2621,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:44:12Z",
+  "generated_at": "2026-12-07T00:45:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
