@@ -926,6 +926,101 @@
       },
       "version": "1.1.4"
     },
+    "aws-c-mqtt": {
+      "cellar": ":any",
+      "image": "aws-c-mqtt",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "920b775922c415e4f1bcaa18dd51a2a4a860eed5e77671baba8efb89a98f3c8f",
+      "source_url": "https://github.com/awslabs/aws-c-mqtt/archive/refs/tags/v1.1.5.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-97-gf4decf6",
+        "linkage_files": [
+          "lib/libaws-c-mqtt.1.1.5.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "aws-c-common",
+            "pkg_version": "1.0.7",
+            "revision": 0,
+            "version": "1.0.7"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": false,
+            "full_name": "aws-c-cal",
+            "pkg_version": "1.0.0_1",
+            "revision": 1,
+            "version": "1.0.0"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": false,
+            "full_name": "aws-c-compression",
+            "pkg_version": "1.0.0",
+            "revision": 0,
+            "version": "1.0.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "s2n",
+            "pkg_version": "1.7.15",
+            "revision": 0,
+            "version": "1.7.15"
+          },
+          {
+            "compatibility_version": 3,
+            "declared_directly": true,
+            "full_name": "aws-c-io",
+            "pkg_version": "1.1.4",
+            "revision": 0,
+            "version": "1.1.4"
+          },
+          {
+            "compatibility_version": 5,
+            "declared_directly": true,
+            "full_name": "aws-c-http",
+            "pkg_version": "1.3.1",
+            "revision": 0,
+            "version": "1.3.1"
+          }
+        ],
+        "source_modified_time": 1796080047
+      },
+      "version": "1.1.5"
+    },
     "aws-c-sdkutils": {
       "cellar": ":any",
       "image": "aws-c-sdkutils",
@@ -8916,7 +9011,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T09:02:46Z",
+  "generated_at": "2026-12-07T09:04:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
