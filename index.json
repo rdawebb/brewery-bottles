@@ -3683,6 +3683,71 @@
       },
       "version": "1.62"
     },
+    "libksba": {
+      "cellar": ":any",
+      "image": "libksba",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "862adf68f2199dac46f3ef8cdf118112605a3a92bb9614a7bc4b19f9899ea5ab",
+      "source_url": "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.1.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/ksba-config",
+          "lib/pkgconfig/ksba.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-95-gaeb8a4a",
+        "linkage_files": [
+          "lib/libksba.8.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libgpg-error",
+            "pkg_version": "1.62",
+            "revision": 0,
+            "version": "1.62"
+          }
+        ],
+        "source_modified_time": 1795091256
+      },
+      "version": "1.9.1"
+    },
     "liblinear": {
       "cellar": ":any",
       "image": "liblinear",
@@ -8111,7 +8176,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T07:52:26Z",
+  "generated_at": "2026-12-07T07:55:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
