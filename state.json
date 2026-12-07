@@ -35,9 +35,9 @@
     "seconds": 564
   },
   "python@3.12@3.12.16": {
-    "failures": 1,
+    "failures": 2,
     "reason": "build",
-    "seconds": 540
+    "seconds": 666
   },
   "python@3.13@3.13.18": {
     "failures": 1,
