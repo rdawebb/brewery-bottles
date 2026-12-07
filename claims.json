@@ -1,6 +1,5 @@
 {
   "aws-c-auth": 47782768951,
-  "aws-c-event-stream": 47772322367,
   "aws-c-mqtt": 47782768951,
   "cairo": 47773028202,
   "coreutils": 47774688338,
