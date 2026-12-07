@@ -1476,6 +1476,38 @@
       },
       "version": "2.15.0"
     },
+    "fribidi": {
+      "cellar": ":any",
+      "image": "fribidi",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ea74f642f0888218aa5b6293c069e956cb3d9dc50a9fd37e6575105f9956b0c8",
+      "source_url": "https://github.com/fribidi/fribidi/releases/download/v1.0.18/fribidi-1.0.18.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/fribidi.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/fribidi",
+          "lib/libfribidi.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1793312259
+      },
+      "version": "1.0.18"
+    },
     "fzf": {
       "cellar": ":any_skip_relocation",
       "image": "fzf",
@@ -6203,7 +6235,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T05:14:54Z",
+  "generated_at": "2026-12-07T05:17:24Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
