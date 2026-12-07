@@ -5523,6 +5523,100 @@
       },
       "version": "1.4.363.0"
     },
+    "wget": {
+      "cellar": "/usr/local/Cellar",
+      "image": "wget",
+      "rebuild": 0,
+      "revision": 2,
+      "sha256": "248614eb68a4c83805adc35ba3c45512d5c539a7faaa6481b30bdee4ac28c3dd",
+      "source_url": "https://ftpmirror.gnu.org/wget/wget-1.25.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/wget"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "README",
+          "share/man/man1/wget.1"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/wget"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libidn2",
+            "pkg_version": "2.3.8",
+            "revision": 0,
+            "version": "2.3.8"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libpsl",
+            "pkg_version": "0.23.3",
+            "revision": 0,
+            "version": "0.23.3"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1731274298
+      },
+      "version": "1.25.0"
+    },
     "x265": {
       "cellar": ":any",
       "image": "x265",
@@ -5872,7 +5966,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T04:54:31Z",
+  "generated_at": "2026-12-07T05:02:25Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
