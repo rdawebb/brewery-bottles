@@ -2187,6 +2187,74 @@
       },
       "version": "4.5.1"
     },
+    "coreutils": {
+      "cellar": "/usr/local/Cellar",
+      "image": "coreutils",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "04d2612811fe6e18c8f0c26bdebffa1b6986dcf9b7477b8d8ae72d0a51b75a6e",
+      "source_url": "https://ftpmirror.gnu.org/coreutils/coreutils-9.12.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/gstdbuf"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-110-g80d61bb",
+        "linkage_files": [
+          "bin/gbasenc",
+          "bin/gcksum",
+          "bin/gexpr",
+          "bin/gfactor",
+          "bin/gmd5sum",
+          "bin/gsha1sum",
+          "bin/gsha224sum",
+          "bin/gsha256sum",
+          "bin/gsha384sum",
+          "bin/gsha512sum",
+          "bin/gsort",
+          "libexec/coreutils/libstdbuf.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gmp",
+            "pkg_version": "6.3.0",
+            "revision": 0,
+            "version": "6.3.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1789399775
+      },
+      "version": "9.12"
+    },
     "curl": {
       "cellar": ":any",
       "image": "curl",
@@ -10741,7 +10809,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T16:15:46Z",
+  "generated_at": "2026-12-07T16:17:43Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
