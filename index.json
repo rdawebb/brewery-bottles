@@ -3960,6 +3960,37 @@
       },
       "version": "2026.1"
     },
+    "xxhash": {
+      "cellar": ":any",
+      "image": "xxhash",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "81274fafddb53dee38118047c750a89a4d4f336096bdaa8af736515f3e839f64",
+      "source_url": "https://github.com/Cyan4973/xxHash/archive/refs/tags/v0.8.4.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libxxhash.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libxxhash.0.8.4.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1789777763
+      },
+      "version": "0.8.4"
+    },
     "xz": {
       "cellar": ":any",
       "image": "xz",
@@ -4105,7 +4136,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:44:46Z",
+  "generated_at": "2026-12-07T02:45:57Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
