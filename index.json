@@ -3581,6 +3581,37 @@
       },
       "version": "0.65.1"
     },
+    "tree-sitter": {
+      "cellar": ":any",
+      "image": "tree-sitter",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "4eb5580b138d38542ba89e313f353e3d5ccd6c9591fc9a1286b283761ff3181d",
+      "source_url": "https://github.com/tree-sitter/tree-sitter/archive/refs/tags/v0.27.2.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/tree-sitter.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libtree-sitter.0.27.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1794047988
+      },
+      "version": "0.27.2"
+    },
     "utf8proc": {
       "cellar": ":any",
       "image": "utf8proc",
@@ -3879,7 +3910,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:32:19Z",
+  "generated_at": "2026-12-07T02:35:45Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
