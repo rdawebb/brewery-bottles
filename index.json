@@ -347,6 +347,35 @@
       },
       "version": "20260817.0"
     },
+    "aklomp-base64": {
+      "cellar": ":any",
+      "image": "aklomp-base64",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ddccbf3d14e851cb2e90464f85acc073dab2628d386ec155315d6d7264dc93b5",
+      "source_url": "https://github.com/aklomp/base64/archive/refs/tags/v0.6.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libbase64.0.6.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796331479
+      },
+      "version": "0.6.0"
+    },
     "automake": {
       "cellar": ":any_skip_relocation",
       "image": "automake",
@@ -2956,7 +2985,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:07:32Z",
+  "generated_at": "2026-12-07T01:09:27Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
