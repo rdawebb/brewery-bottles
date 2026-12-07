@@ -14913,6 +14913,474 @@
       },
       "version": "3.0.11"
     },
+    "poppler": {
+      "cellar": "/usr/local/Cellar",
+      "image": "poppler",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "a60c14614bef3a487db28f2fd32c1c32ce629009e59d0a25776aa91e62697888",
+      "source_url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/pdfsig",
+          "lib/libpoppler.167.0.0.dylib",
+          "lib/libpoppler.a"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/poppler-cpp.pc",
+          "lib/pkgconfig/poppler-glib.pc",
+          "lib/pkgconfig/poppler.pc",
+          "share/pkgconfig/poppler-data.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "bin/pdfsig",
+          "bin/pdftocairo",
+          "bin/pdftoppm",
+          "bin/pdftops",
+          "lib/libpoppler-cpp.3.1.0.dylib",
+          "lib/libpoppler-glib.8.31.0.dylib",
+          "lib/libpoppler.167.0.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libpng",
+            "pkg_version": "1.6.59",
+            "revision": 0,
+            "version": "1.6.59"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "freetype",
+            "pkg_version": "2.15.0",
+            "revision": 0,
+            "version": "2.15.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "fontconfig",
+            "pkg_version": "2.18.4",
+            "revision": 0,
+            "version": "2.18.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "glib",
+            "pkg_version": "2.90.2",
+            "revision": 0,
+            "version": "2.90.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xorgproto",
+            "pkg_version": "2026.1",
+            "revision": 0,
+            "version": "2026.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxau",
+            "pkg_version": "1.0.12",
+            "revision": 0,
+            "version": "1.0.12"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxdmcp",
+            "pkg_version": "1.1.5",
+            "revision": 0,
+            "version": "1.1.5"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxcb",
+            "pkg_version": "1.17.0",
+            "revision": 0,
+            "version": "1.17.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libx11",
+            "pkg_version": "1.8.14",
+            "revision": 0,
+            "version": "1.8.14"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxext",
+            "pkg_version": "1.3.7",
+            "revision": 0,
+            "version": "1.3.7"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxrender",
+            "pkg_version": "0.9.13",
+            "revision": 0,
+            "version": "0.9.13"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lzo",
+            "pkg_version": "2.10",
+            "revision": 0,
+            "version": "2.10"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pixman",
+            "pkg_version": "0.46.4",
+            "revision": 0,
+            "version": "0.46.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "cairo",
+            "pkg_version": "1.18.6",
+            "revision": 0,
+            "version": "1.18.6"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "gmp",
+            "pkg_version": "6.3.0",
+            "revision": 0,
+            "version": "6.3.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libidn2",
+            "pkg_version": "2.3.8",
+            "revision": 0,
+            "version": "2.3.8"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libtasn1",
+            "pkg_version": "4.21.0",
+            "revision": 0,
+            "version": "4.21.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 2,
+            "declared_directly": false,
+            "full_name": "nettle",
+            "pkg_version": "4.0",
+            "revision": 0,
+            "version": "4.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "p11-kit",
+            "pkg_version": "0.26.6",
+            "revision": 0,
+            "version": "0.26.6"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": false,
+            "full_name": "gnutls",
+            "pkg_version": "3.8.14",
+            "revision": 0,
+            "version": "3.8.14"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libgpg-error",
+            "pkg_version": "1.62",
+            "revision": 0,
+            "version": "1.62"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libassuan",
+            "pkg_version": "3.0.2",
+            "revision": 0,
+            "version": "3.0.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libgcrypt",
+            "pkg_version": "1.12.5",
+            "revision": 0,
+            "version": "1.12.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libksba",
+            "pkg_version": "1.9.1",
+            "revision": 0,
+            "version": "1.9.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libusb",
+            "pkg_version": "1.0.30",
+            "revision": 0,
+            "version": "1.0.30"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "npth",
+            "pkg_version": "1.8",
+            "revision": 0,
+            "version": "1.8"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pinentry",
+            "pkg_version": "1.3.3",
+            "revision": 0,
+            "version": "1.3.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "gnupg",
+            "pkg_version": "2.5.24_1",
+            "revision": 1,
+            "version": "2.5.24"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gpgme",
+            "pkg_version": "2.3.1",
+            "revision": 0,
+            "version": "2.3.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gpgmepp",
+            "pkg_version": "2.2.0",
+            "revision": 0,
+            "version": "2.2.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "graphite2",
+            "pkg_version": "1.3.15",
+            "revision": 0,
+            "version": "1.3.15"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "icu4c@79",
+            "pkg_version": "79.1",
+            "revision": 0,
+            "version": "79.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "harfbuzz",
+            "pkg_version": "15.2.0",
+            "revision": 0,
+            "version": "15.2.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "jpeg-turbo",
+            "pkg_version": "3.2.1",
+            "revision": 0,
+            "version": "3.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "giflib",
+            "pkg_version": "6.1.3",
+            "revision": 0,
+            "version": "6.1.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "webp",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libtiff",
+            "pkg_version": "4.7.2",
+            "revision": 0,
+            "version": "4.7.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "little-cms2",
+            "pkg_version": "2.20",
+            "revision": 0,
+            "version": "2.20"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "nspr",
+            "pkg_version": "4.41",
+            "revision": 0,
+            "version": "4.41"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "nss",
+            "pkg_version": "3.135",
+            "revision": 0,
+            "version": "3.135"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openjpeg",
+            "pkg_version": "2.5.4_1",
+            "revision": 1,
+            "version": "2.5.4"
+          }
+        ],
+        "source_modified_time": 1796255963
+      },
+      "version": "26.12.0"
+    },
     "protobuf": {
       "cellar": ":any",
       "image": "protobuf",
@@ -19322,7 +19790,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T21:10:41Z",
+  "generated_at": "2026-12-07T21:30:34Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
