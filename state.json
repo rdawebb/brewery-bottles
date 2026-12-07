@@ -49,6 +49,11 @@
     "reason": "test",
     "seconds": 835
   },
+  "ruby@4.0.10": {
+    "failures": 1,
+    "reason": "test",
+    "seconds": 469
+  },
   "webp@1.6.0": {
     "failures": 2,
     "reason": "test",
