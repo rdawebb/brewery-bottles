@@ -10574,6 +10574,87 @@
       },
       "version": "8.3.6"
     },
+    "redis": {
+      "cellar": ":any",
+      "image": "redis",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "7f4f2294d4e030b67063379a52a9f6362c4873a46447fc301c861f2cb59ce820",
+      "source_url": "https://download.redis.io/releases/redis-8.12.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          ".bottle/etc/redis.conf",
+          "sh.brew.redis.plist",
+          "sh.brew.redis.service"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-110-g80d61bb",
+        "linkage_files": [
+          "bin/redis-benchmark",
+          "bin/redis-cli",
+          "bin/redis-server",
+          "lib/redis/modules/redisbloom.so",
+          "lib/redis/modules/redisearch.so",
+          "lib/redis/modules/redistimeseries.so",
+          "lib/redis/modules/rejson.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          }
+        ],
+        "source_modified_time": 1796398074
+      },
+      "version": "8.12.1"
+    },
     "ruby": {
       "cellar": "/usr/local/Cellar",
       "image": "ruby",
@@ -12417,7 +12498,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T16:58:37Z",
+  "generated_at": "2026-12-07T17:06:19Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
