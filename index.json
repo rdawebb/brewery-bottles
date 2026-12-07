@@ -2366,6 +2366,40 @@
       },
       "version": "1.13.2"
     },
+    "nspr": {
+      "cellar": ":any",
+      "image": "nspr",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "d89b928bc4d9ac3fd4082117b82176f22a11345c15c7537a41d474ac44b7645e",
+      "source_url": "https://archive.mozilla.org/pub/nspr/releases/v4.41/src/nspr-4.41.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/nspr-config",
+          "lib/pkgconfig/nspr.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libnspr4.dylib",
+          "lib/libplc4.dylib",
+          "lib/libplds4.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795024824
+      },
+      "version": "4.41"
+    },
     "openssl@4": {
       "cellar": "/usr/local/Cellar",
       "image": "openssl/4",
@@ -3039,7 +3073,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:16:04Z",
+  "generated_at": "2026-12-07T01:20:28Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
