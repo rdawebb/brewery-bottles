@@ -18,5 +18,10 @@
     "failures": 1,
     "reason": "build",
     "seconds": 11
+  },
+  "node@26.14.0_2": {
+    "failures": 1,
+    "reason": "timeout",
+    "seconds": 20033
   }
 }
