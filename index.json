@@ -467,6 +467,65 @@
       },
       "version": "1.17.0"
     },
+    "libzip": {
+      "cellar": ":any",
+      "image": "libzip",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "38d72625d00ca38fc8c0d9b3c2d575bddb9b4270a20f0a556f50b6e1c9cb3ae5",
+      "source_url": "https://libzip.org/download/libzip-1.12.1.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libzip.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/zipcmp",
+          "bin/zipmerge",
+          "bin/ziptool",
+          "lib/libzip.5.6.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          }
+        ],
+        "source_modified_time": 1791974945
+      },
+      "version": "1.12.1"
+    },
     "llhttp": {
       "cellar": ":any",
       "image": "llhttp",
@@ -1472,7 +1531,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:02:05Z",
+  "generated_at": "2026-12-07T00:05:19Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
