@@ -3650,6 +3650,33 @@
       },
       "version": "0.2.50"
     },
+    "xcodegen": {
+      "cellar": ":any_skip_relocation",
+      "image": "xcodegen",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "d2145b9f29ef5e918dc6a4df22abac3e947329ff016d01c29e1b886d0ea1b4a7",
+      "source_url": "https://github.com/yonaskolb/XcodeGen/archive/refs/tags/2.49.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795647060
+      },
+      "version": "2.49.0"
+    },
     "xorgproto": {
       "cellar": ":any_skip_relocation",
       "image": "xorgproto",
@@ -3821,7 +3848,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:27:47Z",
+  "generated_at": "2026-12-07T02:30:51Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
