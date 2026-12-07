@@ -10,9 +10,9 @@
     "seconds": 100
   },
   "openldap@2.7.2": {
-    "failures": 2,
+    "failures": 3,
     "reason": "build",
-    "seconds": 154
+    "seconds": 161
   },
   "p11-kit@0.26.6": {
     "failures": 2,
