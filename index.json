@@ -6065,6 +6065,119 @@
       },
       "version": "0.1.5"
     },
+    "neovim": {
+      "cellar": "/usr/local/Cellar",
+      "image": "neovim",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "e9a3c837e45304c3e3928c745d5790270cb4c403a7204ac36717791130e8a56d",
+      "source_url": "https://github.com/neovim/neovim/archive/refs/tags/v0.12.7.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/nvim"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-95-gaeb8a4a",
+        "linkage_files": [
+          "bin/nvim"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libuv",
+            "pkg_version": "1.53.0",
+            "revision": 0,
+            "version": "1.53.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "lpeg",
+            "pkg_version": "1.1.0_2",
+            "revision": 2,
+            "version": "1.1.0"
+          },
+          {
+            "compatibility_version": 42,
+            "declared_directly": true,
+            "full_name": "luajit",
+            "pkg_version": "2.1.1795877850",
+            "revision": 0,
+            "version": "2.1.1795877850"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "luv",
+            "pkg_version": "1.53.0-1",
+            "revision": 0,
+            "version": "1.53.0-1"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "tree-sitter",
+            "pkg_version": "0.27.2",
+            "revision": 0,
+            "version": "0.27.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "unibilium",
+            "pkg_version": "2.1.4",
+            "revision": 0,
+            "version": "2.1.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "utf8proc",
+            "pkg_version": "2.12.0",
+            "revision": 0,
+            "version": "2.12.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          }
+        ],
+        "source_modified_time": 1796127103
+      },
+      "version": "0.12.7"
+    },
     "net-snmp": {
       "cellar": "/usr/local/Cellar",
       "image": "net-snmp",
@@ -8599,7 +8712,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T08:49:52Z",
+  "generated_at": "2026-12-07T08:53:56Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
