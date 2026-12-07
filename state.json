@@ -4,11 +4,6 @@
     "reason": "build",
     "seconds": 5
   },
-  "awscli@2.43.3": {
-    "failures": 2,
-    "reason": "build",
-    "seconds": 34
-  },
   "curl-impersonate@2.4.2": {
     "failures": 1,
     "reason": "test",
