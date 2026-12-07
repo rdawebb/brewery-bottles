@@ -3862,6 +3862,37 @@
       },
       "version": "5.8.5"
     },
+    "yyjson": {
+      "cellar": ":any",
+      "image": "yyjson",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "bb5c25e356cf77582b88910d07fbdc40829d7599766232e648255ddc8953d06e",
+      "source_url": "https://github.com/ibireme/yyjson/archive/refs/tags/0.13.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/yyjson.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libyyjson.0.13.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1788891415
+      },
+      "version": "0.13.0"
+    },
     "z3": {
       "cellar": ":any",
       "image": "z3",
@@ -3941,7 +3972,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:35:55Z",
+  "generated_at": "2026-12-07T02:41:21Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
