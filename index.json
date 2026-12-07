@@ -8011,6 +8011,123 @@
       },
       "version": "2.8.15"
     },
+    "python@3.10": {
+      "cellar": "/usr/local/Cellar",
+      "image": "python/3.10",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "039dce53cc1446b0ecc05abb46c3ec3521c41288f7dd3138c7f30245e08e2328",
+      "source_url": "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "Frameworks/Python.framework/Versions/3.10/Python"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "Frameworks/Python.framework/Versions/3.10/bin/2to3-3.10",
+          "Frameworks/Python.framework/Versions/3.10/bin/idle3.10",
+          "Frameworks/Python.framework/Versions/3.10/bin/pip3",
+          "Frameworks/Python.framework/Versions/3.10/bin/pip3.10",
+          "Frameworks/Python.framework/Versions/3.10/bin/pydoc3.10",
+          "Frameworks/Python.framework/Versions/3.10/bin/python3.10-config",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/config-3.10-darwin/python-config.py",
+          "IDLE 3.app/Contents/MacOS/IDLE",
+          "bin/pip3.10",
+          "bin/wheel3.10",
+          "Frameworks/Python.framework/Versions/3.10/lib/pkgconfig/python-3.10-embed.pc",
+          "Frameworks/Python.framework/Versions/3.10/lib/pkgconfig/python-3.10.pc",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/_sysconfigdata__darwin_darwin.py",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/config-3.10-darwin/Makefile",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/ctypes/macholib/dyld.py",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/sitecustomize.py"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-105-gcc1f76f",
+        "linkage_files": [
+          "Frameworks/Python.framework/Versions/3.10/Python",
+          "Frameworks/Python.framework/Versions/3.10/Resources/Python.app/Contents/MacOS/Python",
+          "Frameworks/Python.framework/Versions/3.10/bin/python3.10",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/_dbm.cpython-310-darwin.so",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/_decimal.cpython-310-darwin.so",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/_gdbm.cpython-310-darwin.so",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/_hashlib.cpython-310-darwin.so",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/_lzma.cpython-310-darwin.so",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/_sqlite3.cpython-310-darwin.so",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/_ssl.cpython-310-darwin.so",
+          "Frameworks/Python.framework/Versions/3.10/lib/python3.10/lib-dynload/readline.cpython-310-darwin.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gdbm",
+            "pkg_version": "1.26",
+            "revision": 0,
+            "version": "1.26"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@3",
+            "pkg_version": "3.5.10",
+            "revision": 0,
+            "version": "3.5.10"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "sqlite",
+            "pkg_version": "3.54.1",
+            "revision": 0,
+            "version": "3.54.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          }
+        ],
+        "source_modified_time": 1790815681
+      },
+      "version": "3.10.22"
+    },
     "python@3.15": {
       "cellar": "/usr/local/Cellar",
       "image": "python/3.15",
@@ -9860,7 +9977,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T15:40:43Z",
+  "generated_at": "2026-12-07T15:44:17Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
