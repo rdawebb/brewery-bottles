@@ -5517,6 +5517,459 @@
       },
       "version": "1.86.0"
     },
+    "graphviz": {
+      "cellar": "/usr/local/Cellar",
+      "image": "graphviz",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "6a15c9b6ca2493bcd6f98054d195b9b7c2b649b0c9fc69831156085216d4e44e",
+      "source_url": "https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/16.1.2/graphviz-16.1.2.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libgvc.7.dylib"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libcdt.pc",
+          "lib/pkgconfig/libcgraph.pc",
+          "lib/pkgconfig/libgvc.pc",
+          "lib/pkgconfig/libgvpr.pc",
+          "lib/pkgconfig/libpathplan.pc",
+          "lib/pkgconfig/libxdot.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "bin/acyclic",
+          "bin/bcomps",
+          "bin/ccomps",
+          "bin/cluster",
+          "bin/dijkstra",
+          "bin/dot",
+          "bin/dot_builtins",
+          "bin/edgepaint",
+          "bin/gc",
+          "bin/gml2gv",
+          "bin/graphml2gv",
+          "bin/gv2gml",
+          "bin/gvcolor",
+          "bin/gvgen",
+          "bin/gvmap",
+          "bin/gvpack",
+          "bin/gvpr",
+          "bin/gxl2gv",
+          "bin/mm2gv",
+          "bin/nop",
+          "bin/prune",
+          "bin/sccmap",
+          "bin/tred",
+          "bin/unflatten",
+          "lib/graphviz/libgvplugin_core.8.dylib",
+          "lib/graphviz/libgvplugin_dot_layout.8.dylib",
+          "lib/graphviz/libgvplugin_gd.8.dylib",
+          "lib/graphviz/libgvplugin_kitty.8.dylib",
+          "lib/graphviz/libgvplugin_neato_layout.8.dylib",
+          "lib/graphviz/libgvplugin_pango.8.dylib",
+          "lib/graphviz/libgvplugin_quartz.8.dylib",
+          "lib/graphviz/libgvplugin_rsvg.8.dylib",
+          "lib/graphviz/libgvplugin_vt.8.dylib",
+          "lib/graphviz/libgvplugin_webp.8.dylib",
+          "lib/libcdt.6.dylib",
+          "lib/libcgraph.10.dylib",
+          "lib/libgvc.7.dylib",
+          "lib/libgvpr.2.dylib",
+          "lib/libpathplan.4.dylib",
+          "lib/libxdot.5.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libpng",
+            "pkg_version": "1.6.59",
+            "revision": 0,
+            "version": "1.6.59"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "freetype",
+            "pkg_version": "2.15.0",
+            "revision": 0,
+            "version": "2.15.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "fontconfig",
+            "pkg_version": "2.18.4",
+            "revision": 0,
+            "version": "2.18.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "glib",
+            "pkg_version": "2.90.2",
+            "revision": 0,
+            "version": "2.90.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xorgproto",
+            "pkg_version": "2026.1",
+            "revision": 0,
+            "version": "2026.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxau",
+            "pkg_version": "1.0.12",
+            "revision": 0,
+            "version": "1.0.12"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxdmcp",
+            "pkg_version": "1.1.5",
+            "revision": 0,
+            "version": "1.1.5"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxcb",
+            "pkg_version": "1.17.0",
+            "revision": 0,
+            "version": "1.17.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libx11",
+            "pkg_version": "1.8.14",
+            "revision": 0,
+            "version": "1.8.14"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxext",
+            "pkg_version": "1.3.7",
+            "revision": 0,
+            "version": "1.3.7"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxrender",
+            "pkg_version": "0.9.13",
+            "revision": 0,
+            "version": "0.9.13"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lzo",
+            "pkg_version": "2.10",
+            "revision": 0,
+            "version": "2.10"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pixman",
+            "pkg_version": "0.46.4",
+            "revision": 0,
+            "version": "0.46.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "cairo",
+            "pkg_version": "1.18.6",
+            "revision": 0,
+            "version": "1.18.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "jpeg-turbo",
+            "pkg_version": "3.2.1",
+            "revision": 0,
+            "version": "3.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libvmaf",
+            "pkg_version": "3.2.1",
+            "revision": 0,
+            "version": "3.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "aom",
+            "pkg_version": "3.15.3",
+            "revision": 0,
+            "version": "3.15.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "dav1d",
+            "pkg_version": "1.5.5",
+            "revision": 0,
+            "version": "1.5.5"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libavif",
+            "pkg_version": "1.4.2",
+            "revision": 0,
+            "version": "1.4.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "giflib",
+            "pkg_version": "6.1.3",
+            "revision": 0,
+            "version": "6.1.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "webp",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libtiff",
+            "pkg_version": "4.7.2",
+            "revision": 0,
+            "version": "4.7.2"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gd",
+            "pkg_version": "2.3.3_6",
+            "revision": 6,
+            "version": "2.3.3"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "jasper",
+            "pkg_version": "4.2.9",
+            "revision": 0,
+            "version": "4.2.9"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": false,
+            "full_name": "netpbm",
+            "pkg_version": "10.86.51",
+            "revision": 0,
+            "version": "10.86.51"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gts",
+            "pkg_version": "0.7.6_4",
+            "revision": 4,
+            "version": "0.7.6"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gdk-pixbuf",
+            "pkg_version": "2.44.8",
+            "revision": 0,
+            "version": "2.44.8"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "graphite2",
+            "pkg_version": "1.3.15",
+            "revision": 0,
+            "version": "1.3.15"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "icu4c@79",
+            "pkg_version": "79.1",
+            "revision": 0,
+            "version": "79.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "harfbuzz",
+            "pkg_version": "15.2.0",
+            "revision": 0,
+            "version": "15.2.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "fribidi",
+            "pkg_version": "1.0.18",
+            "revision": 0,
+            "version": "1.0.18"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libdatrie",
+            "pkg_version": "0.2.14",
+            "revision": 0,
+            "version": "0.2.14"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libthai",
+            "pkg_version": "0.1.30",
+            "revision": 0,
+            "version": "0.1.30"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pango",
+            "pkg_version": "1.59.0",
+            "revision": 0,
+            "version": "1.59.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "librsvg",
+            "pkg_version": "2.63.4_1",
+            "revision": 1,
+            "version": "2.63.4"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "m4",
+            "pkg_version": "1.4.21",
+            "revision": 0,
+            "version": "1.4.21"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libtool",
+            "pkg_version": "2.6.2",
+            "revision": 0,
+            "version": "2.6.2"
+          }
+        ],
+        "source_modified_time": 1795227677
+      },
+      "version": "16.1.2"
+    },
     "gts": {
       "cellar": ":any",
       "image": "gts",
@@ -18208,7 +18661,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T20:31:02Z",
+  "generated_at": "2026-12-07T20:32:22Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
