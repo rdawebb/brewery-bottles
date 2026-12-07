@@ -1,8 +1,8 @@
 {
   "apr-util@1.6.6": {
-    "failures": 1,
+    "failures": 2,
     "reason": "test",
-    "seconds": 54
+    "seconds": 45
   },
   "hello@2.12.3": {
     "failures": 1,
