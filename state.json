@@ -4,6 +4,11 @@
     "reason": "test",
     "seconds": 54
   },
+  "hello@2.12.3": {
+    "failures": 1,
+    "reason": "test",
+    "seconds": 84
+  },
   "llvm@23.1.7_1": {
     "failures": 1,
     "reason": "timeout",
