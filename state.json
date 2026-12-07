@@ -1,33 +1,13 @@
 {
-  "apr-util@1.6.6": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 46
-  },
   "aws-c-cal@1.0.0_1": {
     "failures": 1,
     "reason": "build",
     "seconds": 5
   },
-  "awscli@2.43.3": {
-    "failures": 2,
-    "reason": "build",
-    "seconds": 309
-  },
-  "coreutils@9.12_1": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 314
-  },
   "folly@2026.11.30.00": {
     "failures": 3,
     "reason": "build",
     "seconds": 362
-  },
-  "hello@2.12.3": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 88
   },
   "libkrunfw@5.6.4": {
     "failures": 4,
@@ -38,50 +18,5 @@
     "failures": 1,
     "reason": "build",
     "seconds": 11
-  },
-  "openldap@2.7.2": {
-    "failures": 3,
-    "reason": "build",
-    "seconds": 161
-  },
-  "p11-kit@0.26.6": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 160
-  },
-  "python@3.10@3.10.22_1": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 829
-  },
-  "python@3.11@3.11.18": {
-    "failures": 3,
-    "reason": "build",
-    "seconds": 589
-  },
-  "python@3.12@3.12.16": {
-    "failures": 3,
-    "reason": "build",
-    "seconds": 501
-  },
-  "python@3.13@3.13.18": {
-    "failures": 3,
-    "reason": "build",
-    "seconds": 804
-  },
-  "python@3.14@3.14.10": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 600
-  },
-  "ruby@4.0.10": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 466
-  },
-  "webp@1.6.0": {
-    "failures": 3,
-    "reason": "test",
-    "seconds": 24
   }
 }
