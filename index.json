@@ -2955,8 +2955,8 @@
       "image": "curl-impersonate",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "b90cc6d927a06e4e3bbe07d05c34168b8a1068cf5b7c7a0a6f484b355660e668",
-      "source_url": "https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.4.1.tar.gz",
+      "sha256": "ccf97e3d14701e3cf816d5a751dbffe86eca55a1209106f4420e98abb2f73d9f",
+      "source_url": "https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.4.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -2973,7 +2973,7 @@
           "lib/pkgconfig/libcurl-impersonate.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.20",
         "linkage_files": [
           "lib/libcurl-impersonate.4.8.0.dylib"
         ],
@@ -2988,9 +2988,9 @@
             "version": "2026-12-03"
           }
         ],
-        "source_modified_time": 1796569444
+        "source_modified_time": 1796637840
       },
-      "version": "2.4.1"
+      "version": "2.4.2"
     },
     "dav1d": {
       "cellar": ":any",
@@ -15438,7 +15438,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T19:30:42Z",
+  "generated_at": "2026-12-07T19:33:33Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
