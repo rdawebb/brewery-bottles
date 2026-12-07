@@ -611,6 +611,48 @@
       },
       "version": "4.5.1"
     },
+    "curl-impersonate": {
+      "cellar": ":any",
+      "image": "curl-impersonate",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "b90cc6d927a06e4e3bbe07d05c34168b8a1068cf5b7c7a0a6f484b355660e668",
+      "source_url": "https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.4.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/curl-impersonate-config",
+          "lib/pkgconfig/libcurl-impersonate.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libcurl-impersonate.4.8.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          }
+        ],
+        "source_modified_time": 1796569444
+      },
+      "version": "2.4.1"
+    },
     "dav1d": {
       "cellar": ":any",
       "image": "dav1d",
@@ -3597,7 +3639,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T02:02:40Z",
+  "generated_at": "2026-12-07T02:06:05Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
