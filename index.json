@@ -2810,6 +2810,38 @@
       },
       "version": "1.5"
     },
+    "libuv": {
+      "cellar": ":any",
+      "image": "libuv",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "bfed60b47de84d8e9afc03de1f81bc475d1ece00f3cd0ab235d4d7abb5a4002c",
+      "source_url": "https://dist.libuv.org/dist/v1.53.0/libuv-v1.53.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libuv-static.pc",
+          "lib/pkgconfig/libuv.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "lib/libuv.1.0.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1790260427
+      },
+      "version": "1.53.0"
+    },
     "libvmaf": {
       "cellar": ":any",
       "image": "libvmaf",
@@ -5734,7 +5766,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T04:47:21Z",
+  "generated_at": "2026-12-07T04:50:16Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
