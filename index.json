@@ -1898,6 +1898,129 @@
       },
       "version": "0.75.0"
     },
+    "gcc": {
+      "cellar": "/usr/local/Cellar",
+      "image": "gcc",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "411365c0f1bed28231cfde5f3e33fab7dcc5a861a7d7f483b921d0e978d8504e",
+      "source_url": "https://ftpmirror.gnu.org/gcc/gcc-16.2.0/gcc-16.2.0.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/cpp-16",
+          "bin/gcc-ranlib-16",
+          "bin/gfortran-16",
+          "bin/x86_64-apple-darwin24-g++-16",
+          "bin/x86_64-apple-darwin24-gcc-16",
+          "bin/x86_64-apple-darwin24-gcc-ar-16",
+          "bin/x86_64-apple-darwin24-gcc-nm-16",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1obj",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1objplus",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1plus",
+          "libexec/gcc/x86_64-apple-darwin24/16/f951"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "libexec/gcc/x86_64-apple-darwin24/16/install-tools/mkheaders",
+          "lib/gcc/current/gcc/x86_64-apple-darwin24/16/plugin/include/configargs.h",
+          "lib/gcc/current/libstdc++.6.dylib-gdb.py"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [
+          "bin/lto-dump-16",
+          "lib/gcc/current/libasan.8.dylib",
+          "lib/gcc/current/libatomic.1.dylib",
+          "lib/gcc/current/libgcc_s.1.1.dylib",
+          "lib/gcc/current/libgfortran.5.dylib",
+          "lib/gcc/current/libgomp.1.dylib",
+          "lib/gcc/current/libitm.1.dylib",
+          "lib/gcc/current/libobjc-gnu.4.dylib",
+          "lib/gcc/current/libquadmath.0.dylib",
+          "lib/gcc/current/libssp.0.dylib",
+          "lib/gcc/current/libstdc++.6.dylib",
+          "lib/gcc/current/libubsan.1.dylib",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1obj",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1objplus",
+          "libexec/gcc/x86_64-apple-darwin24/16/cc1plus",
+          "libexec/gcc/x86_64-apple-darwin24/16/f951",
+          "libexec/gcc/x86_64-apple-darwin24/16/lto1"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gmp",
+            "pkg_version": "6.3.0",
+            "revision": 0,
+            "version": "6.3.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "isl",
+            "pkg_version": "0.28",
+            "revision": 0,
+            "version": "0.28"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "mpfr",
+            "pkg_version": "4.2.2",
+            "revision": 0,
+            "version": "4.2.2"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libmpc",
+            "pkg_version": "1.4.1",
+            "revision": 0,
+            "version": "1.4.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          }
+        ],
+        "source_modified_time": 1786090803
+      },
+      "version": "16.2.0"
+    },
     "gettext": {
       "cellar": "/usr/local/Cellar",
       "image": "gettext",
@@ -7314,7 +7437,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T06:57:08Z",
+  "generated_at": "2026-12-07T06:59:48Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
