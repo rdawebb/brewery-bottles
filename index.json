@@ -617,6 +617,39 @@
       },
       "version": "1.11.1"
     },
+    "mole": {
+      "cellar": ":any_skip_relocation",
+      "image": "mole",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "4e7ec920b635441ff9700b1053d77936f204a8285051992a838aa498f552fbb3",
+      "source_url": "https://github.com/tw93/Mole/archive/refs/tags/V1.76.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "libexec/lib/clean/apps.sh",
+          "libexec/lib/core/bundle_resolver.sh",
+          "libexec/lib/manage/update.sh",
+          "libexec/lib/uninstall/batch.sh",
+          "libexec/lib/uninstall/brew.sh"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.19-93-g50a6743",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796464688
+      },
+      "version": "1.76.0"
+    },
     "mpdecimal": {
       "cellar": ":any",
       "image": "mpdecimal",
@@ -1409,7 +1442,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T00:01:27Z",
+  "generated_at": "2026-12-07T00:01:36Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
