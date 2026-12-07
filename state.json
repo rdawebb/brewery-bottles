@@ -60,9 +60,9 @@
     "seconds": 501
   },
   "python@3.13@3.13.18": {
-    "failures": 2,
+    "failures": 3,
     "reason": "build",
-    "seconds": 540
+    "seconds": 804
   },
   "python@3.14@3.14.10": {
     "failures": 3,
