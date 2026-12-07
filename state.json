@@ -9,6 +9,11 @@
     "reason": "build",
     "seconds": 5
   },
+  "awscli@2.43.3": {
+    "failures": 1,
+    "reason": "build",
+    "seconds": 374
+  },
   "coreutils@9.12_1": {
     "failures": 3,
     "reason": "test",
