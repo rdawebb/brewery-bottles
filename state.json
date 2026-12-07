@@ -35,8 +35,8 @@
     "seconds": 54
   },
   "p11-kit@0.26.6": {
-    "failures": 1,
+    "failures": 2,
     "reason": "build",
-    "seconds": 16
+    "seconds": 17
   }
 }
