@@ -4414,6 +4414,124 @@
       },
       "version": "1.35"
     },
+    "gnutls": {
+      "cellar": "/usr/local/Cellar",
+      "image": "gnutls",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "80b30cff55e9a4820f41bd5342b95fe657d11d0c11d8714878c83e789b7670ff",
+      "source_url": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libgnutls.30.dylib"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/gnutls.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [
+          "bin/gnutls-certtool",
+          "bin/gnutls-cli",
+          "bin/gnutls-cli-debug",
+          "bin/gnutls-serv",
+          "bin/ocsptool",
+          "bin/p11tool",
+          "bin/psktool",
+          "lib/libgnutls.30.dylib",
+          "lib/libgnutlsxx.30.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gmp",
+            "pkg_version": "6.3.0",
+            "revision": 0,
+            "version": "6.3.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libidn2",
+            "pkg_version": "2.3.8",
+            "revision": 0,
+            "version": "2.3.8"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libtasn1",
+            "pkg_version": "4.21.0",
+            "revision": 0,
+            "version": "4.21.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "nettle",
+            "pkg_version": "4.0",
+            "revision": 0,
+            "version": "4.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "p11-kit",
+            "pkg_version": "0.26.6",
+            "revision": 0,
+            "version": "0.26.6"
+          }
+        ],
+        "source_modified_time": 1795019959
+      },
+      "version": "3.8.14"
+    },
     "go": {
       "cellar": ":any_skip_relocation",
       "image": "go",
@@ -15320,7 +15438,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T19:24:06Z",
+  "generated_at": "2026-12-07T19:30:42Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
