@@ -70,9 +70,9 @@
     "seconds": 600
   },
   "ruby@4.0.10": {
-    "failures": 1,
+    "failures": 2,
     "reason": "test",
-    "seconds": 469
+    "seconds": 589
   },
   "webp@1.6.0": {
     "failures": 3,
