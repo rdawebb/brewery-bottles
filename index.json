@@ -1129,7 +1129,7 @@
       "image": "aws-c-s3",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "74bf39c69a37edfe92dca3d5d31259ddeb62d1b59319a9fdd47a0f073bee74c3",
+      "sha256": "1e147cccca432259b18c739267f8e9879a99a90461730697880037a20b06de2f",
       "source_url": "https://github.com/awslabs/aws-c-s3/archive/refs/tags/v1.5.3.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -9582,7 +9582,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T09:28:54Z",
+  "generated_at": "2026-12-07T09:34:34Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
