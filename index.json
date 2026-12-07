@@ -3453,6 +3453,36 @@
       },
       "version": "3.54.1"
     },
+    "swiftlint": {
+      "cellar": ":any_skip_relocation",
+      "image": "swiftlint",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "32ab2e5c94b403d84c63a8e3534493ab60be0d6ddf2bdd650972a866a9653ea7",
+      "source_url": "https://github.com/realm/SwiftLint.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.2.0.0.1.1733547573",
+          "cpu_family": "penryn",
+          "os": "Macintosh",
+          "os_version": "macOS 14.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.2"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "6.0.18-117-gc763e15",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source": {
+          "scm_revision": "6aba03e3d8302b33f106e0f922210f35ca4b52cf"
+        },
+        "source_modified_time": 1787341971
+      },
+      "version": "0.65.1"
+    },
     "xz": {
       "cellar": ":any",
       "image": "xz",
@@ -3567,7 +3597,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T01:57:54Z",
+  "generated_at": "2026-12-07T02:02:40Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
