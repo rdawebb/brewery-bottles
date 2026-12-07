@@ -3647,6 +3647,33 @@
       },
       "version": "2.56.1"
     },
+    "git-lfs": {
+      "cellar": ":any_skip_relocation",
+      "image": "git-lfs",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "c71bbf9913e6c807a422162ea8be6b29bbf10d70c1d9226710dd5395ee69bf39",
+      "source_url": "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-v3.8.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1792626134
+      },
+      "version": "3.8.1"
+    },
     "glab": {
       "cellar": ":any_skip_relocation",
       "image": "glab",
@@ -13576,7 +13603,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-07T17:26:00Z",
+  "generated_at": "2026-12-07T17:33:24Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
