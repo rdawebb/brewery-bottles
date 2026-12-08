@@ -21266,6 +21266,37 @@
       },
       "version": "0.16.0"
     },
+    "zlib": {
+      "cellar": ":any",
+      "image": "zlib",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f8d94d3075533ec4db9cb9d9958332ab3a696199168116aeff51afa3f2a9730a",
+      "source_url": "https://zlib.net/zlib-1.4.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/zlib.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [
+          "lib/libz.1.4.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1793853130
+      },
+      "version": "1.4"
+    },
     "zlib-ng-compat": {
       "cellar": ":any",
       "image": "zlib-ng-compat",
@@ -21374,7 +21405,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T12:09:58Z",
+  "generated_at": "2026-12-08T12:10:23Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
