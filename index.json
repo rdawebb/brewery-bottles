@@ -10383,6 +10383,81 @@
       },
       "version": "1.17.0"
     },
+    "libwebsockets": {
+      "cellar": "/usr/local/Cellar",
+      "image": "libwebsockets",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "7506ab0df41c1841feef9730c23d74dfd11e83d4cb55ca7becab42ee638a7daf",
+      "source_url": "https://github.com/warmcat/libwebsockets/archive/refs/tags/v5.1.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libwebsockets.23.dylib",
+          "lib/libwebsockets.a"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "include/lws_config.h",
+          "lib/cmake/libwebsockets/LibwebsocketsTargets-release.cmake",
+          "lib/cmake/libwebsockets/LibwebsocketsTargets.cmake",
+          "lib/cmake/libwebsockets/libwebsockets-config.cmake",
+          "lib/pkgconfig/libwebsockets.pc",
+          "lib/pkgconfig/libwebsockets_static.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [
+          "lib/libwebsockets-evlib_event.dylib",
+          "lib/libwebsockets-evlib_uv.dylib",
+          "lib/libwebsockets.23.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libevent",
+            "pkg_version": "2.1.13_1",
+            "revision": 1,
+            "version": "2.1.13"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libuv",
+            "pkg_version": "1.53.0",
+            "revision": 0,
+            "version": "1.53.0"
+          }
+        ],
+        "source_modified_time": 1793360367
+      },
+      "version": "5.1.0"
+    },
     "libx11": {
       "cellar": "/usr/local/Cellar",
       "image": "libx11",
@@ -21405,7 +21480,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T12:10:23Z",
+  "generated_at": "2026-12-08T12:11:47Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
