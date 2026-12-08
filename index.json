@@ -9361,8 +9361,8 @@
       "image": "libksba",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "862adf68f2199dac46f3ef8cdf118112605a3a92bb9614a7bc4b19f9899ea5ab",
-      "source_url": "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.1.tar.bz2",
+      "sha256": "9aae79a4445b47b8815928dcd51a9088bfa7a0db34aa9ab1819947f4be4fa6de",
+      "source_url": "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.2.tar.bz2",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -9379,7 +9379,7 @@
           "lib/pkgconfig/ksba.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-95-gaeb8a4a",
+        "homebrew_version": "7.0.20-12-g620889d",
         "linkage_files": [
           "lib/libksba.8.dylib"
         ],
@@ -9417,9 +9417,9 @@
             "version": "1.62"
           }
         ],
-        "source_modified_time": 1795091256
+        "source_modified_time": 1796660399
       },
-      "version": "1.9.1"
+      "version": "1.9.2"
     },
     "liblinear": {
       "cellar": ":any",
@@ -21690,7 +21690,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T12:19:55Z",
+  "generated_at": "2026-12-08T12:20:49Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
