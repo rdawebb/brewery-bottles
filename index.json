@@ -7545,6 +7545,58 @@
       },
       "version": "1.5.1"
     },
+    "htslib": {
+      "cellar": ":any",
+      "image": "htslib",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f1cca9c544faa2106d7f4f1b0c5171c14a4eda5199f4eba053bf0a4ea08cdcfe",
+      "source_url": "https://github.com/samtools/htslib/releases/download/1.25/htslib-1.25.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/htslib.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [
+          "bin/annot-tsv",
+          "bin/bgzip",
+          "bin/htsfile",
+          "bin/tabix",
+          "lib/libhts.1.25.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libdeflate",
+            "pkg_version": "1.27",
+            "revision": 0,
+            "version": "1.27"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          }
+        ],
+        "source_modified_time": 1793088673
+      },
+      "version": "1.25"
+    },
     "httpd": {
       "cellar": "/usr/local/Cellar",
       "image": "httpd",
@@ -21507,7 +21559,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T12:13:27Z",
+  "generated_at": "2026-12-08T12:17:17Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
