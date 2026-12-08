@@ -19585,6 +19585,73 @@
       },
       "version": "0.65.1"
     },
+    "tcl-tk": {
+      "cellar": "/usr/local/Cellar",
+      "image": "tcl-tk",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "d27e4b3b406ebf3d01bfd65f13d1d71e56fdaa5ab5745b1d42f4517fbcde71b7",
+      "source_url": "https://downloads.sourceforge.net/project/tcl/Tcl/9.1.0/tcl9.1.0-src.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libtcl9.1.dylib",
+          "lib/libtcl9tk9.1.dylib",
+          "lib/libtclstub.a"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/critcl",
+          "lib/itcl4.3.8/itclConfig.sh",
+          "lib/itk4.2.3/itkConfig.sh",
+          "lib/pkgconfig/tcl.pc",
+          "lib/pkgconfig/tk.pc",
+          "lib/tclConfig.sh",
+          "lib/tdbc1.1.15/tdbcConfig.sh",
+          "lib/tkConfig.sh"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [
+          "bin/tclsh9.1",
+          "bin/wish9.1",
+          "lib/critcl_callback_tcl9-1.1/macos-x86_64/callback.dylib",
+          "lib/critcl_md5c_tcl9-0.12/macos-x86_64/md5c.dylib",
+          "lib/itcl4.3.8/libtcl9itcl4.3.8.dylib",
+          "lib/itk4.2.3/libtcl9itk4.2.3.dylib",
+          "lib/libtcl9.1.dylib",
+          "lib/libtcl9tk9.1.dylib",
+          "lib/sqlite3.53.4/libtcl9sqlite3.53.4.dylib",
+          "lib/tcllibc/macos-x86_64/tcllibc.dylib",
+          "lib/tcllibc2.0/macos-x86_64/tcllibc.dylib",
+          "lib/tdbc1.1.15/libtcl9tdbc1.1.15.dylib",
+          "lib/tdbcmysql1.1.15/libtcl9tdbcmysql1.1.15.dylib",
+          "lib/tdbcodbc1.1.15/libtcl9tdbcodbc1.1.15.dylib",
+          "lib/tdbcpostgres1.1.15/libtcl9tdbcpostgres1.1.15.dylib",
+          "lib/thread3.0.7/libtcl9thread3.0.7.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libtommath",
+            "pkg_version": "1.3.0",
+            "revision": 0,
+            "version": "1.3.0"
+          }
+        ],
+        "source_modified_time": 1790605753
+      },
+      "version": "9.1.0"
+    },
     "tesseract": {
       "cellar": ":any",
       "image": "tesseract",
@@ -21224,7 +21291,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T12:04:54Z",
+  "generated_at": "2026-12-08T12:05:15Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
