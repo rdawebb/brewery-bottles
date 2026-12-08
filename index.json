@@ -18148,6 +18148,37 @@
       },
       "version": "8.12.1"
     },
+    "resvg": {
+      "cellar": ":any",
+      "image": "resvg",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ec9f7fa257715bd05e35a4ff98a01a3035c6ccf527ef028300776b2443ed6405",
+      "source_url": "https://github.com/linebender/resvg/archive/refs/tags/v0.51.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/resvg.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [
+          "lib/libresvg.0.51.0.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796667939
+      },
+      "version": "0.51.0"
+    },
     "ripgrep": {
       "cellar": ":any",
       "image": "ripgrep",
@@ -20778,7 +20809,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T11:54:30Z",
+  "generated_at": "2026-12-08T11:56:42Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
