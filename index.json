@@ -3206,6 +3206,37 @@
       },
       "version": "1.18.3"
     },
+    "cloc": {
+      "cellar": ":any_skip_relocation",
+      "image": "cloc",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "1da683641fb61bc58ed1231612a7328cf171b7782efde970d625da6b77bf73ed",
+      "source_url": "https://github.com/AlDanial/cloc/archive/refs/tags/v2.12.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/cloc",
+          "libexec/bin/cloc",
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/Parallel/ForkManager/.packlist"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1794546172
+      },
+      "version": "2.12"
+    },
     "cloudflared": {
       "cellar": ":any_skip_relocation",
       "image": "cloudflared",
@@ -20809,7 +20840,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T11:56:42Z",
+  "generated_at": "2026-12-08T11:57:06Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
