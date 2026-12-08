@@ -3870,6 +3870,62 @@
       },
       "version": "5.8.1"
     },
+    "exiftool": {
+      "cellar": ":any",
+      "image": "exiftool",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "74a0e71644524f2bd84beb8abd0a36e9ce00038c941326cc75cecdd1ed57f686",
+      "source_url": "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.66.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/exiftool",
+          "libexec/bin/bro-perl",
+          "libexec/bin/exiftool",
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/Compress/Raw/Lzma/.packlist",
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/File/Slurper/.packlist",
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/IO/Compress/Brotli/.packlist",
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/Image/ExifTool/.packlist",
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/POSIX/strptime/.packlist"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/Compress/Raw/Lzma/Lzma.bundle",
+          "libexec/lib/perl5/darwin-thread-multi-2level/auto/IO/Compress/Brotli/Brotli.bundle"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          }
+        ],
+        "source_modified_time": 1796575206
+      },
+      "version": "13.66"
+    },
     "expat": {
       "cellar": ":any",
       "image": "expat",
@@ -21318,7 +21374,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T12:06:46Z",
+  "generated_at": "2026-12-08T12:09:58Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
