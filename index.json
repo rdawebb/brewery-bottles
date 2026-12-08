@@ -19803,8 +19803,8 @@
       "image": "sqlite",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "e70f3413cd56f394659ae20b5c1dce4bf51e622c2220c2ebc8ccc5a17dd5ebf6",
-      "source_url": "https://www.sqlite.org/2026/sqlite-autoconf-3540100.tar.gz",
+      "sha256": "25c074f1384dfc2b968e1cbe59474c58f39892d953a6b18b501f67c9d9ebb971",
+      "source_url": "https://www.sqlite.org/2026/sqlite-autoconf-3550000.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -19820,10 +19820,10 @@
           "lib/pkgconfig/sqlite3.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-136-g9230f0e",
+        "homebrew_version": "7.0.20-12-g620889d",
         "linkage_files": [
           "bin/sqlite3",
-          "lib/libsqlite3.3.54.1.dylib"
+          "lib/libsqlite3.3.55.0.dylib"
         ],
         "runtime_dependencies": [
           {
@@ -19835,9 +19835,9 @@
             "version": "8.3.6"
           }
         ],
-        "source_modified_time": 1792163983
+        "source_modified_time": 1796654800
       },
-      "version": "3.54.1"
+      "version": "3.55.0"
     },
     "starship": {
       "cellar": ":any_skip_relocation",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T16:04:38Z",
+  "generated_at": "2026-12-08T20:18:56Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
