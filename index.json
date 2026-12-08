@@ -18829,8 +18829,8 @@
       "image": "redis",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "7f4f2294d4e030b67063379a52a9f6362c4873a46447fc301c861f2cb59ce820",
-      "source_url": "https://download.redis.io/releases/redis-8.12.1.tar.gz",
+      "sha256": "a0b71107051e21e06eef110021a98c3b0318859929bad3bf3921e03c527ce34d",
+      "source_url": "https://download.redis.io/releases/redis-8.12.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -18848,7 +18848,7 @@
           "sh.brew.redis.service"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-110-g80d61bb",
+        "homebrew_version": "7.0.20-12-g620889d",
         "linkage_files": [
           "bin/redis-benchmark",
           "bin/redis-cli",
@@ -18901,9 +18901,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1796398074
+        "source_modified_time": 1796714162
       },
-      "version": "8.12.1"
+      "version": "8.12.2"
     },
     "resvg": {
       "cellar": ":any",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T15:55:39Z",
+  "generated_at": "2026-12-08T16:04:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
