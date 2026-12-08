@@ -5736,6 +5736,42 @@
       },
       "version": "1.27.4"
     },
+    "go-bindata": {
+      "cellar": ":any_skip_relocation",
+      "image": "go-bindata",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "9449c1b73eae6e71ef04a696bf1ee327a7e8e53dabeb687c902d67508c19da62",
+      "source_url": "https://github.com/kevinburke/go-bindata/archive/refs/tags/v4.0.3.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-12-g620889d",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 14,
+            "declared_directly": true,
+            "full_name": "go",
+            "pkg_version": "1.27.4",
+            "revision": 0,
+            "version": "1.27.4"
+          }
+        ],
+        "source_modified_time": 1795416036
+      },
+      "version": "4.0.3"
+    },
     "go@1.26": {
       "cellar": ":any_skip_relocation",
       "image": "go/1.26",
@@ -21188,7 +21224,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-08T12:04:38Z",
+  "generated_at": "2026-12-08T12:04:54Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
