@@ -4389,8 +4389,8 @@
       "image": "freetds",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "819564bee4c366cf3bae643b455d1947a5b4ad135e7973b79c1d11a3c7f2545e",
-      "source_url": "https://www.freetds.org/files/stable/freetds-1.6.tar.bz2",
+      "sha256": "74128f64db01fed8972ec85fced0c483702ce902c6957915712cb901108cfc15",
+      "source_url": "https://www.freetds.org/files/stable/freetds-1.6.2.tar.bz2",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -4415,7 +4415,7 @@
           "share/man/man5/freetds.conf.5"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "bin/bsqldb",
           "bin/bsqlodbc",
@@ -4475,9 +4475,9 @@
             "version": "2.3.14"
           }
         ],
-        "source_modified_time": 1795990787
+        "source_modified_time": 1796801575
       },
-      "version": "1.6"
+      "version": "1.6.2"
     },
     "freetype": {
       "cellar": ":any",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T18:01:41Z",
+  "generated_at": "2026-12-09T18:06:46Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
