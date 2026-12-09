@@ -3754,8 +3754,8 @@
       "image": "deno",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "945a3ba91cd98ae56a7727cd899d57390e59dd056ad98c1ce61fb420757c3848",
-      "source_url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno_src.tar.gz",
+      "sha256": "6a475df68bff01d7772cca72634847b0957443a4eacd38a73d6c17ceca4d8310",
+      "source_url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -3769,7 +3769,7 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "bin/deno"
         ],
@@ -3858,14 +3858,14 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           }
         ],
-        "source_modified_time": 1792583992
+        "source_modified_time": 1796735415
       },
-      "version": "2.9.8"
+      "version": "2.9.9"
     },
     "docker": {
       "cellar": ":any_skip_relocation",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T19:11:01Z",
+  "generated_at": "2026-12-09T19:28:01Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
