@@ -8761,7 +8761,7 @@
       "image": "kubernetes-cli",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "1b04a7020d25f315bdd3e3b1a0442e74b0a732963b7336c0cfbb9a78877e5662",
+      "sha256": "2cd8243dec8ec28da4261a45be724501d83d232c96e91c33add06359efe7012a",
       "source_url": "https://github.com/kubernetes/kubernetes.git",
       "tab": {
         "arch": "x86_64",
@@ -8776,15 +8776,15 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-110-g80d61bb",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "f81a9c5f95912fd97b7c8aa4966301aeae84a253"
+          "scm_revision": "f1f5c455cad34a306c94bf844cc68f5feb1ee861"
         },
-        "source_modified_time": 1795603180
+        "source_modified_time": 1796767715
       },
-      "version": "1.37.3"
+      "version": "1.37.4"
     },
     "lazygit": {
       "cellar": ":any_skip_relocation",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T19:28:01Z",
+  "generated_at": "2026-12-09T19:33:49Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
