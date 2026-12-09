@@ -13240,9 +13240,9 @@
       "cellar": ":any",
       "image": "node/22",
       "rebuild": 0,
-      "revision": 3,
-      "sha256": "5a3235c04ff70fd458b9428dfb91a49293a569273d8f99bd638aa863601b0382",
-      "source_url": "https://nodejs.org/dist/v22.23.5/node-v22.23.5.tar.xz",
+      "revision": 0,
+      "sha256": "66c56bf5cc326d806227448b26542d8fd513083a5f7c8a6296746f2143919e43",
+      "source_url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -13258,7 +13258,7 @@
           "include/node/config.gypi"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-110-g80d61bb",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "bin/node",
           "lib/libnode.127.dylib"
@@ -13349,9 +13349,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           },
           {
             "bottle_rebuild": 1,
@@ -13387,9 +13387,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1794395268
+        "source_modified_time": 1796774835
       },
-      "version": "22.23.5"
+      "version": "22.24.0"
     },
     "nspr": {
       "cellar": ":any",
@@ -21813,7 +21813,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T20:19:44Z",
+  "generated_at": "2026-12-09T21:04:12Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
