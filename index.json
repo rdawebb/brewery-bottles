@@ -1714,8 +1714,8 @@
       "image": "awscli",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "84b1b6531ca6265305fdf065bde5a87f2e14e65e5b3d020b0d931b23badc194d",
-      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.43.4.tar.gz",
+      "sha256": "476b98481f0baf6f976769a8d4ea5d7eaede855c6643e69befbe29bd015dd798",
+      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.43.5.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1723,7 +1723,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -1748,7 +1748,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-12-g620889d",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "libexec/lib/python3.15/site-packages/_awscrt.abi3-darwin.so"
         ],
@@ -1886,9 +1886,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           },
           {
             "compatibility_version": 1,
@@ -1918,14 +1918,14 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "python@3.15",
-            "pkg_version": "3.15.2",
+            "pkg_version": "3.15.3",
             "revision": 0,
-            "version": "3.15.2"
+            "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1796670369
+        "source_modified_time": 1796756624
       },
-      "version": "2.43.4"
+      "version": "2.43.5"
     },
     "bash": {
       "cellar": "/usr/local/Cellar",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T18:49:17Z",
+  "generated_at": "2026-12-09T19:03:18Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
