@@ -18296,8 +18296,8 @@
       "image": "python/3.15",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "529f4c081d2e85f3904facffe277d637116529d7b4d04b66a15ff4fc95c91880",
-      "source_url": "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz",
+      "sha256": "594c1e5af9a06c0243ccfea6e9a1041ce0986d1c9c559c84b1e1728bdfb46a3d",
+      "source_url": "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -18329,7 +18329,7 @@
           "Frameworks/Python.framework/Versions/3.15/lib/python3.15/sitecustomize.py"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "Frameworks/Python.framework/Versions/3.15/Python",
           "Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python",
@@ -18380,9 +18380,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           },
           {
             "compatibility_version": 1,
@@ -18409,9 +18409,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1792947471
+        "source_modified_time": 1796731623
       },
-      "version": "3.15.2"
+      "version": "3.15.3"
     },
     "qemu": {
       "cellar": "/usr/local/Cellar",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T18:13:16Z",
+  "generated_at": "2026-12-09T18:27:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
