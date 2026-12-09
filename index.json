@@ -8786,6 +8786,47 @@
       },
       "version": "1.37.4"
     },
+    "lame": {
+      "cellar": ":any",
+      "image": "lame",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "0a0033eee39bc9136e41b0286826b44c9b9945557ded26e124795c9e763ed5c1",
+      "source_url": "https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.7",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/lame.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.20-18-g747e68a",
+        "linkage_files": [
+          "bin/lame",
+          "lib/libmp3lame.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "mpg123",
+            "pkg_version": "1.34.1",
+            "revision": 0,
+            "version": "1.34.1"
+          }
+        ],
+        "source_modified_time": 1796817966
+      },
+      "version": "4.1"
+    },
     "lazygit": {
       "cellar": ":any_skip_relocation",
       "image": "lazygit",
@@ -21772,7 +21813,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T19:33:49Z",
+  "generated_at": "2026-12-09T19:35:37Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
