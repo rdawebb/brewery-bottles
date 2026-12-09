@@ -20362,8 +20362,8 @@
       "image": "tmux",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "53ce9c41b29a70e0380869088a9e31aabdde4408ec1507f83edd58645ff19233",
-      "source_url": "https://github.com/tmux/tmux/releases/download/3.8/tmux-3.8.tar.gz",
+      "sha256": "89a0335748418d59093f7ab44c210332c729da7905555a9c7ae2d01e5f23ab42",
+      "source_url": "https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -20379,7 +20379,7 @@
           "share/man/man1/tmux.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "bin/tmux"
         ],
@@ -20435,9 +20435,9 @@
             "version": "5.4.0"
           }
         ],
-        "source_modified_time": 1791443953
+        "source_modified_time": 1796825816
       },
-      "version": "3.8"
+      "version": "3.8a"
     },
     "tree-sitter": {
       "cellar": ":any",
@@ -21772,7 +21772,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T19:03:18Z",
+  "generated_at": "2026-12-09T19:11:01Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
