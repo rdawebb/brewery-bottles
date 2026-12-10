@@ -18810,8 +18810,8 @@
       "image": "rclone",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "481dedd1b013a6e7bd6b95d246ba9b3b0b186428d8f4aacecff622740e82f6cc",
-      "source_url": "https://github.com/rclone/rclone/archive/refs/tags/v1.76.0.tar.gz",
+      "sha256": "956054f07a26ed8b05aa5c0e1cddcddde1499b8c20189c18a085cdf1aaf6068f",
+      "source_url": "https://github.com/rclone/rclone/archive/refs/tags/v1.76.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -18825,12 +18825,12 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1793975823
+        "source_modified_time": 1796834988
       },
-      "version": "1.76.0"
+      "version": "1.76.1"
     },
     "readline": {
       "cellar": ":any",
@@ -21813,7 +21813,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-10T00:44:47Z",
+  "generated_at": "2026-12-10T00:47:22Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
