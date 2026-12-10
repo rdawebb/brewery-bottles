@@ -12185,8 +12185,8 @@
       "image": "neovim",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "e9a3c837e45304c3e3928c745d5790270cb4c403a7204ac36717791130e8a56d",
-      "source_url": "https://github.com/neovim/neovim/archive/refs/tags/v0.12.7.tar.gz",
+      "sha256": "817c7ffb0fcbaaa798485cc2f0f84a6abfbf15add0c19f400ea9d037dd61b791",
+      "source_url": "https://github.com/neovim/neovim/archive/refs/tags/v0.13.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -12202,7 +12202,7 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-95-gaeb8a4a",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "bin/nvim"
         ],
@@ -12289,9 +12289,9 @@
             "version": "1.0"
           }
         ],
-        "source_modified_time": 1796127103
+        "source_modified_time": 1796834463
       },
-      "version": "0.12.7"
+      "version": "0.13.0"
     },
     "net-snmp": {
       "cellar": "/usr/local/Cellar",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-10T01:34:17Z",
+  "generated_at": "2026-12-10T01:40:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"

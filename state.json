@@ -18,10 +18,5 @@
     "failures": 1,
     "reason": "build",
     "seconds": 11
-  },
-  "neovim@0.13.0": {
-    "failures": 1,
-    "reason": "build",
-    "seconds": 10
   }
 }
