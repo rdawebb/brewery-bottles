@@ -13702,8 +13702,8 @@
       "image": "opencode",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "2d177655e337d10353dd3ec7bdf38e035d65d7fcd87e51c466b196deca5af02f",
-      "source_url": "https://github.com/anomalyco/opencode/archive/refs/tags/v2.4.6.tar.gz",
+      "sha256": "73ff34234bcf286c02b59d6c0cd318273cebdf6be1f6f1d2eb58f2cdc76b3194",
+      "source_url": "https://github.com/anomalyco/opencode/archive/refs/tags/v2.5.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -13717,7 +13717,7 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-12-g620889d",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [],
         "runtime_dependencies": [
           {
@@ -13737,9 +13737,9 @@
             "version": "16.0.0"
           }
         ],
-        "source_modified_time": 1796707410
+        "source_modified_time": 1796841475
       },
-      "version": "2.4.6"
+      "version": "2.5.1"
     },
     "openexr": {
       "cellar": ":any",
@@ -21813,7 +21813,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-10T00:47:22Z",
+  "generated_at": "2026-12-10T00:59:28Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
