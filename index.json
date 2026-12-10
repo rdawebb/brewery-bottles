@@ -17306,8 +17306,8 @@
       "image": "pyenv",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ee8aff407935b884a68425d644ecf7b03b8f77c27c4fab3174a1e314f3517115",
-      "source_url": "https://github.com/pyenv/pyenv/archive/refs/tags/v2.8.15.tar.gz",
+      "sha256": "8014d7699017c7f49fbd363be2bd69512683f096e4bb7881149615a3d646acd8",
+      "source_url": "https://github.com/pyenv/pyenv/archive/refs/tags/v2.9.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -17325,7 +17325,7 @@
           "test/pyenv.bats"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "libexec/pyenv-realpath.dylib"
         ],
@@ -17382,9 +17382,9 @@
             "version": "8.3.6"
           }
         ],
-        "source_modified_time": 1794346830
+        "source_modified_time": 1796830737
       },
-      "version": "2.8.15"
+      "version": "2.9.0"
     },
     "pygobject3": {
       "cellar": ":any",
@@ -21813,7 +21813,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-10T00:33:41Z",
+  "generated_at": "2026-12-10T00:39:05Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
