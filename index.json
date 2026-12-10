@@ -4715,8 +4715,8 @@
       "image": "gemini-cli",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "5c51ad10431d192d2ef52aee48ac8230c4e69388d6a1e6fbc3b6d2f7b53bbc5d",
-      "source_url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.72.1.tgz",
+      "sha256": "da69b7e4dafce946e34385223a134bb4ed076ae9cbb2530349bc2283216bcd47",
+      "source_url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.73.0.tgz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -4736,15 +4736,14 @@
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/nan/tools/1to2.js",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/node-addon-api/tools/clang-format.js",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/node-addon-api/tools/conversion.js",
-          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-57FPKB5U.js",
-          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-7VVOHQKI.js",
-          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-FMQCH2RP.js",
-          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-IQNUEMSN.js",
+          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-BSKXBZLK.js",
+          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-EJSI27XE.js",
+          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-ZNXJHYID.js",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/@github/keytar/build/Makefile",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/@github/keytar/build/config.gypi"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-12-g620889d",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [],
         "runtime_dependencies": [
           {
@@ -4847,9 +4846,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "merve",
-            "pkg_version": "1.2.2_6",
-            "revision": 6,
-            "version": "1.2.2"
+            "pkg_version": "1.2.3",
+            "revision": 0,
+            "version": "1.2.3"
           },
           {
             "compatibility_version": 1,
@@ -4896,9 +4895,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           },
           {
             "bottle_rebuild": 1,
@@ -4937,14 +4936,14 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "node",
-            "pkg_version": "26.14.0_2",
-            "revision": 2,
-            "version": "26.14.0"
+            "pkg_version": "26.15.0",
+            "revision": 0,
+            "version": "26.15.0"
           }
         ],
         "source_modified_time": 499162500
       },
-      "version": "0.72.1"
+      "version": "0.73.0"
     },
     "gettext": {
       "cellar": "/usr/local/Cellar",
@@ -21813,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-10T01:31:05Z",
+  "generated_at": "2026-12-10T01:34:17Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
