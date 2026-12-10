@@ -20685,8 +20685,8 @@
       "image": "vim",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "1d86434e9fa8729be2eb6a69e7c0b185a101aec03f0d7035becb95afade99cf9",
-      "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1499.tar.gz",
+      "sha256": "aada03355595791d9ef6219cf32d67132965a6610046b1ac822e3de0b5771796",
+      "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1509.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -20696,7 +20696,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -20773,7 +20773,7 @@
           "share/man/tr.UTF-8/man1/vimtutor.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.20-34-g555f92a",
         "linkage_files": [
           "bin/vim"
         ],
@@ -20821,9 +20821,9 @@
             "version": "1.0"
           }
         ],
-        "source_modified_time": 1796761852
+        "source_modified_time": 1796851490
       },
-      "version": "9.2.1499"
+      "version": "9.2.1509"
     },
     "vulkan-loader": {
       "cellar": ":any",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-10T19:55:20Z",
+  "generated_at": "2026-12-10T19:59:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
