@@ -13020,9 +13020,9 @@
       "cellar": "/usr/local/Cellar",
       "image": "node",
       "rebuild": 0,
-      "revision": 2,
-      "sha256": "e75e7f1f19d5b122839adabf1ccc02d8445be99be5ab5d54c7ca7858d70865dc",
-      "source_url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0.tar.xz",
+      "revision": 0,
+      "sha256": "2f0a300b886afa5bebb384a9a2190721d22060792353a5d584e7fc93b1f39669",
+      "source_url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -13040,7 +13040,7 @@
           "include/node/config.gypi"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "lib/libnode.147.dylib"
         ],
@@ -13145,9 +13145,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "merve",
-            "pkg_version": "1.2.2_6",
-            "revision": 6,
-            "version": "1.2.2"
+            "pkg_version": "1.2.3",
+            "revision": 0,
+            "version": "1.2.3"
           },
           {
             "compatibility_version": 1,
@@ -13194,9 +13194,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           },
           {
             "bottle_rebuild": 1,
@@ -13232,9 +13232,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1796077765
+        "source_modified_time": 1796776667
       },
-      "version": "26.14.0"
+      "version": "26.15.0"
     },
     "node@22": {
       "cellar": ":any",
@@ -21813,7 +21813,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-09T21:04:12Z",
+  "generated_at": "2026-12-10T00:33:41Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
