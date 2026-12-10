@@ -7876,8 +7876,8 @@
       "image": "imagemagick",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "dc8646de29383f3a50e0b8980cc72e28cbae57b9311fd10e53e55e2227bcc1f1",
-      "source_url": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36.tar.xz",
+      "sha256": "3acb806d3c1108f87ddea5bc5fd4736661a804c10b08bc487754909092e81407",
+      "source_url": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-37/ImageMagick-7.1.2-37.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -8057,7 +8057,7 @@
           "share/man/man1/stream.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.20-18-g747e68a",
         "linkage_files": [
           "bin/magick",
           "lib/ImageMagick/modules-Q16HDRI/coders/aai.so",
@@ -8286,7 +8286,7 @@
           },
           {
             "compatibility_version": 1,
-            "declared_directly": false,
+            "declared_directly": true,
             "full_name": "zstd",
             "pkg_version": "1.6.0",
             "revision": 0,
@@ -8343,9 +8343,9 @@
             "version": "2.20"
           }
         ],
-        "source_modified_time": 1794855374
+        "source_modified_time": 1796591420
       },
-      "version": "7.1.2-36"
+      "version": "7.1.2-37"
     },
     "jemalloc": {
       "cellar": ":any",
@@ -21813,7 +21813,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-10T00:42:38Z",
+  "generated_at": "2026-12-10T00:44:47Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
