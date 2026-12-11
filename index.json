@@ -16310,8 +16310,8 @@
       "image": "pnpm",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "5525d0919c901df86cf21c32d481518f55cd4509b91cd45d292d2fb7728995f4",
-      "source_url": "https://github.com/pnpm/pnpm/archive/refs/tags/v12.28.0.tar.gz",
+      "sha256": "5f921abd937c8d25cb36194a1438de0df683e26b2862852844f42c492ccc8894",
+      "source_url": "https://github.com/pnpm/pnpm/archive/refs/tags/v12.29.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -16329,12 +16329,12 @@
           "bin/pnx"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.21-19-g844d017",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1796673782
+        "source_modified_time": 1796855792
       },
-      "version": "12.28.0"
+      "version": "12.29.0"
     },
     "poppler": {
       "cellar": "/usr/local/Cellar",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-11T21:40:55Z",
+  "generated_at": "2026-12-11T21:47:59Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
