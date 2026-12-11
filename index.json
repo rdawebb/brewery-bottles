@@ -3929,8 +3929,8 @@
       "image": "exiftool",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "74a0e71644524f2bd84beb8abd0a36e9ce00038c941326cc75cecdd1ed57f686",
-      "source_url": "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.66.tar.gz",
+      "sha256": "8f591545b01e956f8e0495d503c6f76d8e5795f9963216424f3bad94a5e9b917",
+      "source_url": "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.68.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -3938,7 +3938,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -3953,7 +3953,7 @@
           "libexec/lib/perl5/darwin-thread-multi-2level/auto/POSIX/strptime/.packlist"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-12-g620889d",
+        "homebrew_version": "7.0.21-19-g844d017",
         "linkage_files": [
           "libexec/lib/perl5/darwin-thread-multi-2level/auto/Compress/Raw/Lzma/Lzma.bundle",
           "libexec/lib/perl5/darwin-thread-multi-2level/auto/IO/Compress/Brotli/Brotli.bundle"
@@ -3976,9 +3976,9 @@
             "version": "5.8.5"
           }
         ],
-        "source_modified_time": 1796575206
+        "source_modified_time": 1796935732
       },
-      "version": "13.66"
+      "version": "13.68"
     },
     "expat": {
       "cellar": ":any",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-11T21:11:18Z",
+  "generated_at": "2026-12-11T21:12:33Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
