@@ -11735,8 +11735,8 @@
       "image": "mise",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "e346918dad9cd5f7e0e27427d3c36ee63c7cb055a48bb37e96a464abe4125c74",
-      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.6.tar.gz",
+      "sha256": "b4409cf1993d73eac8e1062f30db01d740544e7f98b82791a9f74abc5d8eb240",
+      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.7.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -11744,7 +11744,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -11753,12 +11753,12 @@
           "share/man/man1/mise.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.21-36-g9e3fd98",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1796808018
+        "source_modified_time": 1797067079
       },
-      "version": "2026.12.6"
+      "version": "2026.12.7"
     },
     "mole": {
       "cellar": ":any_skip_relocation",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-12T21:29:15Z",
+  "generated_at": "2026-12-12T21:31:16Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
