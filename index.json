@@ -17033,8 +17033,8 @@
       "image": "protobuf",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "78e9a49407b6a3d5d1200c28a42059a269c0d3d99f73bd3eba60c8876c58b2a6",
-      "source_url": "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protobuf-36.2.tar.gz",
+      "sha256": "423f1a9aa9cee0c58124a666028c9aeca007ca4844f956746cd11a5057c6a97e",
+      "source_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -17042,7 +17042,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -17053,17 +17053,17 @@
           "lib/pkgconfig/utf8_range.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-36-g9e3fd98",
         "linkage_files": [
-          "bin/protoc-36.2.0",
-          "bin/protoc-gen-upb-36.2.0",
-          "bin/protoc-gen-upb_minitable-36.2.0",
-          "bin/protoc-gen-upbdefs-36.2.0",
-          "lib/libprotobuf-lite.36.2.0.dylib",
-          "lib/libprotobuf.36.2.0.dylib",
-          "lib/libprotoc.36.2.0.dylib",
-          "lib/libutf8_range.36.2.0.dylib",
-          "lib/libutf8_validity.36.2.0.dylib"
+          "bin/protoc-37.0.0",
+          "bin/protoc-gen-upb-37.0.0",
+          "bin/protoc-gen-upb_minitable-37.0.0",
+          "bin/protoc-gen-upbdefs-37.0.0",
+          "lib/libprotobuf-lite.37.0.0.dylib",
+          "lib/libprotobuf.37.0.0.dylib",
+          "lib/libprotoc.37.0.0.dylib",
+          "lib/libutf8_range.37.0.0.dylib",
+          "lib/libutf8_validity.37.0.0.dylib"
         ],
         "runtime_dependencies": [
           {
@@ -17075,9 +17075,9 @@
             "version": "20260817.0"
           }
         ],
-        "source_modified_time": 1789632217
+        "source_modified_time": 1796812673
       },
-      "version": "36.2"
+      "version": "37.0"
     },
     "py3cairo": {
       "cellar": ":any",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-12T19:58:07Z",
+  "generated_at": "2026-12-12T20:01:12Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
