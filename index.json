@@ -19393,8 +19393,8 @@
       "image": "sdl2-compat",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "bc47dc2f563ef35dc960902dea91004b9e9c88bb343b09d46551bf2443cf1f9e",
-      "source_url": "https://github.com/libsdl-org/sdl2-compat/releases/download/release-2.32.74/sdl2-compat-2.32.74.tar.gz",
+      "sha256": "825ea0aa0496a5ecd6839ecb228193bfe541b1268d894a17efdf62c379e21f1c",
+      "source_url": "https://github.com/libsdl-org/sdl2-compat/releases/download/release-2.32.76/sdl2-compat-2.32.76.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -19402,13 +19402,13 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-32-g3e0cba1",
         "linkage_files": [
           "lib/libSDL2-2.0.0.dylib"
         ],
@@ -19422,9 +19422,9 @@
             "version": "3.4.22"
           }
         ],
-        "source_modified_time": 1790981284
+        "source_modified_time": 1796659763
       },
-      "version": "2.32.74"
+      "version": "2.32.76"
     },
     "sdl3": {
       "cellar": ":any",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-11T21:47:59Z",
+  "generated_at": "2026-12-12T14:14:46Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
