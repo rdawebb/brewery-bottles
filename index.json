@@ -19346,8 +19346,8 @@
       "image": "s2n",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "08d3d3ad2321181e16e8e2d7cbab6fd8876f6e8330dd09cb58dfeec9f3bb2575",
-      "source_url": "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.15.tar.gz",
+      "sha256": "bbc45f41cd65f1cea5fe04879f0e8c5b2b89aece4c8771131d209b7228de23b3",
+      "source_url": "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.16.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -19355,13 +19355,13 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-32-g3e0cba1",
         "linkage_files": [
           "lib/libs2n.1.0.0.dylib"
         ],
@@ -19384,9 +19384,9 @@
             "version": "4.1.1"
           }
         ],
-        "source_modified_time": 1796341184
+        "source_modified_time": 1796861179
       },
-      "version": "1.7.15"
+      "version": "1.7.16"
     },
     "sdl2-compat": {
       "cellar": ":any",
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-12T14:14:46Z",
+  "generated_at": "2026-12-12T14:15:26Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
