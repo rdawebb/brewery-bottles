@@ -11872,8 +11872,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "mysql",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "3a5f55ce2ecc8cfb7c6ad4a8732f1259362595e79c8514d74419182cbc559a7e",
+      "revision": 1,
+      "sha256": "d846cd439c6345e1cacda66ed3bb88ab115636b1e392c2e7523630edd1f96e88",
       "source_url": "https://cdn.mysql.com/Downloads/MySQL-26.10/mysql-26.10.0.1.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -11915,7 +11915,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -11931,7 +11931,7 @@
           "support-files/mysql-log-rotate"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-36-g9e3fd98",
         "linkage_files": [
           "bin/comp_err",
           "bin/ibd2sdi",
@@ -12113,12 +12113,12 @@
             "version": "4.1.1"
           },
           {
-            "compatibility_version": 7,
+            "compatibility_version": 8,
             "declared_directly": true,
             "full_name": "protobuf",
-            "pkg_version": "36.2",
+            "pkg_version": "37.0",
             "revision": 0,
-            "version": "36.2"
+            "version": "37.0"
           },
           {
             "compatibility_version": 1,
@@ -21812,7 +21812,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-12T20:53:50Z",
+  "generated_at": "2026-12-12T21:29:15Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
