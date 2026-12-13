@@ -20531,6 +20531,42 @@
       },
       "version": "1.28.0"
     },
+    "staticcheck": {
+      "cellar": ":any_skip_relocation",
+      "image": "staticcheck",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "da07c68f54c699cc16faf70c006723fc6527e0dd49416c121c72b21e9629ac04",
+      "source_url": "https://github.com/dominikh/go-tools/archive/refs/tags/2026.2.2.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-51-g386b59f",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 15,
+            "declared_directly": true,
+            "full_name": "go",
+            "pkg_version": "1.27.5",
+            "revision": 0,
+            "version": "1.27.5"
+          }
+        ],
+        "source_modified_time": 1791812084
+      },
+      "version": "2026.2.2"
+    },
     "svt-av1": {
       "cellar": ":any",
       "image": "svt-av1",
@@ -22464,7 +22500,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T20:19:36Z",
+  "generated_at": "2026-12-13T20:21:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
