@@ -16406,8 +16406,8 @@
       "image": "pipx",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "64871c9128b404bde09c364a1068fae30998454549dd415a7bcd3e9d40c7e960",
-      "source_url": "https://files.pythonhosted.org/packages/37/4d/7ba1ff893abbe968d44504336a65210dccf05c8946bd7c9812d78c5f9727/pipx-1.21.1.tar.gz",
+      "sha256": "fc4d555545d9d030bfaacd7dd179a63e0ccaf4dd5c2bf5277c652aa06eac13e7",
+      "source_url": "https://files.pythonhosted.org/packages/86/0b/698bed571c5eb1529eaaeea420cb8c3d5b66d56bc7737c695b5b9db8dd47/pipx-1.21.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -16505,9 +16505,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1797027632
+        "source_modified_time": 1797095654
       },
-      "version": "1.21.1"
+      "version": "1.21.2"
     },
     "pkgconf": {
       "cellar": "/usr/local/Cellar",
@@ -22707,7 +22707,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T20:49:36Z",
+  "generated_at": "2026-12-13T20:50:01Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
