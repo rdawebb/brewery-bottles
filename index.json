@@ -13797,7 +13797,7 @@
       "image": "ollama",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "eaa8553d60a07ce9ab5d17e2df59803abfa578941f18f71c14ed6f991bcaa36d",
+      "sha256": "fef1aab5446eadd821089d6e4b955bfae71acf44e51e306ab4f4645487335f98",
       "source_url": "https://github.com/ollama/ollama.git",
       "tab": {
         "arch": "x86_64",
@@ -13806,7 +13806,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -13815,23 +13815,23 @@
           "sh.brew.ollama.service"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.21-51-g386b59f",
         "linkage_files": [
-          "libexec/lib/ollama/libggml-base.1.1.1.dylib",
-          "libexec/lib/ollama/libggml.1.1.1.dylib",
-          "libexec/lib/ollama/libllama-common.1.1.0.dylib",
+          "libexec/lib/ollama/libggml-base.1.2.0.dylib",
+          "libexec/lib/ollama/libggml.1.2.0.dylib",
+          "libexec/lib/ollama/libllama-common.1.1.1.dylib",
           "libexec/lib/ollama/libllama-quantize-impl.dylib",
           "libexec/lib/ollama/libllama-server-impl.dylib",
-          "libexec/lib/ollama/libllama.1.1.0.dylib",
-          "libexec/lib/ollama/libmtmd.1.1.0.dylib"
+          "libexec/lib/ollama/libllama.1.1.1.dylib",
+          "libexec/lib/ollama/libmtmd.1.1.1.dylib"
         ],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "e0e730131950d51c7a75b4381237212d9d1652e1"
+          "scm_revision": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694"
         },
-        "source_modified_time": 1796344146
+        "source_modified_time": 1796946476
       },
-      "version": "0.40.21"
+      "version": "0.40.22"
     },
     "opencode": {
       "cellar": ":any_skip_relocation",
@@ -22464,7 +22464,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T20:10:14Z",
+  "generated_at": "2026-12-13T20:19:36Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
