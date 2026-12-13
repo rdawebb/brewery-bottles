@@ -9591,8 +9591,8 @@
       "cellar": ":any",
       "image": "libheif",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "9fce54196892bbfc58c82b174c3f8794875cfe04dca1ef19d1a16d0c53cc960c",
+      "revision": 1,
+      "sha256": "2c92cf6c75c115b96eaca822eaf3a365c89ef95149eaff99176acb1e562ee873",
       "source_url": "https://github.com/strukturag/libheif/releases/download/v1.23.7/libheif-1.23.7.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -9601,7 +9601,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -9609,7 +9609,7 @@
           "lib/pkgconfig/libheif.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-110-g80d61bb",
+        "homebrew_version": "7.0.21-51-g386b59f",
         "linkage_files": [
           "bin/heif-dec",
           "bin/heif-enc",
@@ -9706,12 +9706,12 @@
             "version": "4.7.2"
           },
           {
-            "compatibility_version": 2,
+            "compatibility_version": 3,
             "declared_directly": true,
             "full_name": "x265",
-            "pkg_version": "4.3",
+            "pkg_version": "4.4",
             "revision": 0,
-            "version": "4.3"
+            "version": "4.4"
           }
         ],
         "source_modified_time": 1793014550
@@ -22825,7 +22825,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T23:04:52Z",
+  "generated_at": "2026-12-13T23:20:11Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
