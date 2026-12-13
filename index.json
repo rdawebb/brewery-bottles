@@ -8195,8 +8195,8 @@
       "image": "imagemagick",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "3acb806d3c1108f87ddea5bc5fd4736661a804c10b08bc487754909092e81407",
-      "source_url": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-37/ImageMagick-7.1.2-37.tar.xz",
+      "sha256": "04805b9ac9cde4f0d3a5d2560c9b6f9b7b0f6c043d4d2fad2194f4aa6bd894bb",
+      "source_url": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -8207,7 +8207,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -8376,7 +8376,7 @@
           "share/man/man1/stream.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.21-51-g386b59f",
         "linkage_files": [
           "bin/magick",
           "lib/ImageMagick/modules-Q16HDRI/coders/aai.so",
@@ -8620,19 +8620,19 @@
             "version": "4.7.2"
           },
           {
-            "compatibility_version": 2,
+            "compatibility_version": 3,
             "declared_directly": false,
             "full_name": "x265",
-            "pkg_version": "4.3",
+            "pkg_version": "4.4",
             "revision": 0,
-            "version": "4.3"
+            "version": "4.4"
           },
           {
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libheif",
-            "pkg_version": "1.23.7",
-            "revision": 0,
+            "pkg_version": "1.23.7_1",
+            "revision": 1,
             "version": "1.23.7"
           },
           {
@@ -8662,9 +8662,9 @@
             "version": "2.20"
           }
         ],
-        "source_modified_time": 1796591420
+        "source_modified_time": 1797187967
       },
-      "version": "7.1.2-37"
+      "version": "7.1.2-38"
     },
     "jemalloc": {
       "cellar": ":any",
@@ -22824,7 +22824,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T23:27:41Z",
+  "generated_at": "2026-12-13T23:42:55Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
