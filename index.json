@@ -3924,6 +3924,124 @@
       },
       "version": "5.8.1"
     },
+    "dotnet": {
+      "cellar": ":any",
+      "image": "dotnet",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "36129c5836ec73ea5785347f777b03594d928770b199579cc1136c21a371d9c9",
+      "source_url": "https://github.com/dotnet/dotnet/releases/download/v11.0.101/release.json",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/dotnet"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-51-g386b59f",
+        "linkage_files": [
+          "libexec/host/fxr/11.0.1/libhostfxr.dylib",
+          "libexec/packs/Microsoft.NETCore.App.Host.osx-x64/11.0.1/runtimes/osx-x64/native/libnethost.dylib",
+          "libexec/packs/Microsoft.NETCore.App.Host.osx-x64/11.0.1/runtimes/osx-x64/native/singlefilehost",
+          "libexec/packs/Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64/11.0.1/runtimes/osx-x64/native/libSystem.Globalization.Native.dylib",
+          "libexec/packs/Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64/11.0.1/runtimes/osx-x64/native/libSystem.IO.Compression.Native.dylib",
+          "libexec/packs/Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64/11.0.1/runtimes/osx-x64/native/libSystem.Native.dylib",
+          "libexec/packs/Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64/11.0.1/runtimes/osx-x64/native/libSystem.Net.Security.Native.dylib",
+          "libexec/packs/Microsoft.NETCore.App.Runtime.NativeAOT.osx-x64/11.0.1/runtimes/osx-x64/native/libSystem.Security.Cryptography.Native.Apple.dylib",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/ilc",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/libclrjit_universal_arm64_x64.dylib",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/libclrjit_universal_arm_x64.dylib",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/libclrjit_universal_wasm_x64.dylib",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/libclrjit_unix_x64_x64.dylib",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/libclrjit_win_x64_x64.dylib",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/libclrjit_win_x86_x64.dylib",
+          "libexec/packs/runtime.osx-x64.Microsoft.DotNet.ILCompiler/11.0.1/tools/libjitinterface_x64.dylib",
+          "libexec/sdk/11.0.101/DotnetTools/aspnetcoretools/11.0.1-servicing.26569.104/tools/any/osx-x64/libaspnetcoretools.dylib",
+          "libexec/sdk/11.0.101/libdotnet-aot.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libSystem.Globalization.Native.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libSystem.IO.Compression.Native.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libSystem.Native.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libSystem.Net.Security.Native.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libSystem.Security.Cryptography.Native.Apple.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libclrgc.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libclrgcexp.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libclrjit.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libcoreclr.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libhostpolicy.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libmscordaccore.dylib",
+          "libexec/shared/Microsoft.NETCore.App/11.0.1/libmscordbi.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "icu4c@79",
+            "pkg_version": "79.1",
+            "revision": 0,
+            "version": "79.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          }
+        ],
+        "source_modified_time": 1796755116
+      },
+      "version": "11.0.101"
+    },
     "exiftool": {
       "cellar": ":any",
       "image": "exiftool",
@@ -22707,7 +22825,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T20:50:01Z",
+  "generated_at": "2026-12-13T22:41:12Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
