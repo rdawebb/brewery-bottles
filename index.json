@@ -3555,8 +3555,8 @@
       "image": "curl",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "2c3d68a0cea425b7f8f0e8dc1da2af6ba93e57ecdca5029af9ed66ece55c0cb9",
-      "source_url": "https://curl.se/download/curl-8.23.0.tar.bz2",
+      "sha256": "07fed2632e7a7995153d567e7dbadd109b8bbba41a3e21d0d07cc71f4452b396",
+      "source_url": "https://curl.se/download/curl-8.24.0.tar.bz2",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -3564,7 +3564,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -3574,7 +3574,7 @@
           "lib/pkgconfig/libcurl.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-51-g386b59f",
         "linkage_files": [
           "bin/curl",
           "lib/libcurl.4.dylib"
@@ -3671,9 +3671,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1791957245
+        "source_modified_time": 1796798777
       },
-      "version": "8.23.0"
+      "version": "8.24.0"
     },
     "curl-impersonate": {
       "cellar": ":any",
@@ -22605,7 +22605,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T20:36:22Z",
+  "generated_at": "2026-12-13T20:39:21Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
