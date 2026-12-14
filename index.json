@@ -22281,8 +22281,8 @@
       "image": "yt-dlp",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "6471d469c41379ac93ee0734492670e960a64efe39e937a1f84a0143123bc0ec",
-      "source_url": "https://files.pythonhosted.org/packages/14/5d/f6f733e90d147668e330c5570315b1bea85182ee8dd879aa6e93588459d5/yt_dlp-2026.12.6.tar.gz",
+      "sha256": "0262c3e5edf8622095016b24ae5f0da3ca54a70d233160a1acde4d0544881804",
+      "source_url": "https://files.pythonhosted.org/packages/70/4b/123639aafe53ea7809ab37f48ffbaaa455335aa519f48d1bc255119a684b/yt_dlp-2026.12.12.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -22290,7 +22290,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -22310,7 +22310,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.21-87-g9aca2ad",
         "linkage_files": [
           "libexec/lib/python3.15/site-packages/curl_cffi/_wrapper.abi3-darwin.so"
         ],
@@ -22442,17 +22442,17 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           },
           {
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "deno",
-            "pkg_version": "2.9.8",
+            "pkg_version": "2.9.9",
             "revision": 0,
-            "version": "2.9.8"
+            "version": "2.9.9"
           },
           {
             "compatibility_version": 1,
@@ -22474,14 +22474,14 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "python@3.15",
-            "pkg_version": "3.15.2",
+            "pkg_version": "3.15.3",
             "revision": 0,
-            "version": "3.15.2"
+            "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1796519361
+        "source_modified_time": 1797121006
       },
-      "version": "2026.12.6"
+      "version": "2026.12.12"
     },
     "yyjson": {
       "cellar": ":any",
@@ -22824,7 +22824,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-14T21:15:21Z",
+  "generated_at": "2026-12-14T21:15:48Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
