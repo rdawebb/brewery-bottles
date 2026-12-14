@@ -4682,8 +4682,8 @@
       "image": "fzf",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "37b317796fdb9c729f5424f0141513bdb714524ede149f6ae5e4c7fdea6d43c8",
-      "source_url": "https://github.com/junegunn/fzf/archive/refs/tags/v0.75.0.tar.gz",
+      "sha256": "75a570f293a4dffbf56c8c5d10482a0fc7f619e0e2cd23cd94ba26cdccf5ff78",
+      "source_url": "https://github.com/junegunn/fzf/archive/refs/tags/v0.76.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -4691,18 +4691,18 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-136-g9230f0e",
+        "homebrew_version": "7.0.21-87-g9aca2ad",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1794052725
+        "source_modified_time": 1797252502
       },
-      "version": "0.75.0"
+      "version": "0.76.0"
     },
     "gcc": {
       "cellar": "/usr/local/Cellar",
@@ -22824,7 +22824,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-13T23:42:55Z",
+  "generated_at": "2026-12-14T21:10:07Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
