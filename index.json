@@ -12094,8 +12094,8 @@
       "image": "mise",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "b4409cf1993d73eac8e1062f30db01d740544e7f98b82791a9f74abc5d8eb240",
-      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.7.tar.gz",
+      "sha256": "0b61f5468c7886feb81dd762e944e521cb880b5785fb3d4eeeb1d34ff04dc25e",
+      "source_url": "https://github.com/jdx/mise/archive/refs/tags/v2026.12.8.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -12112,12 +12112,12 @@
           "share/man/man1/mise.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-36-g9e3fd98",
+        "homebrew_version": "7.0.21-87-g9aca2ad",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797067079
+        "source_modified_time": 1797240286
       },
-      "version": "2026.12.7"
+      "version": "2026.12.8"
     },
     "mole": {
       "cellar": ":any_skip_relocation",
@@ -22824,7 +22824,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-14T21:33:22Z",
+  "generated_at": "2026-12-14T22:51:11Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
