@@ -1713,9 +1713,9 @@
       "cellar": ":any",
       "image": "awscli",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "56c609256eac2ccc52d5dfe4e2519655bf10a67a4e08e3ff799537e5b462c529",
-      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.43.7.tar.gz",
+      "revision": 0,
+      "sha256": "ab1ee15732c5d6ad4a946e80cf31a0e23d05088a6f1e2fffa41922af63637288",
+      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.44.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1748,7 +1748,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-36-g9e3fd98",
+        "homebrew_version": "7.0.21-112-g58900d5",
         "linkage_files": [
           "libexec/lib/python3.15/site-packages/_awscrt.abi3-darwin.so"
         ],
@@ -1923,9 +1923,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1796929550
+        "source_modified_time": 1797275514
       },
-      "version": "2.43.7"
+      "version": "2.44.0"
     },
     "bash": {
       "cellar": "/usr/local/Cellar",
@@ -22851,7 +22851,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-15T22:59:48Z",
+  "generated_at": "2026-12-15T23:03:54Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
