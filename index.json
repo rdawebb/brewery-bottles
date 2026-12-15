@@ -5571,7 +5571,7 @@
       "image": "glab",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "68d258a2f610948f88813bb73ce9802c647391a2f4608c742c7cc7baa3d513d1",
+      "sha256": "a1c45909e3c6c34291c3ef12bdafe91396fb01cf9b2ef849ffa1972fc57a7d97",
       "source_url": "https://gitlab.com/gitlab-org/cli.git",
       "tab": {
         "arch": "x86_64",
@@ -5586,15 +5586,15 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-87-g9aca2ad",
+        "homebrew_version": "7.0.21-112-g58900d5",
         "linkage_files": [],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "98e158fceb0268f14ba088c85194a0d1db9c856e"
+          "scm_revision": "4f7fcdcd05f877a586ed541e6e19a3395c7d5c1c"
         },
-        "source_modified_time": 1797214855
+        "source_modified_time": 1797327623
       },
-      "version": "1.139.0"
+      "version": "1.140.0"
     },
     "glib": {
       "cellar": "/usr/local/Cellar",
@@ -22824,7 +22824,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-15T22:53:05Z",
+  "generated_at": "2026-12-15T22:54:34Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
