@@ -2,7 +2,7 @@ name: Drain
 
 on:
   schedule:
-    - cron: "17 4 * * *"
+    - cron: "17 4,16 * * *"
   workflow_dispatch:
 
 # Runs overlap: each claims its wave in gh-pages so no other run builds it, and each leg
