@@ -9489,9 +9489,9 @@
       "cellar": ":any",
       "image": "libgit2",
       "rebuild": 0,
-      "revision": 3,
-      "sha256": "e760356c5c89d537b4af95529c22b2d1dcea11cac2c4cf1f622ca9ae9d55097f",
-      "source_url": "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz",
+      "revision": 0,
+      "sha256": "150fda0680ba2bab7eb528ce52b6c4aec5c71b05977060e9374350399f5694f5",
+      "source_url": "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.8.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -9499,7 +9499,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -9507,10 +9507,10 @@
           "lib/pkgconfig/libgit2.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-22-g9891bdc",
+        "homebrew_version": "7.0.21-112-g58900d5",
         "linkage_files": [
           "bin/git2",
-          "lib/libgit2.1.9.7.dylib"
+          "lib/libgit2.1.9.8.dylib"
         ],
         "runtime_dependencies": [
           {
@@ -9547,9 +9547,9 @@
             "version": "9.5.0"
           }
         ],
-        "source_modified_time": 1786651721
+        "source_modified_time": 1797272125
       },
-      "version": "1.9.7"
+      "version": "1.9.8"
     },
     "libgpg-error": {
       "cellar": "/usr/local/Cellar",
@@ -22851,7 +22851,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-15T23:03:54Z",
+  "generated_at": "2026-12-15T23:07:20Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
