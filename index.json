@@ -9001,8 +9001,8 @@
       "image": "krb5",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "b25462748203485acdbbdcb717a727f4d8d52a1702c6f50e89571b06b3830f8e",
-      "source_url": "https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz",
+      "sha256": "d27708e579240057056f7a8bcc7abbbf3d72dcf20201e034d066ec70b6e6c99d",
+      "source_url": "https://kerberos.org/dist/krb5/1.22/krb5-1.22.4.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -9015,7 +9015,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -9036,7 +9036,7 @@
           "share/man/man7/kerberos.7"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-112-g58900d5",
         "linkage_files": [
           "bin/gss-client",
           "bin/kadmin",
@@ -9098,9 +9098,9 @@
             "version": "4.1.1"
           }
         ],
-        "source_modified_time": 1794006203
+        "source_modified_time": 1797272431
       },
-      "version": "1.22.3"
+      "version": "1.22.4"
     },
     "kubernetes-cli": {
       "cellar": ":any_skip_relocation",
@@ -22851,7 +22851,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-15T23:07:20Z",
+  "generated_at": "2026-12-15T23:14:59Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
