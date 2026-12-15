@@ -6486,6 +6486,33 @@
       },
       "version": "1.86.0"
     },
+    "goose": {
+      "cellar": ":any_skip_relocation",
+      "image": "goose",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "5eb9f43f41b5c751a982b59d09d95e82c2928d8bf72c790fc4be39d7252ba979",
+      "source_url": "https://github.com/pressly/goose/archive/refs/tags/v3.30.2.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-112-g58900d5",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795633850
+      },
+      "version": "3.30.2"
+    },
     "gpgme": {
       "cellar": ":any",
       "image": "gpgme",
@@ -22824,7 +22851,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-15T22:54:34Z",
+  "generated_at": "2026-12-15T22:55:13Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
