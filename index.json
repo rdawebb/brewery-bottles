@@ -18679,8 +18679,8 @@
       "image": "pyenv",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "8014d7699017c7f49fbd363be2bd69512683f096e4bb7881149615a3d646acd8",
-      "source_url": "https://github.com/pyenv/pyenv/archive/refs/tags/v2.9.0.tar.gz",
+      "sha256": "b1b8751bab4bd707596586abb2b5c52e4b4581478fa381ca9eb836584ae2133b",
+      "source_url": "https://github.com/pyenv/pyenv/archive/refs/tags/v2.9.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -18688,7 +18688,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -18698,7 +18698,7 @@
           "test/pyenv.bats"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.21-135-g616d9ff",
         "linkage_files": [
           "libexec/pyenv-realpath.dylib"
         ],
@@ -18755,9 +18755,9 @@
             "version": "8.3.6"
           }
         ],
-        "source_modified_time": 1796830737
+        "source_modified_time": 1797413014
       },
-      "version": "2.9.0"
+      "version": "2.9.1"
     },
     "pygobject3": {
       "cellar": ":any",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-16T15:41:10Z",
+  "generated_at": "2026-12-16T15:48:11Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
