@@ -22556,8 +22556,8 @@
       "image": "uv",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "1c7fa5b95158beec0eb1e3a6986e596134266ff7658e76a557ede2fccab54358",
-      "source_url": "https://github.com/astral-sh/uv/archive/refs/tags/0.13.15.tar.gz",
+      "sha256": "72549054eac843b604beb6c6363a564252d30d41f37a70761c74d2a2ba44933f",
+      "source_url": "https://github.com/astral-sh/uv/archive/refs/tags/0.13.16.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -22571,12 +22571,12 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-32-g3e0cba1",
+        "homebrew_version": "7.0.21-135-g616d9ff",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797065984
+        "source_modified_time": 1797390230
       },
-      "version": "0.13.15"
+      "version": "0.13.16"
     },
     "vim": {
       "cellar": "/usr/local/Cellar",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-16T16:06:47Z",
+  "generated_at": "2026-12-16T16:35:49Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
