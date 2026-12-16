@@ -410,6 +410,7 @@ def run(args: argparse.Namespace) -> None:
     for name in args.exclude.read_text().split():
         if name in formulae:
             formulae[name]["excluded"] = True
+
         else:
             print(f"::warning::Excluded {name} isn't in core", file=sys.stderr)
 

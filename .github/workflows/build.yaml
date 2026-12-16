@@ -54,6 +54,10 @@ jobs:
 
       - name: Set up brew with a shallow homebrew/core
         run: |
+          # Uses the API until the shallow core is in place, as without it brew's first formula load
+          # taps a full homebrew/core clone, only to then replace it
+          unset HOMEBREW_NO_INSTALL_FROM_API
+
           # Drops the runner's formulae, as a configure script that finds one links it undeclared;
           # also stops 'brew update' migrating azure-cli to its cask; brew reinstalls what any build needs
           brew list --formula | xargs brew uninstall --formula --force --ignore-dependencies
