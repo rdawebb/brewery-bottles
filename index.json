@@ -16550,8 +16550,8 @@
       "image": "pipx",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "199f07110611b3d73137eb13f9801553b2002028a908f50bc9d18b0d54c592eb",
-      "source_url": "https://files.pythonhosted.org/packages/2b/0f/7e0a1e395ea1e2f01f476f866f5c83a3974a4da92da744025fd7c99e66e4/pipx-1.21.3.tar.gz",
+      "sha256": "150a507b111cf9782f7f0a4795b522e9cd156b35712738a85e1cefe562af5f08",
+      "source_url": "https://files.pythonhosted.org/packages/ce/6a/1dd0190e545033434b23204b066186150873a1a3bc0383f264dcd1c6a232/pipx-1.21.4.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -16572,7 +16572,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-87-g9aca2ad",
+        "homebrew_version": "7.0.21-114-g2c01a69",
         "linkage_files": [],
         "runtime_dependencies": [
           {
@@ -16649,9 +16649,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1797129035
+        "source_modified_time": 1797261514
       },
-      "version": "1.21.3"
+      "version": "1.21.4"
     },
     "pkgconf": {
       "cellar": "/usr/local/Cellar",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-16T00:16:59Z",
+  "generated_at": "2026-12-16T00:36:04Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
