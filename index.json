@@ -5218,8 +5218,8 @@
       "image": "gh",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "f444ccb9fa8a52b7555b831e47c0f74dccd40193e20dcadee159dbb187d60f20",
-      "source_url": "https://github.com/cli/cli/archive/refs/tags/v2.107.0.tar.gz",
+      "sha256": "7576d290c63496c2a5444f0adcc9a5841a151939085a7e6bc005ea0d01fa6443",
+      "source_url": "https://github.com/cli/cli/archive/refs/tags/v2.108.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -5233,12 +5233,12 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-19-g844d017",
+        "homebrew_version": "7.0.21-166-g45fabad",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1796924727
+        "source_modified_time": 1797453297
       },
-      "version": "2.107.0"
+      "version": "2.108.0"
     },
     "ghc": {
       "cellar": "/usr/local/Cellar",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-17T11:03:04Z",
+  "generated_at": "2026-12-17T11:08:29Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
