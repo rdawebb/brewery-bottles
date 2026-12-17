@@ -9107,7 +9107,7 @@
       "image": "kubernetes-cli",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "2cd8243dec8ec28da4261a45be724501d83d232c96e91c33add06359efe7012a",
+      "sha256": "544fa64ba887ac02081368c2f87344250c18cc270d5e0096e4a83f3de81bcbe6",
       "source_url": "https://github.com/kubernetes/kubernetes.git",
       "tab": {
         "arch": "x86_64",
@@ -9116,21 +9116,21 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.21-166-g45fabad",
         "linkage_files": [],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "f1f5c455cad34a306c94bf844cc68f5feb1ee861"
+          "scm_revision": "bc998a1c03da86cbfa27d4904077a94ac827033f"
         },
-        "source_modified_time": 1796767715
+        "source_modified_time": 1797427483
       },
-      "version": "1.37.4"
+      "version": "1.38.0"
     },
     "lame": {
       "cellar": ":any",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-17T11:14:13Z",
+  "generated_at": "2026-12-17T11:17:20Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
