@@ -14046,7 +14046,7 @@
       "image": "ollama",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "fef1aab5446eadd821089d6e4b955bfae71acf44e51e306ab4f4645487335f98",
+      "sha256": "0ac19f7ee2d5f5e4f1b4c2adbb89ead1e8cab44d33e76e4b72ebfdd738672a08",
       "source_url": "https://github.com/ollama/ollama.git",
       "tab": {
         "arch": "x86_64",
@@ -14064,7 +14064,7 @@
           "sh.brew.ollama.service"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-51-g386b59f",
+        "homebrew_version": "7.0.21-166-g45fabad",
         "linkage_files": [
           "libexec/lib/ollama/libggml-base.1.2.0.dylib",
           "libexec/lib/ollama/libggml.1.2.0.dylib",
@@ -14076,11 +14076,11 @@
         ],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694"
+          "scm_revision": "eaa0a17dfbf61ef062452e45f676c4d8ccc30803"
         },
-        "source_modified_time": 1796946476
+        "source_modified_time": 1797453106
       },
-      "version": "0.40.22"
+      "version": "0.40.23"
     },
     "opencode": {
       "cellar": ":any_skip_relocation",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-17T11:20:32Z",
+  "generated_at": "2026-12-17T11:20:49Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
