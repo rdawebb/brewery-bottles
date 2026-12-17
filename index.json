@@ -22582,8 +22582,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "vim",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "f1c8709c549fe141d2b47975df4f01bf830c7f039b0bb2b754386676aeea98e6",
+      "revision": 1,
+      "sha256": "3110190c955ac0a4a26a8753e02bc3a04fb34ace0038539aee60982f8986bf34",
       "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1536.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -22671,7 +22671,7 @@
           "share/man/tr.UTF-8/man1/vimtutor.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-166-g45fabad",
+        "homebrew_version": "7.0.21-170-g22eb304",
         "linkage_files": [
           "bin/vim"
         ],
@@ -22693,6 +22693,15 @@
             "pkg_version": "6.6",
             "revision": 0,
             "version": "6.6"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pixman",
+            "pkg_version": "0.46.4",
+            "revision": 0,
+            "version": "0.46.4"
           },
           {
             "compatibility_version": 1,
@@ -23737,7 +23746,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-17T20:42:51Z",
+  "generated_at": "2026-12-17T20:45:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
