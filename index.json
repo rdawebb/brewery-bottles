@@ -4832,8 +4832,8 @@
       "image": "gemini-cli",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "da69b7e4dafce946e34385223a134bb4ed076ae9cbb2530349bc2283216bcd47",
-      "source_url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.73.0.tgz",
+      "sha256": "db64847df554a2b3d7cb5a0beee01f5ddb9f67d43d19ac05b46b6fba78e3e63d",
+      "source_url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.74.0.tgz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -4841,7 +4841,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -4853,14 +4853,14 @@
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/nan/tools/1to2.js",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/node-addon-api/tools/clang-format.js",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/node-addon-api/tools/conversion.js",
-          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-BSKXBZLK.js",
-          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-EJSI27XE.js",
-          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-ZNXJHYID.js",
+          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js",
+          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-UNNEYETU.js",
+          "libexec/lib/node_modules/@google/gemini-cli/bundle/chunk-UYTAHHQJ.js",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/@github/keytar/build/Makefile",
           "libexec/lib/node_modules/@google/gemini-cli/node_modules/@github/keytar/build/config.gypi"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.21-166-g45fabad",
         "linkage_files": [],
         "runtime_dependencies": [
           {
@@ -5060,7 +5060,7 @@
         ],
         "source_modified_time": 499162500
       },
-      "version": "0.73.0"
+      "version": "0.74.0"
     },
     "gettext": {
       "cellar": "/usr/local/Cellar",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-17T11:17:20Z",
+  "generated_at": "2026-12-17T11:17:31Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
