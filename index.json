@@ -954,8 +954,8 @@
       "image": "aws-c-auth",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "6248ef929b68c0afd677dcdac6e1839af95936f9f22b44e3ae87ac733c0c4468",
-      "source_url": "https://github.com/awslabs/aws-c-auth/archive/refs/tags/v1.2.0.tar.gz",
+      "sha256": "2c19c593953d424f870a53e3e633fbaa49117967a39f63b93971def888ee9c20",
+      "source_url": "https://github.com/awslabs/aws-c-auth/archive/refs/tags/v1.2.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -969,18 +969,18 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-36-g9e3fd98",
+        "homebrew_version": "7.0.21-166-g45fabad",
         "linkage_files": [
-          "lib/libaws-c-auth.1.2.0.dylib"
+          "lib/libaws-c-auth.1.2.1.dylib"
         ],
         "runtime_dependencies": [
           {
             "compatibility_version": 2,
             "declared_directly": true,
             "full_name": "aws-c-common",
-            "pkg_version": "1.0.7",
+            "pkg_version": "1.0.8",
             "revision": 0,
-            "version": "1.0.7"
+            "version": "1.0.8"
           },
           {
             "bottle_rebuild": 0,
@@ -1048,9 +1048,9 @@
             "version": "1.0.1"
           }
         ],
-        "source_modified_time": 1796945263
+        "source_modified_time": 1797451735
       },
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     "aws-c-cal": {
       "cellar": ":any",
@@ -23737,7 +23737,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-17T11:17:31Z",
+  "generated_at": "2026-12-17T11:20:32Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
