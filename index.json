@@ -3269,8 +3269,8 @@
       "image": "cloudflared",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "8b2deee2273c8237f642f9281c854b343699557a9abfd5efbbc5b5fb3fea153d",
-      "source_url": "https://github.com/cloudflare/cloudflared/archive/refs/tags/2026.12.1.tar.gz",
+      "sha256": "c7d45121edf1c9bf20486d4e93729bb8c3d2b96bfb914a2b43bb6226fae54848",
+      "source_url": "https://github.com/cloudflare/cloudflared/archive/refs/tags/2026.12.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -3287,12 +3287,12 @@
           "sh.brew.cloudflared.service"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-151-g7aec2e5",
+        "homebrew_version": "7.0.21-176-g318b920",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797448666
+        "source_modified_time": 1797513326
       },
-      "version": "2026.12.1"
+      "version": "2026.12.2"
     },
     "cmake": {
       "cellar": ":any_skip_relocation",
@@ -23746,7 +23746,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-18T10:49:00Z",
+  "generated_at": "2026-12-18T10:50:17Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
