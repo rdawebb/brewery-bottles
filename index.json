@@ -5765,8 +5765,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "gnupg",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "c9f6e866e5f060d9f44301bad16adcc66f99d064ef51183dd4facf6ed6663ad4",
+      "revision": 2,
+      "sha256": "33538818541e2dceebf726a4d9d0401dd3231a0412a6aec1a67009058ae00409",
       "source_url": "https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.24.tar.bz2",
       "tab": {
         "arch": "x86_64",
@@ -5800,7 +5800,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -5809,7 +5809,7 @@
           "share/man/man1/gpg-wks-client.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.21-176-g318b920",
         "linkage_files": [
           "bin/dirmngr",
           "bin/dirmngr-client",
@@ -5942,17 +5942,17 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libgcrypt",
-            "pkg_version": "1.12.4",
+            "pkg_version": "1.12.5",
             "revision": 0,
-            "version": "1.12.4"
+            "version": "1.12.5"
           },
           {
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libksba",
-            "pkg_version": "1.9.1",
+            "pkg_version": "1.9.2",
             "revision": 0,
-            "version": "1.9.1"
+            "version": "1.9.2"
           },
           {
             "bottle_rebuild": 0,
@@ -23746,7 +23746,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-18T10:44:59Z",
+  "generated_at": "2026-12-18T10:49:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
