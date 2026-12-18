@@ -1714,8 +1714,8 @@
       "image": "awscli",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "741882678e1e5bf2491da2c9c08435c9f7494eefa2b76f3d96251252f1655c9f",
-      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.44.2.tar.gz",
+      "sha256": "fd1de9fdb3f9b4f2082198ddf76694fe8b2ad3f5f66cb304bd91896577e9ea41",
+      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.44.3.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1748,7 +1748,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-151-g7aec2e5",
+        "homebrew_version": "7.0.21-176-g318b920",
         "linkage_files": [
           "libexec/lib/python3.15/site-packages/_awscrt.abi3-darwin.so"
         ],
@@ -1757,9 +1757,9 @@
             "compatibility_version": 2,
             "declared_directly": true,
             "full_name": "aws-c-common",
-            "pkg_version": "1.0.7",
+            "pkg_version": "1.0.8",
             "revision": 0,
-            "version": "1.0.7"
+            "version": "1.0.8"
           },
           {
             "bottle_rebuild": 0,
@@ -1830,9 +1830,9 @@
             "compatibility_version": 5,
             "declared_directly": true,
             "full_name": "aws-c-auth",
-            "pkg_version": "1.2.0",
+            "pkg_version": "1.2.1",
             "revision": 0,
-            "version": "1.2.0"
+            "version": "1.2.1"
           },
           {
             "compatibility_version": 2,
@@ -1923,9 +1923,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1797448018
+        "source_modified_time": 1797534540
       },
-      "version": "2.44.2"
+      "version": "2.44.3"
     },
     "bash": {
       "cellar": "/usr/local/Cellar",
@@ -23746,7 +23746,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-18T10:50:17Z",
+  "generated_at": "2026-12-18T10:50:43Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
