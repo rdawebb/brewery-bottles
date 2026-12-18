@@ -8731,8 +8731,8 @@
       "image": "jpeg-turbo",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "6607ba958b855c508a8503a044eb216fcfa0e794a3e1693370dceed78ae353b0",
-      "source_url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.1/libjpeg-turbo-3.2.1.tar.gz",
+      "sha256": "14318a9817fcf47f26e2a0f19dd4650b71ab918ac670e0dc96f737b94c603fae",
+      "source_url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -8740,7 +8740,7 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
@@ -8749,15 +8749,15 @@
           "lib/pkgconfig/libturbojpeg.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-176-g318b920",
         "linkage_files": [
           "lib/libjpeg.8.3.2.dylib",
           "lib/libturbojpeg.0.5.0.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1793032299
+        "source_modified_time": 1797362874
       },
-      "version": "3.2.1"
+      "version": "3.2.2"
     },
     "jpeg-xl": {
       "cellar": ":any",
@@ -23746,7 +23746,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-17T21:12:58Z",
+  "generated_at": "2026-12-18T10:43:36Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
