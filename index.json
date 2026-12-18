@@ -20320,8 +20320,8 @@
       "image": "qemu",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "9ab47d2670b9e74d8972d5a49c80d6b83522b517a9fdf1734ce06d1666e552f1",
-      "source_url": "https://download.qemu.org/qemu-11.1.4.tar.xz",
+      "sha256": "ff49e2f884db2046c84dcbd10ab52f9083aa94321dff9d29aec5950066ef70d1",
+      "source_url": "https://download.qemu.org/qemu-11.2.0.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -20364,22 +20364,19 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
         "changed_files": [
-          "share/qemu/firmware/50-edk2-i386-secure.json",
           "share/qemu/firmware/50-edk2-x86_64-secure.json",
           "share/qemu/firmware/60-edk2-aarch64.json",
-          "share/qemu/firmware/60-edk2-arm.json",
-          "share/qemu/firmware/60-edk2-i386.json",
           "share/qemu/firmware/60-edk2-loongarch64.json",
           "share/qemu/firmware/60-edk2-riscv64.json",
           "share/qemu/firmware/60-edk2-x86_64.json"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.21-176-g318b920",
         "linkage_files": [
           "bin/elf2dmp",
           "bin/qemu-edid",
@@ -20548,9 +20545,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "jpeg-turbo",
-            "pkg_version": "3.2.1",
+            "pkg_version": "3.2.2",
             "revision": 0,
-            "version": "3.2.1"
+            "version": "3.2.2"
           },
           {
             "compatibility_version": 1,
@@ -20662,9 +20659,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1796062052
+        "source_modified_time": 1797563555
       },
-      "version": "11.1.4"
+      "version": "11.2.0"
     },
     "rclone": {
       "cellar": ":any_skip_relocation",
@@ -23746,7 +23743,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-18T11:14:55Z",
+  "generated_at": "2026-12-18T11:19:25Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
