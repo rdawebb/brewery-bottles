@@ -24165,6 +24165,110 @@
       },
       "version": "9.2.1547"
     },
+    "virtualenv": {
+      "cellar": ":any_skip_relocation",
+      "image": "virtualenv",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "1a2c47695f2249398d2b97a7d1f9b0ec637a19db78a623c6fc171a21e98f8dde",
+      "source_url": "https://files.pythonhosted.org/packages/d8/fe/7ffc0db3b7c8b7e0dcfbfd5e4299022eaf6d49dcb826fd7fb3e614bce2ba/virtualenv-21.19.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "libexec/bin/virtualenv",
+          "libexec/pyvenv.cfg"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sqlite",
+            "pkg_version": "3.55.0",
+            "revision": 0,
+            "version": "3.55.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "python@3.15",
+            "pkg_version": "3.15.3",
+            "revision": 0,
+            "version": "3.15.3"
+          }
+        ],
+        "source_modified_time": 1797552195
+      },
+      "version": "21.19.0"
+    },
     "vulkan-loader": {
       "cellar": ":any",
       "image": "vulkan-loader",
@@ -25218,7 +25322,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:00:35Z",
+  "generated_at": "2026-12-19T11:00:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
