@@ -8044,6 +8044,143 @@
       },
       "version": "4.3.3"
     },
+    "hf": {
+      "cellar": ":any",
+      "image": "hf",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "403bdc0c5c095f5dc93ef2a6a35637de8ef92a85ac0cb7658682e030abfc21bc",
+      "source_url": "https://files.pythonhosted.org/packages/6a/8f/690d128b12a6b6fca6d296e503808bbcf39112ca89f374d524dfa186992e/huggingface_hub-2.8.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "libexec/bin/hf",
+          "libexec/bin/httpx2",
+          "libexec/bin/idna",
+          "libexec/bin/tiny-agents",
+          "libexec/bin/tqdm",
+          "libexec/lib/python3.15/site-packages/homebrew_deps.pth",
+          "libexec/pyvenv.cfg"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "libexec/lib/python3.15/site-packages/hf_xet/hf_xet.abi3.so",
+          "libexec/lib/python3.15/site-packages/yaml/_yaml.cpython-315-darwin.so"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "certifi",
+            "pkg_version": "2026.11.20",
+            "revision": 0,
+            "version": "2026.11.20"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "git-lfs",
+            "pkg_version": "3.8.1",
+            "revision": 0,
+            "version": "3.8.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libyaml",
+            "pkg_version": "0.2.7",
+            "revision": 0,
+            "version": "0.2.7"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sqlite",
+            "pkg_version": "3.55.0",
+            "revision": 0,
+            "version": "3.55.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "python@3.15",
+            "pkg_version": "3.15.3",
+            "revision": 0,
+            "version": "3.15.3"
+          }
+        ],
+        "source_modified_time": 1797507128
+      },
+      "version": "2.8.0"
+    },
     "himalaya": {
       "cellar": ":any_skip_relocation",
       "image": "himalaya",
@@ -24993,7 +25130,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:50:11Z",
+  "generated_at": "2026-12-19T10:52:53Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
