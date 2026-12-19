@@ -1,4 +1,5 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Formulae count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frdawebb.github.io%2Fbrewery-bottles%2Findex.json&query=%24.bottle_count&logo=homebrew&label=Formulae&color=green)
 
 # brewery-bottles
 

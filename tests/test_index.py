@@ -96,10 +96,9 @@ def test_merge_results(tmp_path: Path, monkeypatch, capsys) -> None:
     main(["merge", str(pages), str(results), "go", "bad", "gone"])
 
     assert capsys.readouterr().out == "go sha-1.0\n"
-    assert (
-        json.loads((pages / "index.json").read_text())["bottles"]["go"]["version"]
-        == "1.0"
-    )
+    index = json.loads((pages / "index.json").read_text())
+    assert index["bottles"]["go"]["version"] == "1.0"
+    assert index["bottle_count"] == 1
     assert json.loads((pages / "state.json").read_text()) == {
         "bad@2.0_1": {"failures": 1, "reason": "test", "seconds": 5},
     }

@@ -140,6 +140,7 @@ def run(args: argparse.Namespace) -> None:
         "generated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "tag": "sequoia",
         "root_url": ROOT_URL,
+        "bottle_count": len(index.get("bottles", {})),
     }
     write(args.pages / "index.json", index)
     write(args.pages / "state.json", state)
