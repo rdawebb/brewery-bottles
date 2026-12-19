@@ -21655,6 +21655,33 @@
       },
       "version": "0.12.0"
     },
+    "shfmt": {
+      "cellar": ":any_skip_relocation",
+      "image": "shfmt",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "34976aa69999dc6f962769c380d847491cb39370c8e04fe90f283cf81841aa8a",
+      "source_url": "https://github.com/mvdan/sh/archive/refs/tags/v3.15.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796134575
+      },
+      "version": "3.15.0"
+    },
     "simdjson": {
       "cellar": ":any",
       "image": "simdjson",
@@ -24312,7 +24339,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:27:21Z",
+  "generated_at": "2026-12-19T10:27:51Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
