@@ -18,10 +18,5 @@
     "failures": 1,
     "reason": "build",
     "seconds": 11
-  },
-  "powershell@7.7.1": {
-    "failures": 3,
-    "reason": "build",
-    "seconds": 50
   }
 }
