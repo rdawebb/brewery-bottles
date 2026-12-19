@@ -12881,6 +12881,37 @@
       },
       "version": "22.1.8"
     },
+    "lowdown": {
+      "cellar": ":any",
+      "image": "lowdown",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ab7859b6512a3d0f7a86f2936c3841f0da98ef32b27772fa7dfbb532215d78d6",
+      "source_url": "https://kristaps.bsd.lv/lowdown/snapshots/lowdown-3.2.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/lowdown.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "lib/liblowdown.5.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1789942463
+      },
+      "version": "3.2.1"
+    },
     "luajit": {
       "cellar": ":any",
       "image": "luajit",
@@ -26325,7 +26356,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:59:44Z",
+  "generated_at": "2026-12-19T12:00:21Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
