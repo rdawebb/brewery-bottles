@@ -14,11 +14,6 @@
     "reason": "build",
     "seconds": 362
   },
-  "k9s@0.60.0": {
-    "failures": 1,
-    "reason": "build",
-    "seconds": 86
-  },
   "libkrunfw@5.6.4": {
     "failures": 4,
     "reason": "build",
