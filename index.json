@@ -22779,6 +22779,39 @@
       },
       "version": "0.65.1"
     },
+    "tailscale": {
+      "cellar": ":any_skip_relocation",
+      "image": "tailscale",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "96fa893f93802a6b9f6175b9903462cc977fa7f226d8abc41dcd5408d809cb95",
+      "source_url": "https://github.com/tailscale/tailscale.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "sh.brew.tailscale.plist",
+          "sh.brew.tailscale.service"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source": {
+          "scm_revision": "d2641f8fb86254fe12d145ff57e6846603ef0257"
+        },
+        "source_modified_time": 1797445241
+      },
+      "version": "1.106.7"
+    },
     "tcl-tk": {
       "cellar": "/usr/local/Cellar",
       "image": "tcl-tk",
@@ -24960,7 +24993,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:47:28Z",
+  "generated_at": "2026-12-19T10:49:42Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
