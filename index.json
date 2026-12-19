@@ -14985,6 +14985,681 @@
       },
       "version": "1.34.1"
     },
+    "mpv": {
+      "cellar": ":any",
+      "image": "mpv",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "2227fc82125a4c5c2b1e96d9d558d879de5b3ea0baba2fc395aaf5b73d88c3b1",
+      "source_url": "https://github.com/mpv-player/mpv/archive/refs/tags/v0.42.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/mpv.pc",
+          "share/doc/mpv/mpv.conf"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "bin/mpv",
+          "lib/libmpv.2.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "dav1d",
+            "pkg_version": "1.5.5",
+            "revision": 0,
+            "version": "1.5.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpg123",
+            "pkg_version": "1.34.1",
+            "revision": 0,
+            "version": "1.34.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lame",
+            "pkg_version": "4.1",
+            "revision": 0,
+            "version": "4.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libvmaf",
+            "pkg_version": "3.2.1",
+            "revision": 0,
+            "version": "3.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libvpx",
+            "pkg_version": "1.17.0",
+            "revision": 0,
+            "version": "1.17.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "opus",
+            "pkg_version": "1.6.1",
+            "revision": 0,
+            "version": "1.6.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sdl3",
+            "pkg_version": "3.4.22",
+            "revision": 0,
+            "version": "3.4.22"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sdl2-compat",
+            "pkg_version": "2.32.76",
+            "revision": 0,
+            "version": "2.32.76"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "svt-av1",
+            "pkg_version": "4.3.0",
+            "revision": 0,
+            "version": "4.3.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "x264",
+            "pkg_version": "r3222",
+            "revision": 0,
+            "version": "r3222"
+          },
+          {
+            "compatibility_version": 3,
+            "declared_directly": false,
+            "full_name": "x265",
+            "pkg_version": "4.4",
+            "revision": 0,
+            "version": "4.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 3,
+            "declared_directly": true,
+            "full_name": "ffmpeg",
+            "pkg_version": "9.1_1",
+            "revision": 1,
+            "version": "9.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "jpeg-turbo",
+            "pkg_version": "3.2.2",
+            "revision": 0,
+            "version": "3.2.2"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libb2",
+            "pkg_version": "0.98.1",
+            "revision": 0,
+            "version": "0.98.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libarchive",
+            "pkg_version": "3.8.11",
+            "revision": 0,
+            "version": "3.8.11"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "brotli",
+            "pkg_version": "1.2.1",
+            "revision": 0,
+            "version": "1.2.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libpng",
+            "pkg_version": "1.6.59",
+            "revision": 0,
+            "version": "1.6.59"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "freetype",
+            "pkg_version": "2.15.0",
+            "revision": 0,
+            "version": "2.15.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "fribidi",
+            "pkg_version": "1.0.18",
+            "revision": 0,
+            "version": "1.0.18"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "fontconfig",
+            "pkg_version": "2.18.4",
+            "revision": 0,
+            "version": "2.18.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "glib",
+            "pkg_version": "2.90.3",
+            "revision": 0,
+            "version": "2.90.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xorgproto",
+            "pkg_version": "2026.1",
+            "revision": 0,
+            "version": "2026.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxau",
+            "pkg_version": "1.0.12",
+            "revision": 0,
+            "version": "1.0.12"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxdmcp",
+            "pkg_version": "1.1.5",
+            "revision": 0,
+            "version": "1.1.5"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxcb",
+            "pkg_version": "1.17.0",
+            "revision": 0,
+            "version": "1.17.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libx11",
+            "pkg_version": "1.8.14",
+            "revision": 0,
+            "version": "1.8.14"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxext",
+            "pkg_version": "1.3.7",
+            "revision": 0,
+            "version": "1.3.7"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libxrender",
+            "pkg_version": "0.9.13",
+            "revision": 0,
+            "version": "0.9.13"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lzo",
+            "pkg_version": "2.10",
+            "revision": 0,
+            "version": "2.10"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pixman",
+            "pkg_version": "0.46.4",
+            "revision": 0,
+            "version": "0.46.4"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "cairo",
+            "pkg_version": "1.18.6",
+            "revision": 0,
+            "version": "1.18.6"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "graphite2",
+            "pkg_version": "1.3.15",
+            "revision": 0,
+            "version": "1.3.15"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "icu4c@79",
+            "pkg_version": "79.1",
+            "revision": 0,
+            "version": "79.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "harfbuzz",
+            "pkg_version": "15.2.0",
+            "revision": 0,
+            "version": "15.2.0"
+          },
+          {
+            "compatibility_version": 3,
+            "declared_directly": false,
+            "full_name": "libunibreak",
+            "pkg_version": "8.0.1",
+            "revision": 0,
+            "version": "8.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libass",
+            "pkg_version": "0.17.5_1",
+            "revision": 1,
+            "version": "0.17.5"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libudfread",
+            "pkg_version": "1.2.0",
+            "revision": 0,
+            "version": "1.2.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "libbluray",
+            "pkg_version": "1.5.0",
+            "revision": 0,
+            "version": "1.5.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "giflib",
+            "pkg_version": "6.1.3",
+            "revision": 0,
+            "version": "6.1.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "webp",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libtiff",
+            "pkg_version": "4.7.2",
+            "revision": 0,
+            "version": "4.7.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "little-cms2",
+            "pkg_version": "2.20",
+            "revision": 0,
+            "version": "2.20"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "shaderc",
+            "pkg_version": "2026.5",
+            "revision": 0,
+            "version": "2026.5"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "vulkan-headers",
+            "pkg_version": "1.4.363.0",
+            "revision": 0,
+            "version": "1.4.363.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "vulkan-loader",
+            "pkg_version": "1.4.363.0",
+            "revision": 0,
+            "version": "1.4.363.0"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "libplacebo",
+            "pkg_version": "7.387.0",
+            "revision": 0,
+            "version": "7.387.0"
+          },
+          {
+            "compatibility_version": 42,
+            "declared_directly": true,
+            "full_name": "luajit",
+            "pkg_version": "2.1.1795877850",
+            "revision": 0,
+            "version": "2.1.1795877850"
+          },
+          {
+            "compatibility_version": 3,
+            "declared_directly": true,
+            "full_name": "mujs",
+            "pkg_version": "1.3.11",
+            "revision": 0,
+            "version": "1.3.11"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libsamplerate",
+            "pkg_version": "0.2.2",
+            "revision": 0,
+            "version": "0.2.2"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libogg",
+            "pkg_version": "1.3.6",
+            "revision": 0,
+            "version": "1.3.6"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "flac",
+            "pkg_version": "1.5.0",
+            "revision": 0,
+            "version": "1.5.0"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libvorbis",
+            "pkg_version": "1.3.7",
+            "revision": 0,
+            "version": "1.3.7"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libsndfile",
+            "pkg_version": "1.2.2_1",
+            "revision": 1,
+            "version": "1.2.2"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "rubberband",
+            "pkg_version": "4.0.0",
+            "revision": 0,
+            "version": "4.0.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "uchardet",
+            "pkg_version": "0.0.8",
+            "revision": 0,
+            "version": "0.0.8"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sqlite",
+            "pkg_version": "3.55.0",
+            "revision": 0,
+            "version": "3.55.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "python@3.15",
+            "pkg_version": "3.15.3",
+            "revision": 0,
+            "version": "3.15.3"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "zimg",
+            "pkg_version": "3.0.6",
+            "revision": 0,
+            "version": "3.0.6"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "vapoursynth",
+            "pkg_version": "82",
+            "revision": 0,
+            "version": "82"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "certifi",
+            "pkg_version": "2026.11.20",
+            "revision": 0,
+            "version": "2026.11.20"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "pycparser",
+            "pkg_version": "3.12",
+            "revision": 0,
+            "version": "3.12"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "cffi",
+            "pkg_version": "2.1.1_1",
+            "revision": 1,
+            "version": "2.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "curl-impersonate",
+            "pkg_version": "2.4.2",
+            "revision": 0,
+            "version": "2.4.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "deno",
+            "pkg_version": "2.9.9",
+            "revision": 0,
+            "version": "2.9.9"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "yt-dlp",
+            "pkg_version": "2026.12.12",
+            "revision": 0,
+            "version": "2026.12.12"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "molten-vk",
+            "pkg_version": "1.4.2",
+            "revision": 0,
+            "version": "1.4.2"
+          }
+        ],
+        "source_modified_time": 1793835221
+      },
+      "version": "0.42.0"
+    },
     "mujs": {
       "cellar": ":any",
       "image": "mujs",
@@ -28558,7 +29233,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:59:06Z",
+  "generated_at": "2026-12-19T13:07:58Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
