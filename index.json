@@ -5928,6 +5928,33 @@
       },
       "version": "6.3.0"
     },
+    "gnu-getopt": {
+      "cellar": ":any_skip_relocation",
+      "image": "gnu-getopt",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "edfd51fcb6dce887cd88c193f5643404bf9bac7453dc91a3e666b5535e41b963",
+      "source_url": "https://mirrors.edge.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1789987189
+      },
+      "version": "2.42.4"
+    },
     "gnu-tar": {
       "cellar": ":any_skip_relocation",
       "image": "gnu-tar",
@@ -25443,7 +25470,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:06:15Z",
+  "generated_at": "2026-12-19T11:08:48Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
