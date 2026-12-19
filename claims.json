@@ -28,5 +28,6 @@
   "terragrunt": 50473859739,
   "trivy": 50473859739,
   "whisper.cpp": 50478300639,
-  "xcodes": 50474894458
+  "xcodes": 50474894458,
+  "xcresultparser": 50481660996
 }
