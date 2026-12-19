@@ -239,8 +239,18 @@ jobs:
       - name: Show crash reports
         if: failure() && steps.test.outcome == 'failure'
         run: |
-          find ~/Library/Logs/DiagnosticReports -name '*.ips' -newer "$RUNNER_TEMP/start" \
-            -exec tail -n +1 {} + 2>/dev/null | head -200 || true
+          dirs="$HOME/Library/Logs/DiagnosticReports /Library/Logs/DiagnosticReports"
+          for _ in $(seq 12); do
+            find $dirs -name '*.ips' -newer "$RUNNER_TEMP/start" 2>/dev/null | grep -q . && break
+            sleep 5
+          done
+          find $dirs -name '*.ips' -newer "$RUNNER_TEMP/start" -exec tail -n +1 {} + | head -200 || true
+
+          if [ "$FORMULA" = pytorch ]; then
+            "$(brew --prefix pytorch)/libexec/bin/python" -X faulthandler \
+              -c 'import torch; torch.rand(5, 3); assert torch.distributed.is_available()' \
+              && echo "torch import passed outside brew test" || echo "torch import exited $?"
+          fi
 
       - name: Keep the keg
         id: keep
