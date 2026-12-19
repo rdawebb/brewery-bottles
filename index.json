@@ -7907,6 +7907,33 @@
       },
       "version": "4.3.3"
     },
+    "himalaya": {
+      "cellar": ":any_skip_relocation",
+      "image": "himalaya",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ced8630988877bc95f151f936deeb2db65e6773f3ca286870e3c663ffaa7ca40",
+      "source_url": "https://github.com/pimalaya/himalaya/archive/refs/tags/v3.0.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1795710574
+      },
+      "version": "3.0.0"
+    },
     "hiredis": {
       "cellar": ":any",
       "image": "hiredis",
@@ -24339,7 +24366,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:27:51Z",
+  "generated_at": "2026-12-19T10:29:02Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
