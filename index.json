@@ -22548,6 +22548,59 @@
       },
       "version": "1.100.1"
     },
+    "rustup": {
+      "cellar": ":any",
+      "image": "rustup",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "4525cffc3895a538569dbd6f6b399d4bd4e5523a85f1a87918ac400fe0303a2b",
+      "source_url": "https://github.com/rust-lang/rustup/archive/refs/tags/1.29.4.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "bin/cargo",
+          "bin/cargo-clippy",
+          "bin/cargo-fmt",
+          "bin/cargo-miri",
+          "bin/clippy-driver",
+          "bin/rls",
+          "bin/rust-analyzer",
+          "bin/rust-gdb",
+          "bin/rust-gdbgui",
+          "bin/rust-lldb",
+          "bin/rustc",
+          "bin/rustdoc",
+          "bin/rustfmt",
+          "bin/rustup"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "libexec/bin/rustup"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          }
+        ],
+        "source_modified_time": 1797345868
+      },
+      "version": "1.29.4"
+    },
     "s2n": {
       "cellar": ":any",
       "image": "s2n",
@@ -25959,7 +26012,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:29:38Z",
+  "generated_at": "2026-12-19T11:30:49Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
