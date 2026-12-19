@@ -1,4 +1,5 @@
 {
+  "bottle_count": 329,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -26982,8 +26983,8 @@
       "image": "starship",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "21a6213b4779a3c48aea12fc16954ef92b18d36e3b26b94f615cf6cedda3cad3",
-      "source_url": "https://github.com/starship/starship/archive/refs/tags/v1.28.0.tar.gz",
+      "sha256": "1cd2a802fc99b61c19c78b0bf944fb06db445b07ed305cbb08a94364eaa72004",
+      "source_url": "https://github.com/starship/starship/archive/refs/tags/v1.28.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -26991,18 +26992,18 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-193-g1a1f9ff",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1796566590
+        "source_modified_time": 1797701301
       },
-      "version": "1.28.0"
+      "version": "1.28.1"
     },
     "staticcheck": {
       "cellar": ":any_skip_relocation",
@@ -29896,7 +29897,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T14:27:16Z",
+  "generated_at": "2026-12-19T20:04:13Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
