@@ -3233,6 +3233,33 @@
       },
       "version": "1.18.3"
     },
+    "chezmoi": {
+      "cellar": ":any_skip_relocation",
+      "image": "chezmoi",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "c0c13121923d11e8de0d4a6bfec0890bf620e4cce2fb0868f20f821dc680ca88",
+      "source_url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi-2.75.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796774997
+      },
+      "version": "2.75.0"
+    },
     "cloc": {
       "cellar": ":any_skip_relocation",
       "image": "cloc",
@@ -23997,7 +24024,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:13:09Z",
+  "generated_at": "2026-12-19T10:19:06Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
