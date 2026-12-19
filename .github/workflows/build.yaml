@@ -58,6 +58,12 @@ jobs:
           # taps a full homebrew/core clone, only to then replace it
           unset HOMEBREW_NO_INSTALL_FROM_API
 
+          # The image defaults to Xcode 16.4 (Swift 6.1), but core's Swift packages track the latest
+          # Xcode Sequoia supports; use the newest release on the image, skipping betas and RCs
+          xcode=$(ls -d /Applications/Xcode_*.app | grep -E '/Xcode_[0-9.]+\.app$' | sort -V | tail -1)
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
+
           # Drops the runner's formulae, as a configure script that finds one links it undeclared;
           # also stops 'brew update' migrating azure-cli to its cask; brew reinstalls what any build needs
           brew list --formula | xargs brew uninstall --formula --force --ignore-dependencies
@@ -69,10 +75,10 @@ jobs:
           # Drops rustup's toolchain to prevent the runner's rustc shadowing the built rust
           rm -rf ~/.cargo/bin ~/.rustup
 
-          # The formulae's links went with the uninstall, so any left but brew's own launcher are the
-          # runner's and would block brew link (its Pythons', AWS CLI's); the uv venv points at its
-          # interpreter, not these links
-          sudo find /usr/local/bin -type l ! -name brew -delete
+          # Formulae links are dropped with the uninstall, so anything left but brew's own launcher is
+          # the runner's and would block brew link: links (Pythons, AWS CLI) and plain binaries
+          # (azcopy, xcodes); the uv venv points at its interpreter, and oras is in the tool cache
+          sudo find /usr/local/bin -mindepth 1 ! -type d ! -name brew -delete
 
           # brew's post-install mkpaths $HOMEBREW_PREFIX/libexec, which fails in a
           # root-owned /usr/local (Homebrew/brew#24622); drop once brew stops needing it
@@ -89,6 +95,13 @@ jobs:
           # the formula's line changes
           sed -i '' 's/^    pgo_build = .*/    pgo_build = false/' "$core/Formula/l/llvm.rb"
           grep -q '^    pgo_build = false$' "$core/Formula/l/llvm.rb"
+
+          # NuGet's audit reads a live advisory feed, so a new advisory fails a formula's restore
+          # as a warning-as-error; don't prevent unchanged formulae from bottling
+          if [ "$FORMULA" = powershell ]; then
+            sed -E -i '' 's/(--property|-p):WarningsNotAsErrors=[^ ]*/\1:NuGetAudit=false/' "$core/Formula/p/powershell.rb"
+            grep -q -- '--property:NuGetAudit=false$' "$core/Formula/p/powershell.rb"
+          fi
 
       # llvm and node only, as they take hours: a compile cache, kept even when the build times
       # out, so a retry compiles only what's left, and a version bump only what changed; brew passes
