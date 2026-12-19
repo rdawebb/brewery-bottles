@@ -90,11 +90,11 @@ jobs:
           sed -i '' 's/^    pgo_build = .*/    pgo_build = false/' "$core/Formula/l/llvm.rb"
           grep -q '^    pgo_build = false$' "$core/Formula/l/llvm.rb"
 
-      # llvm only, as it can run past the time limit: a compile cache, kept even when the build times
+      # llvm and node only, as they take hours: a compile cache, kept even when the build times
       # out, so a retry compiles only what's left, and a version bump only what changed; brew passes
       # no env through and its sandbox only writes to its cache, so the launcher names the config
-      - name: Set up ccache for llvm
-        if: inputs.formula == 'llvm'
+      - name: Set up ccache
+        if: contains(fromJSON('["llvm", "node"]'), inputs.formula)
         env:
           VERSION: 4.14.4
           SHA256: de1429cbcd37d761c5b01153aa99f6f7df7b9a6796d0bd6661bea72782954c72
@@ -108,22 +108,35 @@ jobs:
           echo "CCACHE_CONFIGPATH=$RUNNER_TEMP/ccache.conf" >> "$GITHUB_ENV"
 
           # base_dir makes brew's random build directories hash alike; the compiler is brew's shim,
-          # so the check names what it runs
+          # so the check names what it runs: Xcode's clang, or the llvm bottle node builds with on an
+          # older Xcode (empty for llvm itself, so its cache still matches)
           shim="$(brew --repository)/Library/Homebrew/shims/super/cc"
+          llvm_bottle=$(awk '$1 == "llvm" { print "; " $3 }' deps.txt)
           cat > "$RUNNER_TEMP/ccache.conf" <<EOF
           cache_dir = $HOME/Library/Caches/Homebrew/ccache
           base_dir = /private/tmp
           hash_dir = false
           max_size = 5G
-          compiler_check = string:$(clang --version | head -1); SDK $(xcrun --show-sdk-version); shim $(shasum -a 256 "$shim" | cut -c1-16)
+          compiler_check = string:$(clang --version | head -1); SDK $(xcrun --show-sdk-version); shim $(shasum -a 256 "$shim" | cut -c1-16)$llvm_bottle
           EOF
           cat "$RUNNER_TEMP/ccache.conf"
 
-          # After the PGO line, by when the formula has built its CMake args
-          export LAUNCHER="/usr/bin/env;CCACHE_CONFIGPATH=$RUNNER_TEMP/ccache.conf;$RUNNER_TEMP/ccache"
-          llvm="$(brew --repository)/Library/Taps/homebrew/homebrew-core/Formula/l/llvm.rb"
-          perl -i -pe 's/^    pgo_build = false\n\K/    args << "-DCMAKE_C_COMPILER_LAUNCHER=$ENV{LAUNCHER}" << "-DCMAKE_CXX_COMPILER_LAUNCHER=$ENV{LAUNCHER}"\n/' "$llvm"
-          grep -qF "CMAKE_CXX_COMPILER_LAUNCHER=$LAUNCHER" "$llvm"
+          formula=$(brew formula "$FORMULA")
+          case "$FORMULA" in
+            llvm)
+              # After the PGO line, by when the formula has built its CMake args
+              export LAUNCHER="/usr/bin/env;CCACHE_CONFIGPATH=$RUNNER_TEMP/ccache.conf;$RUNNER_TEMP/ccache"
+              perl -i -pe 's/^    pgo_build = false\n\K/    args << "-DCMAKE_C_COMPILER_LAUNCHER=$ENV{LAUNCHER}" << "-DCMAKE_CXX_COMPILER_LAUNCHER=$ENV{LAUNCHER}"\n/' "$formula"
+              grep -qF "CMAKE_CXX_COMPILER_LAUNCHER=$LAUNCHER" "$formula"
+              ;;
+            node)
+              # configure and gyp's make both split $CC and $CXX like a shell, so a prefix works;
+              # superenv has set both by the time install runs
+              export LAUNCHER="/usr/bin/env CCACHE_CONFIGPATH=$RUNNER_TEMP/ccache.conf $RUNNER_TEMP/ccache"
+              perl -i -pe 's/^  def install\n\K/    ENV["CC"] = "$ENV{LAUNCHER} #{ENV["CC"]}"\n    ENV["CXX"] = "$ENV{LAUNCHER} #{ENV["CXX"]}"\n/' "$formula"
+              grep -qF "ENV[\"CXX\"] = \"$LAUNCHER " "$formula"
+              ;;
+          esac
 
       - name: Install dependencies
         run: |
@@ -167,11 +180,11 @@ jobs:
 
       # The latest, whether from a retry of this version or the last build of an older one
       - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        if: inputs.formula == 'llvm' && steps.kept.outputs.cache-hit != 'true'
+        if: contains(fromJSON('["llvm", "node"]'), inputs.formula) && steps.kept.outputs.cache-hit != 'true'
         with:
           path: ~/Library/Caches/Homebrew/ccache
-          key: ccache-llvm-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: ccache-llvm-
+          key: ccache-${{ inputs.formula }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ccache-${{ inputs.formula }}-
 
       - name: Build
         id: build
@@ -186,7 +199,7 @@ jobs:
       # Straight after the build: a finished build drops what it didn't use, so the cache
       # holds one version; an unfinished one keeps everything for its retry
       - name: Trim ccache
-        if: ${{ always() && inputs.formula == 'llvm' && steps.build.outcome != 'skipped' }}
+        if: ${{ always() && contains(fromJSON('["llvm", "node"]'), inputs.formula) && steps.build.outcome != 'skipped' }}
         continue-on-error: true # Never fails a build
         env:
           BUILT: ${{ steps.build.outcome }}
@@ -197,10 +210,10 @@ jobs:
           "$CCACHE" --show-stats
 
       - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        if: ${{ always() && inputs.formula == 'llvm' && steps.build.outcome != 'skipped' }}
+        if: ${{ always() && contains(fromJSON('["llvm", "node"]'), inputs.formula) && steps.build.outcome != 'skipped' }}
         with:
           path: ~/Library/Caches/Homebrew/ccache
-          key: ccache-llvm-${{ github.run_id }}-${{ github.run_attempt }}
+          key: ccache-${{ inputs.formula }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Test
         id: test
