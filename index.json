@@ -4731,6 +4731,53 @@
       },
       "version": "9.1"
     },
+    "fish": {
+      "cellar": "/usr/local/Cellar",
+      "image": "fish",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "e1c49b5d5360ae90d4559ad5efdf41fbc5d4d70df40032f25b67ec8c87cdf068",
+      "source_url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/fish_indent"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "share/fish/man/man1/fish-doc.1",
+          "share/fish/man/man1/fish-faq.1",
+          "share/fish/man/man1/fish_add_path.1",
+          "share/man/man1/fish-doc.1",
+          "share/man/man1/fish-faq.1",
+          "share/pkgconfig/fish.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "bin/fish"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          }
+        ],
+        "source_modified_time": 1788893616
+      },
+      "version": "4.9.3"
+    },
     "flyctl": {
       "cellar": ":any_skip_relocation",
       "image": "flyctl",
@@ -26599,7 +26646,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:13:17Z",
+  "generated_at": "2026-12-19T12:13:43Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
