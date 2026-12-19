@@ -5,7 +5,6 @@ cabal-install
 cloc
 croc
 dotnet
-exiftool
 ghc
 gitui
 go-bindata
@@ -16,18 +15,13 @@ hyperfine
 maturin
 minikube
 postgresql@15
-postgresql@16
-postgresql@17
-postgresql@18
 postgresql@19
 proj
 python-matplotlib
 python-tk@3.13
 repomix
 resvg
-sevenzip
 staticcheck
 ttyd
 yazi
 zlib
-zoxide

@@ -13,7 +13,7 @@ from typing import Any
 
 FORMULA_URL = "https://formulae.brew.sh/api/formula.json"
 ANALYTICS_URL = "https://formulae.brew.sh/api/analytics/{}/365d.json"
-TOP = 100
+TOP = 200
 PAGES_URL = "https://rdawebb.github.io/brewery-bottles"
 SEQUOIA = 15
 
