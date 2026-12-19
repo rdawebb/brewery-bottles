@@ -9506,8 +9506,8 @@
       "image": "krb5",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "d27708e579240057056f7a8bcc7abbbf3d72dcf20201e034d066ec70b6e6c99d",
-      "source_url": "https://kerberos.org/dist/krb5/1.22/krb5-1.22.4.tar.gz",
+      "sha256": "2692d31078c9ad9d024c9bc1eda80bec01da1708326797d60460914e01a135bb",
+      "source_url": "https://kerberos.org/dist/krb5/1.22/krb5-1.22.5.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -9541,7 +9541,7 @@
           "share/man/man7/kerberos.7"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-112-g58900d5",
+        "homebrew_version": "7.0.21-188-g72d3935",
         "linkage_files": [
           "bin/gss-client",
           "bin/kadmin",
@@ -9603,9 +9603,9 @@
             "version": "4.1.1"
           }
         ],
-        "source_modified_time": 1797272431
+        "source_modified_time": 1797614159
       },
-      "version": "1.22.4"
+      "version": "1.22.5"
     },
     "kubernetes-cli": {
       "cellar": ":any_skip_relocation",
@@ -25584,7 +25584,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:13:35Z",
+  "generated_at": "2026-12-19T11:14:46Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
