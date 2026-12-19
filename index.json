@@ -15259,6 +15259,53 @@
       },
       "version": "0.40.24"
     },
+    "onnx": {
+      "cellar": ":any",
+      "image": "onnx",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ffbdc8b604979a162cce90a41d055c5032d87178ce955305aef19db5d158534b",
+      "source_url": "https://github.com/onnx/onnx/archive/refs/tags/v1.24.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "lib/libonnx.dylib",
+          "lib/libonnx_proto.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 3,
+            "declared_directly": false,
+            "full_name": "abseil",
+            "pkg_version": "20260817.0",
+            "revision": 0,
+            "version": "20260817.0"
+          },
+          {
+            "compatibility_version": 8,
+            "declared_directly": true,
+            "full_name": "protobuf",
+            "pkg_version": "37.0",
+            "revision": 0,
+            "version": "37.0"
+          }
+        ],
+        "source_modified_time": 1797562412
+      },
+      "version": "1.24.0"
+    },
     "opencode": {
       "cellar": ":any_skip_relocation",
       "image": "opencode",
@@ -26417,7 +26464,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:01:53Z",
+  "generated_at": "2026-12-19T12:07:49Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
