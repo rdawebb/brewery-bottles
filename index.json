@@ -25301,6 +25301,98 @@
       },
       "version": "0.11.0"
     },
+    "zsh": {
+      "cellar": "/usr/local/Cellar",
+      "image": "zsh",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f3292d91e8fbd1893042c6afb0192d2c8ef834841c187388740c2b9cac79f6d7",
+      "source_url": "https://downloads.sourceforge.net/project/zsh/zsh/5.9.3/zsh-5.9.3.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/zsh-5.9.3",
+          "lib/zsh/newuser.bundle"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "share/zsh/functions/run-help",
+          "ChangeLog",
+          "NEWS",
+          "share/zsh/functions/_run-help"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "bin/zsh",
+          "lib/zsh/attr.bundle",
+          "lib/zsh/cap.bundle",
+          "lib/zsh/clone.bundle",
+          "lib/zsh/compctl.bundle",
+          "lib/zsh/complete.bundle",
+          "lib/zsh/complist.bundle",
+          "lib/zsh/computil.bundle",
+          "lib/zsh/curses.bundle",
+          "lib/zsh/datetime.bundle",
+          "lib/zsh/deltochar.bundle",
+          "lib/zsh/example.bundle",
+          "lib/zsh/files.bundle",
+          "lib/zsh/langinfo.bundle",
+          "lib/zsh/mapfile.bundle",
+          "lib/zsh/mathfunc.bundle",
+          "lib/zsh/nearcolor.bundle",
+          "lib/zsh/net/socket.bundle",
+          "lib/zsh/net/tcp.bundle",
+          "lib/zsh/newuser.bundle",
+          "lib/zsh/param/private.bundle",
+          "lib/zsh/parameter.bundle",
+          "lib/zsh/pcre.bundle",
+          "lib/zsh/regex.bundle",
+          "lib/zsh/rlimits.bundle",
+          "lib/zsh/sched.bundle",
+          "lib/zsh/stat.bundle",
+          "lib/zsh/system.bundle",
+          "lib/zsh/termcap.bundle",
+          "lib/zsh/terminfo.bundle",
+          "lib/zsh/watch.bundle",
+          "lib/zsh/zftp.bundle",
+          "lib/zsh/zle.bundle",
+          "lib/zsh/zleparameter.bundle",
+          "lib/zsh/zprof.bundle",
+          "lib/zsh/zpty.bundle",
+          "lib/zsh/zselect.bundle",
+          "lib/zsh/zutil.bundle"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "ncurses",
+            "pkg_version": "6.6",
+            "revision": 0,
+            "version": "6.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          }
+        ],
+        "source_modified_time": 1797552000
+      },
+      "version": "5.9.3"
+    },
     "zstd": {
       "cellar": ":any",
       "image": "zstd",
@@ -25351,7 +25443,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:05:26Z",
+  "generated_at": "2026-12-19T11:06:15Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
