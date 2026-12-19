@@ -23,10 +23,5 @@
     "failures": 3,
     "reason": "build",
     "seconds": 50
-  },
-  "xcodes@2.2.1": {
-    "failures": 3,
-    "reason": "build",
-    "seconds": 134
   }
 }
