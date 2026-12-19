@@ -11579,6 +11579,33 @@
       },
       "version": "1.12.1"
     },
+    "license-eye": {
+      "cellar": ":any_skip_relocation",
+      "image": "license-eye",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "d08d27e267b076b117e8ccc1f83941b3b165f176c09b18437ee756baeb10e256",
+      "source_url": "https://www.apache.org/dyn/closer.lua?path=skywalking/eyes/0.9.0/skywalking-license-eye-0.9.0-src.tgz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1787907598
+      },
+      "version": "0.9.0"
+    },
     "lima": {
       "cellar": ":any_skip_relocation",
       "image": "lima",
@@ -24694,7 +24721,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:40:59Z",
+  "generated_at": "2026-12-19T10:43:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
