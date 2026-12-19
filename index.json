@@ -22561,6 +22561,36 @@
       },
       "version": "5.5.5"
     },
+    "tilt": {
+      "cellar": ":any_skip_relocation",
+      "image": "tilt",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "dd3799d27c6d40077ee73ffc24313499c4fc441f973744938210d64c19abb739",
+      "source_url": "https://github.com/tilt-dev/tilt.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source": {
+          "scm_revision": "56d5c6be58a630cee75c8ab96429b280e3b00aa4"
+        },
+        "source_modified_time": 1796440752
+      },
+      "version": "0.38.0"
+    },
     "tmux": {
       "cellar": ":any",
       "image": "tmux",
@@ -24282,7 +24312,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:24:55Z",
+  "generated_at": "2026-12-19T10:27:21Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
