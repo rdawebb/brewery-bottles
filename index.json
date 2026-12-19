@@ -15531,6 +15531,33 @@
       },
       "version": "4.1.1"
     },
+    "oras": {
+      "cellar": ":any_skip_relocation",
+      "image": "oras",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ca7a5a8e21177acc01b261f38dabfbe388b458b7a81d5d8b1375eeafe8cdb484",
+      "source_url": "https://github.com/oras-project/oras/archive/refs/tags/v1.5.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1797424086
+      },
+      "version": "1.5.0"
+    },
     "p11-kit": {
       "cellar": "/usr/local/Cellar",
       "image": "p11-kit",
@@ -23970,7 +23997,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:12:45Z",
+  "generated_at": "2026-12-19T10:13:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
