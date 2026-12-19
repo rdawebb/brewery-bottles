@@ -13926,6 +13926,66 @@
       },
       "version": "10.86.51"
     },
+    "nginx": {
+      "cellar": "/usr/local/Cellar",
+      "image": "nginx",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "45853ee34e15b1bace90ab9186695d397f7f8431a8b9ef207db13cf857950ed9",
+      "source_url": "https://nginx.org/download/nginx-1.31.11.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/nginx"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "sh.brew.nginx.plist",
+          "sh.brew.nginx.service"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "bin/nginx"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "pcre2",
+            "pkg_version": "10.49",
+            "revision": 0,
+            "version": "10.49"
+          }
+        ],
+        "source_modified_time": 1796234093
+      },
+      "version": "1.31.11"
+    },
     "ninja": {
       "cellar": ":any_skip_relocation",
       "image": "ninja",
@@ -25497,7 +25557,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:09:13Z",
+  "generated_at": "2026-12-19T11:12:43Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
