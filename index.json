@@ -4395,6 +4395,75 @@
       },
       "version": "2.4.2"
     },
+    "cyrus-sasl": {
+      "cellar": "/usr/local/Cellar",
+      "image": "cyrus-sasl",
+      "rebuild": 0,
+      "revision": 4,
+      "sha256": "be136d7ffc64ce8ede16cfe7e5210e1a5616215b7dfe450d8ec8c26f2962e63c",
+      "source_url": "https://github.com/cyrusimap/cyrus-sasl/releases/download/cyrus-sasl-2.1.28/cyrus-sasl-2.1.28.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "lib/libsasl2.3.dylib",
+          "sbin/pluginviewer"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libsasl2.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "lib/libsasl2.3.dylib",
+          "lib/sasl2/libdigestmd5.3.so",
+          "lib/sasl2/libgs2.3.so",
+          "lib/sasl2/libgssapiv2.3.so",
+          "lib/sasl2/libotp.3.so",
+          "lib/sasl2/libscram.3.so",
+          "sbin/pluginviewer",
+          "sbin/saslauthd",
+          "sbin/sasldblistusers2",
+          "sbin/saslpasswd2"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "krb5",
+            "pkg_version": "1.22.5",
+            "revision": 0,
+            "version": "1.22.5"
+          }
+        ],
+        "source_modified_time": 1645222627
+      },
+      "version": "2.1.28"
+    },
     "dav1d": {
       "cellar": ":any",
       "image": "dav1d",
@@ -27307,7 +27376,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:25:21Z",
+  "generated_at": "2026-12-19T12:25:32Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
