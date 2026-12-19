@@ -2519,6 +2519,35 @@
       },
       "version": "1.2.1"
     },
+    "btop": {
+      "cellar": "/usr/local/Cellar",
+      "image": "btop",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "2f78057f4739b5cc44e18ffea806d4cdfc71824c8c6ea0e1cd7b8012dba8720f",
+      "source_url": "https://github.com/aristocratos/btop/archive/refs/tags/v1.4.8.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [
+          "bin/btop"
+        ],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1792915322
+      },
+      "version": "1.4.8"
+    },
     "bun": {
       "cellar": ":any_skip_relocation",
       "image": "bun",
@@ -27757,7 +27786,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:31:54Z",
+  "generated_at": "2026-12-19T12:33:18Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
