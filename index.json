@@ -10161,6 +10161,37 @@
       },
       "version": "3.8.11"
     },
+    "libcbor": {
+      "cellar": ":any",
+      "image": "libcbor",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "ab5ad5c11764fb36d9e729bdf94a97fc86b2d53ca1979ac6ce2cc7122f90ecc5",
+      "source_url": "https://github.com/PJK/libcbor/archive/refs/tags/v0.15.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libcbor.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "lib/libcbor.0.15.1.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796227231
+      },
+      "version": "0.15.1"
+    },
     "libde265": {
       "cellar": ":any",
       "image": "libde265",
@@ -26356,7 +26387,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:00:21Z",
+  "generated_at": "2026-12-19T12:00:30Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
