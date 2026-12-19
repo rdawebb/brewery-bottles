@@ -12030,6 +12030,135 @@
       },
       "version": "23.1.8"
     },
+    "libplacebo": {
+      "cellar": ":any",
+      "image": "libplacebo",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f580609fccf3e6465f79d1b0ee2bb7e40e082c452b4edcb17d70a64ec0aaa2ac",
+      "source_url": "https://code.videolan.org/videolan/libplacebo/-/archive/v7.387.0/libplacebo-v7.387.0.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libplacebo.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "lib/libplacebo.387.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "jpeg-turbo",
+            "pkg_version": "3.2.2",
+            "revision": 0,
+            "version": "3.2.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "giflib",
+            "pkg_version": "6.1.3",
+            "revision": 0,
+            "version": "6.1.3"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libpng",
+            "pkg_version": "1.6.59",
+            "revision": 0,
+            "version": "1.6.59"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "webp",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libtiff",
+            "pkg_version": "4.7.2",
+            "revision": 0,
+            "version": "4.7.2"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "little-cms2",
+            "pkg_version": "2.20",
+            "revision": 0,
+            "version": "2.20"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "shaderc",
+            "pkg_version": "2026.5",
+            "revision": 0,
+            "version": "2026.5"
+          },
+          {
+            "bottle_rebuild": 1,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "vulkan-headers",
+            "pkg_version": "1.4.363.0",
+            "revision": 0,
+            "version": "1.4.363.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "vulkan-loader",
+            "pkg_version": "1.4.363.0",
+            "revision": 0,
+            "version": "1.4.363.0"
+          }
+        ],
+        "source_modified_time": 1792950923
+      },
+      "version": "7.387.0"
+    },
     "libpng": {
       "cellar": ":any",
       "image": "libpng",
@@ -27846,7 +27975,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:37:06Z",
+  "generated_at": "2026-12-19T12:39:51Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
