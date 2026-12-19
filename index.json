@@ -3355,8 +3355,8 @@
       "image": "cmake",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "bce1d620fdce1d5aebe92ff9ae70d308165dc9d43984e6dd462760c9903295cf",
-      "source_url": "https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.tar.gz",
+      "sha256": "528e618b1756bceba668f9ec81da309141d2ac38d8c01dc3f84acc0993fab9fa",
+      "source_url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -3364,18 +3364,18 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
           "xcode": "16.4"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.16-40-g92a04e2",
+        "homebrew_version": "7.0.21-188-g72d3935",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1795094415
+        "source_modified_time": 1797612256
       },
-      "version": "4.5.1"
+      "version": "4.5.2"
     },
     "cocoapods": {
       "cellar": ":any_skip_relocation",
@@ -24993,7 +24993,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:49:42Z",
+  "generated_at": "2026-12-19T10:50:11Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
