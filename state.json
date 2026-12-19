@@ -30,9 +30,9 @@
     "seconds": 36
   },
   "xcodes@2.2.1": {
-    "failures": 2,
+    "failures": 3,
     "reason": "build",
-    "seconds": 243
+    "seconds": 134
   },
   "xcresultparser@3.0.0": {
     "failures": 2,
