@@ -23812,6 +23812,33 @@
       },
       "version": "3.1.0"
     },
+    "terragrunt": {
+      "cellar": ":any_skip_relocation",
+      "image": "terragrunt",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "4d343c19a27ad0405bb6d62842e4a69b2769c629739fd2dfe456721358490de3",
+      "source_url": "https://github.com/gruntwork-io/terragrunt/archive/refs/tags/v1.2.4.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796296956
+      },
+      "version": "1.2.4"
+    },
     "tesseract": {
       "cellar": ":any",
       "image": "tesseract",
@@ -26241,7 +26268,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:49:38Z",
+  "generated_at": "2026-12-19T11:50:23Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
