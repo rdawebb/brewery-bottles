@@ -23284,6 +23284,39 @@
       },
       "version": "26.06"
     },
+    "shaderc": {
+      "cellar": ":any",
+      "image": "shaderc",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "fcd932d3c32e31542db9f9c615cbe2e9a202556ce75cd448fe82a299a42f0bd1",
+      "source_url": "https://github.com/google/shaderc/archive/refs/tags/v2026.5.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/shaderc.pc",
+          "lib/pkgconfig/shaderc_combined.pc",
+          "lib/pkgconfig/shaderc_static.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "lib/libshaderc_shared.1.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796272415
+      },
+      "version": "2026.5"
+    },
     "shellcheck": {
       "cellar": ":any",
       "image": "shellcheck",
@@ -26464,7 +26497,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:07:49Z",
+  "generated_at": "2026-12-19T12:08:36Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
