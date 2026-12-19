@@ -11409,6 +11409,66 @@
       },
       "version": "3.8.3"
     },
+    "libfido2": {
+      "cellar": ":any",
+      "image": "libfido2",
+      "rebuild": 0,
+      "revision": 2,
+      "sha256": "71a73f210c8b5eb1cf096621296c5c0b6827f51508a6be0b75f82c1d465eb85c",
+      "source_url": "https://github.com/Yubico/libfido2/archive/refs/tags/1.17.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libfido2.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [
+          "bin/fido2-assert",
+          "bin/fido2-cred",
+          "bin/fido2-token",
+          "lib/libfido2.1.17.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 3,
+            "declared_directly": true,
+            "full_name": "libcbor",
+            "pkg_version": "0.15.1",
+            "revision": 0,
+            "version": "0.15.1"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1776236562
+      },
+      "version": "1.17.0"
+    },
     "libgcrypt": {
       "cellar": ":any",
       "image": "libgcrypt",
@@ -27786,7 +27846,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T12:33:18Z",
+  "generated_at": "2026-12-19T12:37:06Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
