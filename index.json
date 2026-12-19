@@ -6486,6 +6486,45 @@
       },
       "version": "1.86.0"
     },
+    "golangci-lint": {
+      "cellar": ":any_skip_relocation",
+      "image": "golangci-lint",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "f548db38877c9565cffa967724dc2790e230bce47bd41adbfa6f768f22c063bd",
+      "source_url": "https://github.com/golangci/golangci-lint.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 15,
+            "declared_directly": true,
+            "full_name": "go",
+            "pkg_version": "1.27.5",
+            "revision": 0,
+            "version": "1.27.5"
+          }
+        ],
+        "source": {
+          "scm_revision": "4142a21e995c290ebc506d2009f7d12be660f01d"
+        },
+        "source_modified_time": 1796817904
+      },
+      "version": "2.16.0"
+    },
     "goose": {
       "cellar": ":any_skip_relocation",
       "image": "goose",
@@ -23801,7 +23840,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T10:07:29Z",
+  "generated_at": "2026-12-19T10:09:03Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
