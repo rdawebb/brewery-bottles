@@ -25,9 +25,9 @@
     "seconds": 11
   },
   "powershell@7.7.1": {
-    "failures": 2,
+    "failures": 3,
     "reason": "build",
-    "seconds": 36
+    "seconds": 50
   },
   "xcodes@2.2.1": {
     "failures": 3,
