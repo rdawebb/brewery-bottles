@@ -17684,6 +17684,124 @@
       },
       "version": "13.0.0"
     },
+    "pipenv": {
+      "cellar": ":any_skip_relocation",
+      "image": "pipenv",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "0e002dd73c21ac710b91efdc4ccbebafb0b1d35c67f47bc38e3c00b0cd3a58ab",
+      "source_url": "https://files.pythonhosted.org/packages/f0/62/b0476b56fef519139a59a92dc02b49a37cec20452fe9a84d763a48b21e09/pipenv-2026.14.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "16.4"
+        },
+        "changed_files": [
+          "libexec/bin/activate-global-python-argcomplete",
+          "libexec/bin/pipenv",
+          "libexec/bin/pipenv-resolver",
+          "libexec/bin/register-python-argcomplete",
+          "libexec/bin/virtualenv",
+          "libexec/lib/python3.15/site-packages/homebrew_deps.pth",
+          "libexec/pyvenv.cfg"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.21-188-g72d3935",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "certifi",
+            "pkg_version": "2026.11.20",
+            "revision": 0,
+            "version": "2026.11.20"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "mpdecimal",
+            "pkg_version": "4.0.1",
+            "revision": 0,
+            "version": "4.0.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "readline",
+            "pkg_version": "8.3.6",
+            "revision": 0,
+            "version": "8.3.6"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "sqlite",
+            "pkg_version": "3.55.0",
+            "revision": 0,
+            "version": "3.55.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "xz",
+            "pkg_version": "5.8.5",
+            "revision": 0,
+            "version": "5.8.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "zstd",
+            "pkg_version": "1.6.0",
+            "revision": 0,
+            "version": "1.6.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "python@3.15",
+            "pkg_version": "3.15.3",
+            "revision": 0,
+            "version": "3.15.3"
+          }
+        ],
+        "source_modified_time": 1797417512
+      },
+      "version": "2026.14.1"
+    },
     "pipx": {
       "cellar": ":any_skip_relocation",
       "image": "pipx",
@@ -26123,7 +26241,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-19T11:41:50Z",
+  "generated_at": "2026-12-19T11:49:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
