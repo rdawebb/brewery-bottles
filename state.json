@@ -28,10 +28,5 @@
     "failures": 3,
     "reason": "build",
     "seconds": 134
-  },
-  "xcresultparser@3.0.0": {
-    "failures": 2,
-    "reason": "build",
-    "seconds": 39
   }
 }
