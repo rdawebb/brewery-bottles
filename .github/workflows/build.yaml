@@ -236,6 +236,12 @@ jobs:
           brew test "$FORMULA"
           brew linkage --test "$FORMULA"
 
+      - name: Show crash reports
+        if: failure() && steps.test.outcome == 'failure'
+        run: |
+          find ~/Library/Logs/DiagnosticReports -name '*.ips' -newer "$RUNNER_TEMP/start" \
+            -exec tail -n +1 {} + 2>/dev/null | head -200 || true
+
       - name: Keep the keg
         id: keep
         if: steps.build.outcome == 'success'
