@@ -14668,9 +14668,9 @@
       "cellar": ":any",
       "image": "llvm",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "688098eac34e1ca0dbc44c9a4d88f8243df6427c8f90e158895895355629d29e",
-      "source_url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz",
+      "revision": 0,
+      "sha256": "cd0b254dbae62ed0b5fdf86112e71ad72cd958f750f7b26c23084efb6962d255",
+      "source_url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/llvm-project-23.1.8.src.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -14678,9 +14678,9 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/python3.10/site-packages/clang/cindex.py",
@@ -14692,7 +14692,7 @@
           "lib/python3.9/site-packages/clang/cindex.py"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-202-g69cd2e8",
         "linkage_files": [
           "bin/FileCheck",
           "bin/UnicodeNameMappingGenerator",
@@ -14778,9 +14778,9 @@
             "version": "5.5.0"
           }
         ],
-        "source_modified_time": 1796071322
+        "source_modified_time": 1797317744
       },
-      "version": "23.1.7"
+      "version": "23.1.8"
     },
     "llvm@21": {
       "cellar": ":any",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T15:57:51Z",
+  "generated_at": "2026-12-20T23:26:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
