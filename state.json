@@ -25,8 +25,8 @@
     "seconds": 6597
   },
   "pytorch@2.16.0": {
-    "failures": 1,
+    "failures": 2,
     "reason": "test",
-    "seconds": 5559
+    "seconds": 6469
   }
 }
