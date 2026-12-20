@@ -20986,8 +20986,8 @@
       "image": "pipx",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "d6a00afb7b3aad6e1db9b6a6b13ae24600b02833d722ac7195e8114d3d6fcac6",
-      "source_url": "https://files.pythonhosted.org/packages/74/02/a3a664ece986b016d0e6f15c93f316804801a2fc2709354def507de7a828/pipx-1.21.8.tar.gz",
+      "sha256": "bd5ab2fe7a14171233da52bf1f0916c8158b3171d88fa180856faa0a01e97e4a",
+      "source_url": "https://files.pythonhosted.org/packages/1d/62/93c6a51694d7d498fd22c2bc238fc90a061cb4ecdeeb36fe4c04ff24ec9f/pipx-1.22.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -20997,7 +20997,7 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "libexec/bin/activate-global-python-argcomplete",
@@ -21008,7 +21008,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.21-202-g69cd2e8",
         "linkage_files": [],
         "runtime_dependencies": [
           {
@@ -21085,9 +21085,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1797551839
+        "source_modified_time": 1797695238
       },
-      "version": "1.21.8"
+      "version": "1.22.0"
     },
     "pkgconf": {
       "cellar": "/usr/local/Cellar",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T23:26:50Z",
+  "generated_at": "2026-12-20T23:46:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
