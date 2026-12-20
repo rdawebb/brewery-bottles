@@ -11,8 +11,8 @@ from bottles.gap import (
     FORMULA_URL,
     fetch_json,
     load,
-    pkg_version,
     state_key,
+    unpublished,
     write,
 )
 from bottles.ghcr import REGISTRY, SOURCE_URL, bottle_entry, image_name
@@ -64,7 +64,7 @@ def row(entry: dict, image_index: dict) -> tuple[str, dict]:
 
 
 def add(index: dict, state: dict, name: str, new: dict) -> None:
-    """Add or replace `name`'s row, and clear its failures.
+    """Add or replace `name`'s row, and clear failures on every version.
 
     Args:
         index: the `index.json` data, updated in place.
@@ -73,7 +73,9 @@ def add(index: dict, state: dict, name: str, new: dict) -> None:
         new: its row.
     """
     index.setdefault("bottles", {})[name] = new
-    state.pop(f"{name}@{pkg_version(new['version'], new['revision'])}", None)
+
+    for key in [k for k in state if k.rpartition("@")[0] == name]:
+        del state[key]
 
 
 def fail(state: dict, key: str, reason: str, seconds: int | None = None) -> None:
@@ -126,13 +128,16 @@ def run(args: argparse.Namespace) -> None:
             print(new["image"], new["sha256"])
             continue
 
-        # Timeouts recorded too, so no output means a lost runner or a failure before the build: retry it
+        # Timeouts recorded too, so no output means a lost runner or a failure before
+        # the build: retry it
         if not (failed := read(d / "failed.json")):
             continue
 
-        # Keyed on the API's version, as `find_gap` looks it up
         formulae = formulae or load(fetch_json(FORMULA_URL))
-        if f := formulae.get(name):
+
+        # Keyed on the API's version, as `find_gap` looks it up; a concurrent run may
+        # have published this version already
+        if (f := formulae.get(name)) and unpublished(name, formulae, index):
             fail(state, state_key(name, f), failed["reason"], failed["seconds"])
 
     index |= {

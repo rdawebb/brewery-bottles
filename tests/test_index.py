@@ -50,9 +50,14 @@ def test_row() -> None:
 
 
 def test_add_replaces_on_bump_and_leaves_other_rows() -> None:
-    """Test that a new name is added, a bump replaces its row and clears its failures, others stay."""
+    """Test that a new name is added, a bump replaces its row and clears all its failures, others stay."""
     index = {"bottles": {"old": {"version": "9"}}}
-    state = {"go@1.1": {"failures": 1}, "other@1.0": {"failures": 1}}
+    state = {
+        "go@0.9": {"failures": 1},
+        "go@1.1": {"failures": 1},
+        "go@1.24@1.24.5": {"failures": 1},
+        "other@1.0": {"failures": 1},
+    }
 
     add(index, state, *row(built("go", "1.0"), IMAGE_INDEX))
     assert index["bottles"]["go"]["version"] == "1.0"
@@ -60,7 +65,7 @@ def test_add_replaces_on_bump_and_leaves_other_rows() -> None:
     add(index, state, *row(built("go", "1.1"), IMAGE_INDEX))
     assert index["bottles"]["go"]["sha256"] == "sha-1.1"
     assert index["bottles"]["old"] == {"version": "9"}
-    assert state == {"other@1.0": {"failures": 1}}
+    assert state == {"go@1.24@1.24.5": {"failures": 1}, "other@1.0": {"failures": 1}}
 
 
 def test_failures_count_up_to_the_skip_threshold() -> None:
@@ -83,22 +88,32 @@ def test_merge_results(tmp_path: Path, monkeypatch, capsys) -> None:
     (results / "go").mkdir(parents=True)
     (results / "bad").mkdir()
     pages.mkdir()
-    (pages / "claims.json").write_text('{"go": 1, "bad": 1, "other": 2}')
+    (pages / "claims.json").write_text('{"go": 1, "bad": 1, "raced": 1, "other": 2}')
     entry = built("go", "1.0")
     (results / "go" / "go--1.0.sequoia.bottle.json").write_text(
         json.dumps({"go": entry})
     )
     (results / "go" / "image-index.json").write_text(json.dumps(IMAGE_INDEX))
     (results / "bad" / "failed.json").write_text('{"reason": "test", "seconds": 5}')
-    api = [formula("go"), formula("bad", version="2.0", revision=1), formula("gone")]
+    (results / "raced").mkdir()
+    (results / "raced" / "failed.json").write_text('{"reason": "build", "seconds": 5}')
+    (pages / "index.json").write_text(
+        json.dumps({"bottles": {"raced": {"version": "1.0", "revision": 0}}})
+    )
+    api = [
+        formula("go"),
+        formula("bad", version="2.0", revision=1),
+        formula("gone"),
+        formula("raced"),
+    ]
     monkeypatch.setattr("bottles.index.fetch_json", lambda url: api)
 
-    main(["merge", str(pages), str(results), "go", "bad", "gone"])
+    main(["merge", str(pages), str(results), "go", "bad", "gone", "raced"])
 
     assert capsys.readouterr().out == "go sha-1.0\n"
     index = json.loads((pages / "index.json").read_text())
     assert index["bottles"]["go"]["version"] == "1.0"
-    assert index["bottle_count"] == 1
+    assert index["bottle_count"] == 2
     assert json.loads((pages / "state.json").read_text()) == {
         "bad@2.0_1": {"failures": 1, "reason": "test", "seconds": 5},
     }
