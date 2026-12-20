@@ -11383,8 +11383,8 @@
       "image": "just",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "5954f209d24ef22705b08a8cbbfbd4081fd7df82bf3aef76fb2f725c821c2a0c",
-      "source_url": "https://github.com/casey/just/archive/refs/tags/1.59.0.tar.gz",
+      "sha256": "dc119b91d86c4e44c59bb3db8225645498d3642554d9902f945734cb01492def",
+      "source_url": "https://github.com/casey/just/archive/refs/tags/1.60.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -11392,18 +11392,18 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.13-140-g1cd7b3e",
+        "homebrew_version": "7.0.21-200-gf629e4d",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1792046269
+        "source_modified_time": 1797737755
       },
-      "version": "1.59.0"
+      "version": "1.60.0"
     },
     "k9s": {
       "cellar": ":any_skip_relocation",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T10:18:36Z",
+  "generated_at": "2026-12-20T10:27:03Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
