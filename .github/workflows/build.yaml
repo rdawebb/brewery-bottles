@@ -246,12 +246,6 @@ jobs:
           done
           find $dirs -name '*.ips' -newer "$RUNNER_TEMP/start" -exec tail -n +1 {} + | head -200 || true
 
-          if [ "$FORMULA" = pytorch ]; then
-            "$(brew --prefix pytorch)/libexec/bin/python" -X faulthandler \
-              -c 'import torch; torch.rand(5, 3); assert torch.distributed.is_available()' \
-              && echo "torch import passed outside brew test" || echo "torch import exited $?"
-          fi
-
       - name: Keep the keg
         id: keep
         if: steps.build.outcome == 'success'
