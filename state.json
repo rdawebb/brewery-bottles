@@ -3,5 +3,10 @@
     "failures": 4,
     "reason": "build",
     "seconds": 172
+  },
+  "pytorch@2.16.0": {
+    "failures": 1,
+    "reason": "test",
+    "seconds": 6146
   }
 }
