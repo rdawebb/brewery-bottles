@@ -379,8 +379,8 @@
       "cellar": ":any",
       "image": "ada-url",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "2d8c613a015a167701fb720aff85f0c4f3688e770e07e7e3b4dcf23494015e17",
+      "revision": 2,
+      "sha256": "7ef8f8abe68e5c860fcdc08464387bed16c3748da6cdf2baddc93cd58581ace3",
       "source_url": "https://github.com/ada-url/ada/archive/refs/tags/v4.1.1.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -389,15 +389,15 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/pkgconfig/ada.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-200-gf629e4d",
         "linkage_files": [
           "bin/adaparse",
           "lib/libada.4.1.1.dylib"
@@ -420,12 +420,12 @@
             "version": "79.1"
           },
           {
-            "compatibility_version": 9,
+            "compatibility_version": 10,
             "declared_directly": true,
             "full_name": "simdutf",
-            "pkg_version": "9.5.1",
+            "pkg_version": "9.6.0",
             "revision": 0,
-            "version": "9.5.1"
+            "version": "9.6.0"
           }
         ],
         "source_modified_time": 1795119570
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T10:34:12Z",
+  "generated_at": "2026-12-20T10:34:28Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
