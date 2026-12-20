@@ -15174,8 +15174,8 @@
       "cellar": ":any",
       "image": "merve",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "b786738bcf6d58f7ba61186202642bff296b91e99eea8e69136188d20452f862",
+      "revision": 1,
+      "sha256": "7e1d3d4647a35b071bbb2f5d1b60c69587877fa790d76d7156a45dd9e66980d2",
       "source_url": "https://github.com/nodejs/merve/archive/refs/tags/v1.2.3.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -15184,15 +15184,15 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/pkgconfig/merve.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.21-200-gf629e4d",
         "linkage_files": [
           "lib/libmerve.1.2.3.dylib"
         ],
@@ -15206,12 +15206,12 @@
             "version": "79.1"
           },
           {
-            "compatibility_version": 9,
+            "compatibility_version": 10,
             "declared_directly": true,
             "full_name": "simdutf",
-            "pkg_version": "9.5.1",
+            "pkg_version": "9.6.0",
             "revision": 0,
-            "version": "9.5.1"
+            "version": "9.6.0"
           }
         ],
         "source_modified_time": 1796759984
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T10:34:28Z",
+  "generated_at": "2026-12-20T10:37:44Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
