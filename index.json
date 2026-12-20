@@ -12753,8 +12753,8 @@
       "image": "libnghttp3",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "f24b8418ff8dabbd310f4eff959ce302615568eed51a99960e77bfa386bf94a6",
-      "source_url": "https://github.com/ngtcp2/nghttp3/releases/download/v1.19.0/nghttp3-1.19.0.tar.xz",
+      "sha256": "fe254fe906cc6ced016d4848042428fa62cc13598e6167e19f64b0332b288901",
+      "source_url": "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -12762,22 +12762,22 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/pkgconfig/libnghttp3.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-200-gf629e4d",
         "linkage_files": [
-          "lib/libnghttp3.9.9.1.dylib"
+          "lib/libnghttp3.9.10.0.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1793614311
+        "source_modified_time": 1797753845
       },
-      "version": "1.19.0"
+      "version": "1.20.0"
     },
     "libngtcp2": {
       "cellar": ":any",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T10:15:01Z",
+  "generated_at": "2026-12-20T10:15:51Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
