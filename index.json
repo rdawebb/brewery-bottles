@@ -12062,8 +12062,8 @@
       "image": "libcbor",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ab5ad5c11764fb36d9e729bdf94a97fc86b2d53ca1979ac6ce2cc7122f90ecc5",
-      "source_url": "https://github.com/PJK/libcbor/archive/refs/tags/v0.15.1.tar.gz",
+      "sha256": "bc772f87eb11054a4af27d30f52603e6b130c9bdad9d5f178c5f8ffef60e433a",
+      "source_url": "https://github.com/PJK/libcbor/archive/refs/tags/v0.15.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -12073,20 +12073,20 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/pkgconfig/libcbor.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.21-200-gf629e4d",
         "linkage_files": [
-          "lib/libcbor.0.15.1.dylib"
+          "lib/libcbor.0.15.2.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1796227231
+        "source_modified_time": 1797723340
       },
-      "version": "0.15.1"
+      "version": "0.15.2"
     },
     "libde265": {
       "cellar": ":any",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T10:17:30Z",
+  "generated_at": "2026-12-20T10:18:36Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
