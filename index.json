@@ -26710,8 +26710,8 @@
       "image": "simdutf",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "f8ce12001fd36c9f94aed657d89daf3748f253dae0334ae0951b1be92f74f9f2",
-      "source_url": "https://github.com/simdutf/simdutf/archive/refs/tags/v9.5.1.tar.gz",
+      "sha256": "be7ed5dcd3a5c53f5bfd108586d2fd24dc087c74a17e90ad558dfcebac7676e4",
+      "source_url": "https://github.com/simdutf/simdutf/archive/refs/tags/v9.6.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -26719,18 +26719,18 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/pkgconfig/simdutf.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.21-200-gf629e4d",
         "linkage_files": [
           "bin/sutf-benchmark",
-          "lib/libsimdutf.39.0.0.dylib"
+          "lib/libsimdutf.40.0.0.dylib"
         ],
         "runtime_dependencies": [
           {
@@ -26742,9 +26742,9 @@
             "version": "79.1"
           }
         ],
-        "source_modified_time": 1796043807
+        "source_modified_time": 1797674655
       },
-      "version": "9.5.1"
+      "version": "9.6.0"
     },
     "snappy": {
       "cellar": ":any",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T10:13:54Z",
+  "generated_at": "2026-12-20T10:15:01Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
