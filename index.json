@@ -15174,9 +15174,9 @@
       "cellar": ":any",
       "image": "merve",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "7e1d3d4647a35b071bbb2f5d1b60c69587877fa790d76d7156a45dd9e66980d2",
-      "source_url": "https://github.com/nodejs/merve/archive/refs/tags/v1.2.3.tar.gz",
+      "revision": 0,
+      "sha256": "c7da4c0f018458819a763822bb20d8da275060d4e22b250d25cdb172a122500d",
+      "source_url": "https://github.com/nodejs/merve/archive/refs/tags/v1.2.4.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -15192,9 +15192,9 @@
           "lib/pkgconfig/merve.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-200-gf629e4d",
+        "homebrew_version": "7.0.21-210-g3556b4d",
         "linkage_files": [
-          "lib/libmerve.1.2.3.dylib"
+          "lib/libmerve.1.2.4.dylib"
         ],
         "runtime_dependencies": [
           {
@@ -15214,9 +15214,9 @@
             "version": "9.6.0"
           }
         ],
-        "source_modified_time": 1796759984
+        "source_modified_time": 1797803890
       },
-      "version": "1.2.3"
+      "version": "1.2.4"
     },
     "minikube": {
       "cellar": ":any_skip_relocation",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-20T23:46:14Z",
+  "generated_at": "2026-12-21T11:52:58Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
