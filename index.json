@@ -6988,8 +6988,8 @@
       "image": "git",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "0f75c898b28234c2c2532faf27c89f65cb8bf3721728ac24226e93c234df602a",
-      "source_url": "https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz",
+      "sha256": "f00901f1b10aacd13b3986e7defbadbc6418858acf92009e772efe9f0a1a04bb",
+      "source_url": "https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -7009,9 +7009,9 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "bin/git-cvsserver",
@@ -7025,7 +7025,7 @@
           "share/perl5/Git/I18N.pm"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.22-2-g2717f3d",
         "linkage_files": [
           "bin/git",
           "bin/git-shell",
@@ -7044,9 +7044,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "pcre2",
-            "pkg_version": "10.49",
+            "pkg_version": "10.50",
             "revision": 0,
-            "version": "10.49"
+            "version": "10.50"
           },
           {
             "compatibility_version": 1,
@@ -7073,9 +7073,9 @@
             "version": "1.0"
           }
         ],
-        "source_modified_time": 1794284256
+        "source_modified_time": 1797864544
       },
-      "version": "2.56.1"
+      "version": "2.98.0"
     },
     "git-delta": {
       "cellar": ":any",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-21T23:11:08Z",
+  "generated_at": "2026-12-21T23:13:55Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
