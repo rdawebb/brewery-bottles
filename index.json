@@ -28391,8 +28391,8 @@
       "image": "vim",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "8b8a1c3c324f595736b3ba14b255236f167a1e38eb7b1d17888971027dd513f0",
-      "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1559.tar.gz",
+      "sha256": "206a7e7597f4e750db479118f3a99d5a61969cf07839a3fcb7f3c84ec11e6951",
+      "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1563.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -28479,7 +28479,7 @@
           "share/man/tr.UTF-8/man1/vimtutor.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-200-gf629e4d",
+        "homebrew_version": "7.0.21-210-g3556b4d",
         "linkage_files": [
           "bin/vim"
         ],
@@ -28536,9 +28536,9 @@
             "version": "1.0"
           }
         ],
-        "source_modified_time": 1797701897
+        "source_modified_time": 1797761076
       },
-      "version": "9.2.1559"
+      "version": "9.2.1563"
     },
     "virtualenv": {
       "cellar": ":any_skip_relocation",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-21T11:52:58Z",
+  "generated_at": "2026-12-21T11:57:34Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
