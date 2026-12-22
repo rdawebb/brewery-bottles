@@ -17449,8 +17449,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "node",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "a080edbad4215a7c0a36f3e6ee459c7b31fb97b5ea8093865a84a5c19f9d05a3",
+      "revision": 2,
+      "sha256": "d98aacb69ae45a7e6e5520a617ebc88eadf7ce1b4cbd10d68d9e66db245ac3eb",
       "source_url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1.tar.xz",
       "tab": {
         "arch": "x86_64",
@@ -17469,7 +17469,7 @@
           "include/node/config.gypi"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-200-gf629e4d",
+        "homebrew_version": "7.0.22-2-g2717f3d",
         "linkage_files": [
           "lib/libnode.147.dylib"
         ],
@@ -17550,9 +17550,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libnghttp2",
-            "pkg_version": "1.71.0",
+            "pkg_version": "1.72.0",
             "revision": 0,
-            "version": "1.71.0"
+            "version": "1.72.0"
           },
           {
             "compatibility_version": 1,
@@ -17574,9 +17574,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "merve",
-            "pkg_version": "1.2.3_1",
-            "revision": 1,
-            "version": "1.2.3"
+            "pkg_version": "1.2.4",
+            "revision": 0,
+            "version": "1.2.4"
           },
           {
             "compatibility_version": 1,
@@ -17604,12 +17604,12 @@
             "version": "4.1.1"
           },
           {
-            "compatibility_version": 5,
+            "compatibility_version": 6,
             "declared_directly": true,
             "full_name": "simdjson",
-            "pkg_version": "5.4.1",
+            "pkg_version": "5.5.0",
             "revision": 0,
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "compatibility_version": 1,
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-22T01:30:53Z",
+  "generated_at": "2026-12-22T02:25:28Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
