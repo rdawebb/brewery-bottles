@@ -26316,8 +26316,8 @@
       "image": "scrcpy",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "4b275170f802d8ff37596f616519a7ab7800f515c4d31ea90dc32d52b6a17813",
-      "source_url": "https://github.com/Genymobile/scrcpy/archive/refs/tags/v5.1.tar.gz",
+      "sha256": "e8e1cadc286a7301a0a7b688ac734d68e0b17709a3652300bd9fe4e2e471c1dc",
+      "source_url": "https://github.com/Genymobile/scrcpy/archive/refs/tags/v5.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -26329,11 +26329,11 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.22-26-g31cc2ee",
         "linkage_files": [
           "bin/scrcpy"
         ],
@@ -26471,9 +26471,9 @@
             "version": "1.0.30"
           }
         ],
-        "source_modified_time": 1797032965
+        "source_modified_time": 1797948970
       },
-      "version": "5.1"
+      "version": "5.2"
     },
     "sdl2-compat": {
       "cellar": ":any",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-22T21:41:10Z",
+  "generated_at": "2026-12-22T21:43:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
