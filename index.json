@@ -7260,7 +7260,7 @@
       "image": "glab",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "a1c45909e3c6c34291c3ef12bdafe91396fb01cf9b2ef849ffa1972fc57a7d97",
+      "sha256": "835861592e048d3159d6554081233e22770ff41d9b8de882675f15366a1085f5",
       "source_url": "https://gitlab.com/gitlab-org/cli.git",
       "tab": {
         "arch": "x86_64",
@@ -7271,19 +7271,19 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-112-g58900d5",
+        "homebrew_version": "7.0.22-26-g31cc2ee",
         "linkage_files": [],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "4f7fcdcd05f877a586ed541e6e19a3395c7d5c1c"
+          "scm_revision": "891223a45848a277aa6baec87b1dfaa1a336a5c3"
         },
-        "source_modified_time": 1797327623
+        "source_modified_time": 1797898479
       },
-      "version": "1.140.0"
+      "version": "1.141.0"
     },
     "glib": {
       "cellar": "/usr/local/Cellar",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-22T21:37:23Z",
+  "generated_at": "2026-12-22T21:39:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
