@@ -4614,8 +4614,8 @@
       "image": "deno",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "6a475df68bff01d7772cca72634847b0957443a4eacd38a73d6c17ceca4d8310",
-      "source_url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz",
+      "sha256": "1a0b38e079406e69144afce811c64c7839e527d93b50cbafce56b43400031131",
+      "source_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno_src.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -4623,13 +4623,13 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.22-26-g31cc2ee",
         "linkage_files": [
           "bin/deno"
         ],
@@ -4638,9 +4638,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "jpeg-turbo",
-            "pkg_version": "3.2.1",
+            "pkg_version": "3.2.2",
             "revision": 0,
-            "version": "3.2.1"
+            "version": "3.2.2"
           },
           {
             "compatibility_version": 1,
@@ -4723,9 +4723,9 @@
             "version": "3.55.0"
           }
         ],
-        "source_modified_time": 1796735415
+        "source_modified_time": 1797940957
       },
-      "version": "2.9.9"
+      "version": "2.9.10"
     },
     "direnv": {
       "cellar": "/usr/local/Cellar",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-22T22:04:41Z",
+  "generated_at": "2026-12-22T22:58:40Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
