@@ -19612,8 +19612,8 @@
       "image": "opentofu",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "854a59c1a4a1b1c0e8f7de2fde3e2f47716cd39b30393f9868229fe7835c4a0d",
-      "source_url": "https://github.com/opentofu/opentofu/archive/refs/tags/v1.13.12.tar.gz",
+      "sha256": "f87c9149b5461f32ddbf36284f2c966397566f14c5afe28c107f013f377bc0ac",
+      "source_url": "https://github.com/opentofu/opentofu/archive/refs/tags/v1.13.13.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -19623,16 +19623,16 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.22-26-g31cc2ee",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797513406
+        "source_modified_time": 1797949733
       },
-      "version": "1.13.12"
+      "version": "1.13.13"
     },
     "oras": {
       "cellar": ":any_skip_relocation",
@@ -29945,7 +29945,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-22T21:43:50Z",
+  "generated_at": "2026-12-22T21:44:05Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
