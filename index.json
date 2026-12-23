@@ -4415,8 +4415,8 @@
       "image": "curl-impersonate",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ccf97e3d14701e3cf816d5a751dbffe86eca55a1209106f4420e98abb2f73d9f",
-      "source_url": "https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.4.2.tar.gz",
+      "sha256": "2985009ccf6293da7be0acbcd50a266a2574a02beefdf03d17fdb0a0d8e47536",
+      "source_url": "https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.5.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -4424,16 +4424,16 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "bin/curl-impersonate-config",
           "lib/pkgconfig/libcurl-impersonate.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.22-68-gda1cf1c",
         "linkage_files": [
           "lib/libcurl-impersonate.4.8.0.dylib"
         ],
@@ -4448,9 +4448,9 @@
             "version": "2026-12-03"
           }
         ],
-        "source_modified_time": 1796637840
+        "source_modified_time": 1798010783
       },
-      "version": "2.4.2"
+      "version": "2.5.0"
     },
     "cyrus-sasl": {
       "cellar": "/usr/local/Cellar",
@@ -30291,7 +30291,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-23T21:35:36Z",
+  "generated_at": "2026-12-23T21:41:59Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
