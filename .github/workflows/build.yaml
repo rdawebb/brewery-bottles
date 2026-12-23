@@ -103,6 +103,12 @@ jobs:
             grep -q -- '--property:NuGetAudit=false$' "$core/Formula/p/powershell.rb"
           fi
 
+          # FFmpeg 9.1 uses a name vulkan-headers 1.4.370 dropped; drop once a release has FFmpeg 8538c652
+          if [ "$FORMULA" = ffmpeg-full ]; then
+            perl -i -pe 's/^  def install\n\K/    inreplace "libavutil\/hwcontext_vulkan.c", "VK_KHR_PORTABILITY_SUBSET_EXTENSION_NAME", "\\"VK_KHR_portability_subset\\""\n/' "$core/Formula/f/ffmpeg-full.rb"
+            grep -q 'VK_KHR_portability_subset' "$core/Formula/f/ffmpeg-full.rb"
+          fi
+
       # llvm and node only, as they take hours: a compile cache, kept even when the build times
       # out, so a retry compiles only what's left, and a version bump only what changed; brew passes
       # no env through and its sandbox only writes to its cache, so the launcher names the config
