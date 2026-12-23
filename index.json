@@ -1,5 +1,5 @@
 {
-  "bottle_count": 332,
+  "bottle_count": 333,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -13313,6 +13313,153 @@
         "source_modified_time": 1794859378
       },
       "version": "19.0"
+    },
+    "librist": {
+      "cellar": ":any",
+      "image": "librist",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "900e151b4be642538faca60f74ea5a6f9acadc22090196bb484781f81f09a111",
+      "source_url": "https://code.videolan.org/rist/librist/-/archive/v0.2.21/librist-v0.2.21.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/librist.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-48-g7dfc431",
+        "linkage_files": [
+          "bin/rist2rist",
+          "bin/ristreceiver",
+          "bin/ristsender",
+          "bin/ristsrppasswd",
+          "bin/risttunnel",
+          "bin/udp2udp",
+          "lib/librist.4.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "cjson",
+            "pkg_version": "1.7.19",
+            "revision": 0,
+            "version": "1.7.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "gmp",
+            "pkg_version": "6.3.0",
+            "revision": 0,
+            "version": "6.3.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libunistring",
+            "pkg_version": "1.5",
+            "revision": 0,
+            "version": "1.5"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "json-c",
+            "pkg_version": "0.19",
+            "revision": 0,
+            "version": "0.19"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "gettext",
+            "pkg_version": "1.0",
+            "revision": 0,
+            "version": "1.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libidn2",
+            "pkg_version": "2.3.8",
+            "revision": 0,
+            "version": "2.3.8"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "libtasn1",
+            "pkg_version": "4.21.0",
+            "revision": 0,
+            "version": "4.21.0"
+          },
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "nettle",
+            "pkg_version": "4.0",
+            "revision": 0,
+            "version": "4.0"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "p11-kit",
+            "pkg_version": "0.26.6",
+            "revision": 0,
+            "version": "0.26.6"
+          },
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "gnutls",
+            "pkg_version": "3.8.14",
+            "revision": 0,
+            "version": "3.8.14"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libmicrohttpd",
+            "pkg_version": "1.0.11",
+            "revision": 0,
+            "version": "1.0.11"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "lz4",
+            "pkg_version": "1.11.1",
+            "revision": 0,
+            "version": "1.11.1"
+          }
+        ],
+        "source_modified_time": 1796787406
+      },
+      "version": "0.2.21"
     },
     "librsvg": {
       "cellar": ":any",
@@ -30091,7 +30238,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-23T11:51:13Z",
+  "generated_at": "2026-12-23T11:54:17Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
