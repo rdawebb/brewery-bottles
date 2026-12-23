@@ -23183,8 +23183,8 @@
       "cellar": ":any",
       "image": "powershell",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "462e38bdb1ef555e61a460d806b902b01be037b157fb74ea5f0cda44b7f92496",
+      "revision": 1,
+      "sha256": "40dbecebf08432a603536a0f47cb4a5f519836b96e34f84a77d8c79e0e716657",
       "source_url": "https://github.com/PowerShell/PowerShell.git",
       "tab": {
         "arch": "x86_64",
@@ -23202,7 +23202,7 @@
           "libexec/System.Management.Automation.xml"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.22-48-g7dfc431",
         "linkage_files": [
           "libexec/libSystem.IO.Ports.Native.dylib",
           "libexec/libpsl-native.dylib"
@@ -30291,7 +30291,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-23T11:57:13Z",
+  "generated_at": "2026-12-23T12:00:26Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
