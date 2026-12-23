@@ -1456,8 +1456,8 @@
       "image": "aws-c-http",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "8737730ced249359b4cbe91f42c3522650b6247cfeecebff60c286216aa95ba6",
-      "source_url": "https://github.com/awslabs/aws-c-http/archive/refs/tags/v1.3.2.tar.gz",
+      "sha256": "aa190f17da687a7a659c8b4179a8b8e3ff7239cece5c229a6b0b414e05910001",
+      "source_url": "https://github.com/awslabs/aws-c-http/archive/refs/tags/v1.3.3.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1467,22 +1467,22 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-32-g3e0cba1",
+        "homebrew_version": "7.0.22-68-gda1cf1c",
         "linkage_files": [
-          "lib/libaws-c-http.1.3.2.dylib"
+          "lib/libaws-c-http.1.3.3.dylib"
         ],
         "runtime_dependencies": [
           {
             "compatibility_version": 2,
             "declared_directly": true,
             "full_name": "aws-c-common",
-            "pkg_version": "1.0.7",
+            "pkg_version": "1.0.8",
             "revision": 0,
-            "version": "1.0.7"
+            "version": "1.0.8"
           },
           {
             "bottle_rebuild": 0,
@@ -1529,14 +1529,14 @@
             "compatibility_version": 3,
             "declared_directly": true,
             "full_name": "aws-c-io",
-            "pkg_version": "1.1.4",
+            "pkg_version": "1.1.5",
             "revision": 0,
-            "version": "1.1.4"
+            "version": "1.1.5"
           }
         ],
-        "source_modified_time": 1797024599
+        "source_modified_time": 1798044447
       },
-      "version": "1.3.2"
+      "version": "1.3.3"
     },
     "aws-c-io": {
       "cellar": ":any",
@@ -30291,7 +30291,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-23T12:13:55Z",
+  "generated_at": "2026-12-23T21:29:03Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
