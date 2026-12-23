@@ -21161,8 +21161,8 @@
       "image": "pipenv",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "1f89bff0a7f1f91b8b76b59efcbdfd162768b65e5904a4a7082691341e6a2c84",
-      "source_url": "https://files.pythonhosted.org/packages/30/f5/512284ee3ba554f0cfb680934a3e67114143125ba732278401bade6882dd/pipenv-2026.14.3.tar.gz",
+      "sha256": "029be150a45a34fe0625e70c4c98f90fabfabb7bbbb73c2e50712e70ea597b98",
+      "source_url": "https://files.pythonhosted.org/packages/5b/84/aa65977936b845baee5b9c9f61ed6db0242293810419b3f0ac553103ae3e/pipenv-2026.14.4.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -21184,7 +21184,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-10-ga0c65db",
+        "homebrew_version": "7.0.22-48-g7dfc431",
         "linkage_files": [],
         "runtime_dependencies": [
           {
@@ -21270,9 +21270,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1797824276
+        "source_modified_time": 1797922251
       },
-      "version": "2026.14.3"
+      "version": "2026.14.4"
     },
     "pipx": {
       "cellar": ":any_skip_relocation",
@@ -30291,7 +30291,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-23T12:00:26Z",
+  "generated_at": "2026-12-23T12:11:18Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
