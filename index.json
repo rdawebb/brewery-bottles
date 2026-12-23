@@ -1,5 +1,5 @@
 {
-  "bottle_count": 333,
+  "bottle_count": 334,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -27319,6 +27319,59 @@
       },
       "version": "3.55.0"
     },
+    "srt": {
+      "cellar": ":any",
+      "image": "srt",
+      "rebuild": 0,
+      "revision": 1,
+      "sha256": "1e16ccfacefd1cc8c0bf4432eb256456af1600d587bef51e832178b1fe8f7673",
+      "source_url": "https://github.com/Haivision/srt/archive/refs/tags/v1.5.7.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/haisrt.pc",
+          "lib/pkgconfig/srt.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-48-g7dfc431",
+        "linkage_files": [
+          "bin/srt-file-transmit",
+          "bin/srt-live-transmit",
+          "bin/srt-tunnel",
+          "lib/libsrt.1.5.7.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          }
+        ],
+        "source_modified_time": 1787899868
+      },
+      "version": "1.5.7"
+    },
     "starship": {
       "cellar": ":any_skip_relocation",
       "image": "starship",
@@ -30238,7 +30291,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-23T11:54:17Z",
+  "generated_at": "2026-12-23T11:56:09Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
