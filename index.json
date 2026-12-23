@@ -11792,8 +11792,8 @@
       "image": "libarchive",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "4b05f0e368c8fa7dc60471f77442d46344cb3f595de4a3a1b7d4c30389886cfa",
-      "source_url": "https://www.libarchive.org/downloads/libarchive-3.8.11.tar.xz",
+      "sha256": "2efb7fa2c53b109eafbdd5ccf2a3264ac56757e8ce753aba2d48b8d1f257f9e3",
+      "source_url": "https://www.libarchive.org/downloads/libarchive-3.8.12.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -11801,15 +11801,15 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/pkgconfig/libarchive.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.22-48-g7dfc431",
         "linkage_files": [
           "bin/bsdcat",
           "bin/bsdcpio",
@@ -11852,9 +11852,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1793392599
+        "source_modified_time": 1797950075
       },
-      "version": "3.8.11"
+      "version": "3.8.12"
     },
     "libass": {
       "cellar": ":any",
@@ -30091,7 +30091,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-23T11:51:06Z",
+  "generated_at": "2026-12-23T11:51:13Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
