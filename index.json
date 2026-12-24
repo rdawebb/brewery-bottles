@@ -15538,8 +15538,8 @@
       "image": "lima",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "b0ffacd71e3da61ed55a81e8deb41404073cc05d8b05ab709bce01c4a1eeade3",
-      "source_url": "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.1.tar.gz",
+      "sha256": "0f40415562332bb4c3704608a94cb77c05f0d353e0092c3c967fd78a371d8d3a",
+      "source_url": "https://github.com/lima-vm/lima/archive/refs/tags/v2.3.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -15547,18 +15547,18 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.20",
+        "homebrew_version": "7.0.22-120-gc1dac1d",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1796626063
+        "source_modified_time": 1798098889
       },
-      "version": "2.3.1"
+      "version": "2.3.2"
     },
     "little-cms2": {
       "cellar": ":any",
@@ -31217,7 +31217,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-24T13:12:58Z",
+  "generated_at": "2026-12-24T21:26:35Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
