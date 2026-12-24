@@ -6649,8 +6649,8 @@
       "image": "freetds",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "794c4070d84a37f6225c55834388bc2a522bf26bd2772b1f5531a92999c91c0a",
-      "source_url": "https://www.freetds.org/files/stable/freetds-1.6.5.tar.bz2",
+      "sha256": "74d471b843c6aae51bb3f05343ee7c6d7b7428aa6d5c957269a562aed2495576",
+      "source_url": "https://www.freetds.org/files/stable/freetds-1.6.6.tar.bz2",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -6669,13 +6669,13 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "share/man/man5/freetds.conf.5"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-112-g58900d5",
+        "homebrew_version": "7.0.22-86-g3879f06",
         "linkage_files": [
           "bin/bsqldb",
           "bin/bsqlodbc",
@@ -6735,9 +6735,9 @@
             "version": "2.3.14"
           }
         ],
-        "source_modified_time": 1797342572
+        "source_modified_time": 1798062332
       },
-      "version": "1.6.5"
+      "version": "1.6.6"
     },
     "freetype": {
       "cellar": ":any",
@@ -31217,7 +31217,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-24T11:34:17Z",
+  "generated_at": "2026-12-24T11:37:04Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
