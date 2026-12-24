@@ -27080,8 +27080,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "ruby",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "bebf3aad5e603b7ebffe683627a755295d641551381e2cdf5c6628831c21123b",
+      "revision": 1,
+      "sha256": "29bdfa4d50dd4b450c4f8f6e40c5edfb2c7d6c991d543cba99e6893558f3d271",
       "source_url": "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -27092,9 +27092,9 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "bin/bundle",
@@ -27128,7 +27128,7 @@
           "lib/ruby/gems/4.0.0/gems/syslog-0.3.0/ext/syslog/mkmf.log"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-110-g80d61bb",
+        "homebrew_version": "7.0.22-86-g3879f06",
         "linkage_files": [
           "bin/ruby",
           "lib/libruby.4.0.dylib",
@@ -31217,7 +31217,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-24T11:44:12Z",
+  "generated_at": "2026-12-24T11:47:05Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
