@@ -4129,9 +4129,9 @@
       "cellar": "/usr/local/Cellar",
       "image": "coreutils",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "04d2612811fe6e18c8f0c26bdebffa1b6986dcf9b7477b8d8ae72d0a51b75a6e",
-      "source_url": "https://ftpmirror.gnu.org/coreutils/coreutils-9.12.tar.xz",
+      "revision": 0,
+      "sha256": "adcc6165c3cab01bc29a3dc67655dddf6ddeb37ff5ff679cba70fbb9677873ac",
+      "source_url": "https://ftpmirror.gnu.org/coreutils/coreutils-9.13.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -4141,13 +4141,13 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-110-g80d61bb",
+        "homebrew_version": "7.0.22-86-g3879f06",
         "linkage_files": [
           "bin/gbasenc",
           "bin/gcksum",
@@ -4189,9 +4189,9 @@
             "version": "4.1.1"
           }
         ],
-        "source_modified_time": 1789399775
+        "source_modified_time": 1798056350
       },
-      "version": "9.12"
+      "version": "9.13"
     },
     "croc": {
       "cellar": ":any_skip_relocation",
@@ -31217,7 +31217,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-24T11:37:04Z",
+  "generated_at": "2026-12-24T11:37:37Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
