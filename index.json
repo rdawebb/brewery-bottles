@@ -11010,8 +11010,8 @@
       "image": "hugo",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "d4d6ee47c5aa2e991b45dcfdbd7cb45577c930c940f420fc70cf5dee50605fa8",
-      "source_url": "https://github.com/gohugoio/hugo/archive/refs/tags/v0.173.0.tar.gz",
+      "sha256": "75c8d494a427a0e5eb5fe5dd674d5f822da142c5571c97da09acbec8132ff526",
+      "source_url": "https://github.com/gohugoio/hugo/archive/refs/tags/v0.173.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -11025,12 +11025,12 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-26-g31cc2ee",
+        "homebrew_version": "7.0.22-120-gc1dac1d",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797952227
+        "source_modified_time": 1798117470
       },
-      "version": "0.173.0"
+      "version": "0.173.1"
     },
     "hyperfine": {
       "cellar": ":any_skip_relocation",
@@ -31217,7 +31217,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-24T21:26:35Z",
+  "generated_at": "2026-12-24T21:30:20Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
