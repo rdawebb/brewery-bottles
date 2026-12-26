@@ -1,5 +1,5 @@
 {
-  "bottle_count": 335,
+  "bottle_count": 336,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -431,6 +431,33 @@
         "source_modified_time": 1795119570
       },
       "version": "4.1.1"
+    },
+    "age": {
+      "cellar": ":any_skip_relocation",
+      "image": "age",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "35b19bc97bb647489cd347ad766734b74618a85ee38c598bcf9bb30b263e4048",
+      "source_url": "https://github.com/FiloSottile/age/archive/refs/tags/v1.4.0.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-153-g7b69e9a",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1796133595
+      },
+      "version": "1.4.0"
     },
     "aklomp-base64": {
       "cellar": ":any",
@@ -31217,7 +31244,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-25T13:09:23Z",
+  "generated_at": "2026-12-26T11:07:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
