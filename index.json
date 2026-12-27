@@ -6820,8 +6820,8 @@
       "image": "frei0r",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "0b31cbeb9d39fe2cf2173d829ca6972948cf5cc4b04f9a79d1bcde700724c575",
-      "source_url": "https://github.com/dyne/frei0r/archive/refs/tags/v3.9.1.tar.gz",
+      "sha256": "15335ffecf1efbf4b4ac8ea87bd25c7d3920daa1ec399591a0bd3f3e48b6266e",
+      "source_url": "https://github.com/dyne/frei0r/archive/refs/tags/v3.9.2.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -6838,12 +6838,12 @@
           "lib/pkgconfig/frei0r.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-48-g7dfc431",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797155860
+        "source_modified_time": 1798149338
       },
-      "version": "3.9.1"
+      "version": "3.9.2"
     },
     "fribidi": {
       "cellar": ":any",
@@ -31244,7 +31244,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-26T11:07:50Z",
+  "generated_at": "2026-12-27T11:20:02Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
