@@ -22502,8 +22502,8 @@
       "image": "pipenv",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "d2d1c9f9f7d4d8581580bd58667974d99028135d439eaf3551c0d4e53fd4864d",
-      "source_url": "https://files.pythonhosted.org/packages/93/1d/5614e4a15c39eca43afc47759f7bf97701a7f1f7c258e47807c08dfd5d9c/pipenv-2026.17.3.tar.gz",
+      "sha256": "a24e96380be291ed1e4172788251e2ac71c9c6e813a2d98e7cfc08e61cfcb03d",
+      "source_url": "https://files.pythonhosted.org/packages/92/1d/929e1e127ff50fc398483d18a936dfb6a615555dfe18a3c67fb591a76200/pipenv-2026.17.4.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -22525,7 +22525,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-188-g6678640",
+        "homebrew_version": "7.0.22-207-gb74f232",
         "linkage_files": [],
         "runtime_dependencies": [
           {
@@ -22590,9 +22590,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -22611,9 +22611,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1798199508
+        "source_modified_time": 1798283833
       },
-      "version": "2026.17.3"
+      "version": "2026.17.4"
     },
     "pipx": {
       "cellar": ":any_skip_relocation",
@@ -31631,7 +31631,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T13:48:43Z",
+  "generated_at": "2026-12-27T14:01:12Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
