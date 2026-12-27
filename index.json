@@ -1035,8 +1035,8 @@
       "image": "asdf",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "fcc4eace61f238d913591986320727e659b074c766c6c49e970729a5f17f9e8a",
-      "source_url": "https://github.com/asdf-vm/asdf/archive/refs/tags/v0.20.2.tar.gz",
+      "sha256": "b20e39e0d45cbf4d8d14b935be84a047ebfcdcc0320e3ae27b6e06d41fd204c8",
+      "source_url": "https://github.com/asdf-vm/asdf/archive/refs/tags/v0.20.3.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1046,16 +1046,16 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1790087297
+        "source_modified_time": 1798124540
       },
-      "version": "0.20.2"
+      "version": "0.20.3"
     },
     "ast-grep": {
       "cellar": ":any_skip_relocation",
@@ -31391,7 +31391,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:34:38Z",
+  "generated_at": "2026-12-27T11:36:30Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
