@@ -14116,8 +14116,8 @@
       "image": "libngtcp2",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "325fcc1a91def2de1cbebe5f9f156752eb976ca0ca2942c64ea48c434b7ba767",
-      "source_url": "https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.0/ngtcp2-1.27.0.tar.xz",
+      "sha256": "17956c7c32c47e807ff5375b740ca1675c676a956ba1e99cc7deba50f745a89f",
+      "source_url": "https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.1/ngtcp2-1.27.1.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -14134,14 +14134,14 @@
           "lib/pkgconfig/libngtcp2_crypto_ossl.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-200-gf629e4d",
+        "homebrew_version": "7.0.22-224-gc73a9bb",
         "linkage_files": [
           "lib/libngtcp2.16.dylib",
           "lib/libngtcp2_crypto_ossl.0.dylib"
         ],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -14158,9 +14158,9 @@
             "version": "4.1.1"
           }
         ],
-        "source_modified_time": 1797756644
+        "source_modified_time": 1798373444
       },
-      "version": "1.27.0"
+      "version": "1.27.1"
     },
     "libomp": {
       "cellar": ":any",
@@ -31631,7 +31631,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T14:01:12Z",
+  "generated_at": "2026-12-27T20:46:56Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
