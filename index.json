@@ -6565,7 +6565,7 @@
       "image": "flyctl",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "459888094a3fc4304463ee1540a9a9f7bbcd7e85a8660216ecb66d542cca8429",
+      "sha256": "6e4f19ddf471d811855dfeeec5a4af99fc83265a72101def38c42efdbf45c9c8",
       "source_url": "https://github.com/superfly/flyctl.git",
       "tab": {
         "arch": "x86_64",
@@ -6580,15 +6580,15 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-86-g3879f06",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [],
         "runtime_dependencies": [],
         "source": {
-          "scm_revision": "a22b14eee212b1b863a17b8727159f5fbd3dad32"
+          "scm_revision": "0981b87b488941b0267b29c861ad3d97661267fb"
         },
-        "source_modified_time": 1798047221
+        "source_modified_time": 1798133086
       },
-      "version": "0.5.41"
+      "version": "0.5.42"
     },
     "fmt": {
       "cellar": ":any",
@@ -31430,7 +31430,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:59:24Z",
+  "generated_at": "2026-12-27T12:01:53Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
