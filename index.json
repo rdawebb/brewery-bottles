@@ -1,5 +1,5 @@
 {
-  "bottle_count": 339,
+  "bottle_count": 340,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -3718,6 +3718,48 @@
         "source_modified_time": 1783373749
       },
       "version": "1.17.0"
+    },
+    "colima": {
+      "cellar": ":any_skip_relocation",
+      "image": "colima",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "4e6a18573b05f3bd44073402ac212e952c54ac954668ad03ac5b532b607694d6",
+      "source_url": "https://github.com/abiosoft/colima.git",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "sh.brew.colima.plist",
+          "sh.brew.colima.service"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-188-g6678640",
+        "linkage_files": [],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "lima",
+            "pkg_version": "2.3.2",
+            "revision": 0,
+            "version": "2.3.2"
+          }
+        ],
+        "source": {
+          "scm_revision": "00f6c297e92a82c04a4ab507db0a61435650d7e8"
+        },
+        "source_modified_time": 1780589488
+      },
+      "version": "0.10.3"
     },
     "composer": {
       "cellar": ":any_skip_relocation",
@@ -31349,7 +31391,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:21:17Z",
+  "generated_at": "2026-12-27T11:26:53Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
