@@ -11247,8 +11247,8 @@
       "image": "imagemagick",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "04805b9ac9cde4f0d3a5d2560c9b6f9b7b0f6c043d4d2fad2194f4aa6bd894bb",
-      "source_url": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38.tar.xz",
+      "sha256": "db02d2f9dd8629a41dc8dbcdba3d41e5ef08610bca7e3875dc57eadd91751ec1",
+      "source_url": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -11261,7 +11261,7 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "bin/Magick++-config",
@@ -11428,7 +11428,7 @@
           "share/man/man1/stream.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-51-g386b59f",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [
           "bin/magick",
           "lib/ImageMagick/modules-Q16HDRI/coders/aai.so",
@@ -11595,9 +11595,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "jpeg-turbo",
-            "pkg_version": "3.2.1",
+            "pkg_version": "3.2.2",
             "revision": 0,
-            "version": "3.2.1"
+            "version": "3.2.2"
           },
           {
             "compatibility_version": 1,
@@ -11714,9 +11714,9 @@
             "version": "2.20"
           }
         ],
-        "source_modified_time": 1797187967
+        "source_modified_time": 1798230605
       },
-      "version": "7.1.2-38"
+      "version": "7.1.2-39"
     },
     "iperf3": {
       "cellar": ":any",
@@ -31430,7 +31430,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:56:03Z",
+  "generated_at": "2026-12-27T11:56:40Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
