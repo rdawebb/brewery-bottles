@@ -12709,8 +12709,8 @@
       "image": "lazygit",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "a7d9273bfc828739f7f86605eef1e7e56ab3bbdd6281e7250ee7e4b4ab52f0e9",
-      "source_url": "https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.68.0.tar.gz",
+      "sha256": "1507353839baa4dea0d0fdc9bd109a43d82f1670bbc094314ae2a6a705c6fdb1",
+      "source_url": "https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.69.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -12720,16 +12720,16 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-36-g9e3fd98",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797088861
+        "source_modified_time": 1798205945
       },
-      "version": "0.68.0"
+      "version": "0.69.0"
     },
     "lcov": {
       "cellar": ":any_skip_relocation",
@@ -31391,7 +31391,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:31:34Z",
+  "generated_at": "2026-12-27T11:32:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
