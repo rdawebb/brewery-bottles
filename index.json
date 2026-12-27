@@ -22261,8 +22261,8 @@
       "image": "pipenv",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "28d9d6ea7fde36d3d64300bb93f50132b88589563b54ac5f20c1023a67607c43",
-      "source_url": "https://files.pythonhosted.org/packages/2c/ac/a0ec4a96364be3822a170700d11efc9a6a4dc9c6a121e6e7295755b4024b/pipenv-2026.14.5.tar.gz",
+      "sha256": "d2d1c9f9f7d4d8581580bd58667974d99028135d439eaf3551c0d4e53fd4864d",
+      "source_url": "https://files.pythonhosted.org/packages/93/1d/5614e4a15c39eca43afc47759f7bf97701a7f1f7c258e47807c08dfd5d9c/pipenv-2026.17.3.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -22284,11 +22284,11 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-120-gc1dac1d",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -22370,9 +22370,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1798023646
+        "source_modified_time": 1798199508
       },
-      "version": "2026.14.5"
+      "version": "2026.17.3"
     },
     "pipx": {
       "cellar": ":any_skip_relocation",
@@ -31391,7 +31391,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:34:17Z",
+  "generated_at": "2026-12-27T11:34:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
