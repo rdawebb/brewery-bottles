@@ -1,5 +1,5 @@
 {
-  "bottle_count": 341,
+  "bottle_count": 342,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -13687,6 +13687,46 @@
         "source_modified_time": 1793014550
       },
       "version": "1.23.7"
+    },
+    "libimobiledevice-glue": {
+      "cellar": ":any",
+      "image": "libimobiledevice-glue",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "26f52c3a2c3fdb1f6d94a581a304406e1b395b7e212a20c5ce724c52a44bba7e",
+      "source_url": "https://github.com/libimobiledevice/libimobiledevice-glue/releases/download/1.3.3/libimobiledevice-glue-1.3.3.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libimobiledevice-glue-1.0.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-188-g6678640",
+        "linkage_files": [
+          "lib/libimobiledevice-glue-1.0.0.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "compatibility_version": 2,
+            "declared_directly": true,
+            "full_name": "libplist",
+            "pkg_version": "2.9.1",
+            "revision": 0,
+            "version": "2.9.1"
+          }
+        ],
+        "source_modified_time": 1791163274
+      },
+      "version": "1.3.3"
     },
     "libksba": {
       "cellar": ":any",
@@ -31430,7 +31470,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T12:01:53Z",
+  "generated_at": "2026-12-27T12:02:46Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
