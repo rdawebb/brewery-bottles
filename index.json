@@ -29837,8 +29837,8 @@
       "image": "vim",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "f87ae519befe78987f412d74f62982503df295abc2f42ee6524be5122a090a80",
-      "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1584.tar.gz",
+      "sha256": "4b46d818c4d38777f30bd9e1ec97b29f199a998b81192e0f203c9970978a0796",
+      "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1600.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -29925,19 +29925,18 @@
           "share/man/tr.UTF-8/man1/vimtutor.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-68-gda1cf1c",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [
           "bin/vim"
         ],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libsodium",
-            "pkg_version": "1.0.22",
+            "pkg_version": "1.0.23",
             "revision": 0,
-            "version": "1.0.22"
+            "version": "1.0.23"
           },
           {
             "bottle_rebuild": 0,
@@ -29982,9 +29981,9 @@
             "version": "1.0"
           }
         ],
-        "source_modified_time": 1798046513
+        "source_modified_time": 1798214726
       },
-      "version": "9.2.1584"
+      "version": "9.2.1600"
     },
     "virtualenv": {
       "cellar": ":any_skip_relocation",
@@ -31391,7 +31390,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:49:38Z",
+  "generated_at": "2026-12-27T11:51:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
