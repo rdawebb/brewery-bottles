@@ -22766,8 +22766,8 @@
       "image": "pnpm",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "9bc6071fd35d20448543f447c25de73a3f70f7cf42b56be10604825d691b58d3",
-      "source_url": "https://github.com/pnpm/pnpm/archive/refs/tags/v12.30.1.tar.gz",
+      "sha256": "a352aff2231b3d78f14e11b638760961203c66ff1cc614c74d89c8b1d13e782a",
+      "source_url": "https://github.com/pnpm/pnpm/archive/refs/tags/v12.31.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -22777,7 +22777,7 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "bin/pn",
@@ -22785,12 +22785,12 @@
           "bin/pnx"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-178-g8818766",
+        "homebrew_version": "7.0.22-188-g6678640",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797492596
+        "source_modified_time": 1798158219
       },
-      "version": "12.30.1"
+      "version": "12.31.0"
     },
     "poetry": {
       "cellar": ":any",
@@ -31631,7 +31631,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T12:22:22Z",
+  "generated_at": "2026-12-27T12:36:03Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
