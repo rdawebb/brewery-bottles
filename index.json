@@ -1,5 +1,5 @@
 {
-  "bottle_count": 336,
+  "bottle_count": 337,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -14802,6 +14802,37 @@
         "source_modified_time": 1797970626
       },
       "version": "4.9.9"
+    },
+    "libsodium": {
+      "cellar": ":any",
+      "image": "libsodium",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "893f6760af5c09255d188eefd3b0a46b3793ae67f0552982b9e432f3e7a6bdef",
+      "source_url": "https://download.libsodium.org/libsodium/releases/libsodium-1.0.23.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libsodium.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-188-g6678640",
+        "linkage_files": [
+          "lib/libsodium.26.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1797870479
+      },
+      "version": "1.0.23"
     },
     "libssh": {
       "cellar": ":any",
@@ -31244,7 +31275,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:20:02Z",
+  "generated_at": "2026-12-27T11:20:10Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
