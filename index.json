@@ -1,5 +1,5 @@
 {
-  "bottle_count": 338,
+  "bottle_count": 339,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -14126,6 +14126,40 @@
         "source_modified_time": 1792950923
       },
       "version": "7.387.0"
+    },
+    "libplist": {
+      "cellar": ":any",
+      "image": "libplist",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "1e93e2d611ba02f6e9fae0e7c6a28655960ac0e0e6ef9c06b88912288e3b7a25",
+      "source_url": "https://github.com/libimobiledevice/libplist/releases/download/2.9.1/libplist-2.9.1.tar.bz2",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libplist++-2.0.pc",
+          "lib/pkgconfig/libplist-2.0.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-188-g6678640",
+        "linkage_files": [
+          "bin/plistutil",
+          "lib/libplist++-2.0.12.dylib",
+          "lib/libplist-2.0.12.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1798337283
+      },
+      "version": "2.9.1"
     },
     "libpng": {
       "cellar": ":any",
@@ -31315,7 +31349,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T11:21:08Z",
+  "generated_at": "2026-12-27T11:21:17Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
