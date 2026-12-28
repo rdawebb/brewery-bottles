@@ -27708,8 +27708,8 @@
       "image": "rust",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "fff58ed08276ce0b211c3a3b62483a4cb55b9c5791f19d063f6733c9d6546052",
-      "source_url": "https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.gz",
+      "sha256": "0520fef71431933644fc03f1031a1a054e09995d7479d6ea94ab78788da736ac",
+      "source_url": "https://static.rust-lang.org/dist/rustc-1.101.0-src.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -27717,13 +27717,13 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.17-35-gf6daa52",
+        "homebrew_version": "7.0.22-224-gc73a9bb",
         "linkage_files": [
           "bin/cargo",
           "bin/cargo-clippy",
@@ -27731,26 +27731,26 @@
           "bin/rustc",
           "bin/rustdoc",
           "bin/rustfmt",
-          "lib/librustc_driver-fd8110a7e4b28ca9.dylib",
+          "lib/librustc_driver-b69a387ccb1c05b2.dylib",
           "libexec/rust-analyzer-proc-macro-srv"
         ],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
-            "pkg_version": "2026-11-05",
+            "pkg_version": "2026-12-03",
             "revision": 0,
-            "version": "2026-11-05"
+            "version": "2026-12-03"
           },
           {
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "openssl@4",
-            "pkg_version": "4.1.0",
+            "pkg_version": "4.1.1",
             "revision": 0,
-            "version": "4.1.0"
+            "version": "4.1.1"
           },
           {
             "compatibility_version": 1,
@@ -27761,36 +27761,36 @@
             "version": "1.11.1"
           },
           {
-            "compatibility_version": 2,
+            "compatibility_version": 3,
             "declared_directly": false,
             "full_name": "llhttp",
-            "pkg_version": "9.4.4",
+            "pkg_version": "9.5.0",
             "revision": 0,
-            "version": "9.4.4"
+            "version": "9.5.0"
           },
           {
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libgit2",
-            "pkg_version": "1.9.7_2",
-            "revision": 2,
-            "version": "1.9.7"
+            "pkg_version": "1.9.8",
+            "revision": 0,
+            "version": "1.9.8"
           },
           {
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "xz",
-            "pkg_version": "5.8.4",
+            "pkg_version": "5.8.5",
             "revision": 0,
-            "version": "5.8.4"
+            "version": "5.8.5"
           },
           {
             "compatibility_version": 1,
@@ -27801,20 +27801,20 @@
             "version": "1.6.0"
           },
           {
-            "compatibility_version": 6,
+            "compatibility_version": 7,
             "declared_directly": false,
             "full_name": "z3",
-            "pkg_version": "5.4.1",
+            "pkg_version": "5.5.0",
             "revision": 0,
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "compatibility_version": 2,
             "declared_directly": true,
             "full_name": "llvm",
-            "pkg_version": "23.1.6",
+            "pkg_version": "23.1.8",
             "revision": 0,
-            "version": "23.1.6"
+            "version": "23.1.8"
           },
           {
             "compatibility_version": 3,
@@ -27836,14 +27836,14 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "sqlite",
-            "pkg_version": "3.54.1",
+            "pkg_version": "3.55.0",
             "revision": 0,
-            "version": "3.54.1"
+            "version": "3.55.0"
           }
         ],
-        "source_modified_time": 1795618288
+        "source_modified_time": 1797975818
       },
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     "rustup": {
       "cellar": ":any",
@@ -31631,7 +31631,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-27T22:29:42Z",
+  "generated_at": "2026-12-28T00:41:14Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
