@@ -6626,8 +6626,8 @@
       "image": "fontconfig",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "2c2e00634e746156e18f6764690586272aa0ac3a600c25e14240d07aa77adf79",
-      "source_url": "https://gitlab.freedesktop.org/fontconfig/fontconfig/-/archive/2.18.4/fontconfig-2.18.4.tar.gz",
+      "sha256": "1e79bae6ba88e2471adba69154d58ae41edf4406ffb99dfb1bccc4650eaa2b02",
+      "source_url": "https://gitlab.freedesktop.org/api/v4/projects/890/packages/generic/fontconfig/2.19.0/fontconfig-2.19.0.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -6637,15 +6637,16 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
+          ".bottle/etc/fonts/conf.d/README",
           "lib/pkgconfig/fontconfig.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.22-224-gc73a9bb",
         "linkage_files": [
           "bin/fc-cache",
           "bin/fc-cat",
@@ -6709,9 +6710,9 @@
             "version": "1.0"
           }
         ],
-        "source_modified_time": 1795002783
+        "source_modified_time": 1798363776
       },
-      "version": "2.18.4"
+      "version": "2.19.0"
     },
     "freetds": {
       "cellar": "/usr/local/Cellar",
@@ -31631,7 +31632,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-28T00:41:14Z",
+  "generated_at": "2026-12-28T00:51:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
