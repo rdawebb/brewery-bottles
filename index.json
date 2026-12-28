@@ -28358,8 +28358,8 @@
       "image": "simdjson",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "a6c7bc1231476b8125fc1dea67760b8003fd71205913563362a5bc6f4983f01a",
-      "source_url": "https://github.com/simdjson/simdjson/archive/refs/tags/v5.5.0.tar.gz",
+      "sha256": "ed9a1a33d6fc8e82b08b6e80f6917772898e992d69c5e450495a9fb9fd00a022",
+      "source_url": "https://github.com/simdjson/simdjson/archive/refs/tags/v5.6.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -28375,14 +28375,14 @@
           "lib/pkgconfig/simdjson.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-2-g2717f3d",
+        "homebrew_version": "7.0.22-244-ge6713d7",
         "linkage_files": [
-          "lib/libsimdjson.40.0.0.dylib"
+          "lib/libsimdjson.41.0.0.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1797777981
+        "source_modified_time": 1798318432
       },
-      "version": "5.5.0"
+      "version": "5.6.0"
     },
     "simdutf": {
       "cellar": ":any",
@@ -31676,7 +31676,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-28T13:36:58Z",
+  "generated_at": "2026-12-28T13:38:47Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
