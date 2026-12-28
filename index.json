@@ -1,5 +1,5 @@
 {
-  "bottle_count": 345,
+  "bottle_count": 346,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -30859,6 +30859,33 @@
       },
       "version": "3.0.0"
     },
+    "xctesthtmlreport": {
+      "cellar": ":any_skip_relocation",
+      "image": "xctesthtmlreport",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "4cbf74c1b412809a1515883c42fb65a4fcb8310a3260b379f2b07545965b3b13",
+      "source_url": "https://github.com/XCTestHTMLReport/XCTestHTMLReport/archive/refs/tags/v4.0.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.22-244-ge6713d7",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1797305491
+      },
+      "version": "4.0.1"
+    },
     "xorgproto": {
       "cellar": ":any_skip_relocation",
       "image": "xorgproto",
@@ -31676,7 +31703,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-28T13:38:47Z",
+  "generated_at": "2026-12-28T13:41:36Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
