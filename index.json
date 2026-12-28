@@ -19347,8 +19347,8 @@
       "cellar": ":any",
       "image": "node/22",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "ed866d1c6a16fda43ac1d02dd2921691262a93ac7fff8eb2bbad4c298502656d",
+      "revision": 2,
+      "sha256": "e9dea93e137c0acbb541474f22b5f1f59ccd94a66416c0f5254c2b12f37e6d18",
       "source_url": "https://nodejs.org/dist/v22.24.0/node-v22.24.0.tar.xz",
       "tab": {
         "arch": "x86_64",
@@ -19365,7 +19365,7 @@
           "include/node/config.gypi"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-2-g2717f3d",
+        "homebrew_version": "7.0.22-244-ge6713d7",
         "linkage_files": [
           "bin/node",
           "lib/libnode.127.dylib"
@@ -19420,7 +19420,7 @@
             "version": "1.53.0"
           },
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -19437,12 +19437,12 @@
             "version": "3.5.10"
           },
           {
-            "compatibility_version": 6,
+            "compatibility_version": 7,
             "declared_directly": true,
             "full_name": "simdjson",
-            "pkg_version": "5.5.0",
+            "pkg_version": "5.6.0",
             "revision": 0,
-            "version": "5.5.0"
+            "version": "5.6.0"
           },
           {
             "compatibility_version": 1,
@@ -19473,9 +19473,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -31702,7 +31702,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-28T13:54:45Z",
+  "generated_at": "2026-12-28T16:49:30Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
