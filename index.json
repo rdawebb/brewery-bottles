@@ -18445,8 +18445,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "netpbm",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "7c8f10b06546351134bd39ccf08fe8ce6992a653b55c08b0242723246df5e71b",
+      "revision": 1,
+      "sha256": "1678360a60643c17d7569240118a451e16e8b649d385aa28fd7eb08130d242ff",
       "source_url": "https://downloads.sourceforge.net/project/netpbm/super_stable/10.86.51/netpbm-10.86.51.tgz",
       "tab": {
         "arch": "x86_64",
@@ -18457,16 +18457,16 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "include/netpbm/pm_config.h",
           "lib/pkgconfig/netpbm.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-110-g80d61bb",
+        "homebrew_version": "7.0.22-244-ge6713d7",
         "linkage_files": [
           "bin/411toppm",
           "bin/asciitopgm",
@@ -18803,18 +18803,17 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "jpeg-turbo",
-            "pkg_version": "3.2.1",
+            "pkg_version": "3.2.2",
             "revision": 0,
-            "version": "3.2.1"
+            "version": "3.2.2"
           },
           {
-            "bottle_rebuild": 0,
-            "compatibility_version": 1,
+            "compatibility_version": 2,
             "declared_directly": true,
             "full_name": "jasper",
-            "pkg_version": "4.2.9",
+            "pkg_version": "4.3.0",
             "revision": 0,
-            "version": "4.2.9"
+            "version": "4.3.0"
           },
           {
             "compatibility_version": 1,
@@ -18852,9 +18851,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -31703,7 +31702,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-28T13:41:36Z",
+  "generated_at": "2026-12-28T13:45:13Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
