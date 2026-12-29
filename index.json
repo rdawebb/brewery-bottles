@@ -18556,9 +18556,9 @@
       "cellar": "/usr/local/Cellar",
       "image": "netpbm",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "1678360a60643c17d7569240118a451e16e8b649d385aa28fd7eb08130d242ff",
-      "source_url": "https://downloads.sourceforge.net/project/netpbm/super_stable/10.86.51/netpbm-10.86.51.tgz",
+      "revision": 0,
+      "sha256": "85d418f765210854523431ab949db2c583e13302b6681e8f78248180b9f47288",
+      "source_url": "https://downloads.sourceforge.net/project/netpbm/super_stable/10.86.52/netpbm-10.86.52.tgz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -18577,7 +18577,7 @@
           "lib/pkgconfig/netpbm.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-244-ge6713d7",
+        "homebrew_version": "7.0.23-28-gd6042f0",
         "linkage_files": [
           "bin/411toppm",
           "bin/asciitopgm",
@@ -18983,9 +18983,9 @@
             "version": "4.7.2"
           }
         ],
-        "source_modified_time": 1790613685
+        "source_modified_time": 1798514073
       },
-      "version": "10.86.51"
+      "version": "10.86.52"
     },
     "nginx": {
       "cellar": "/usr/local/Cellar",
@@ -31809,7 +31809,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T12:38:23Z",
+  "generated_at": "2026-12-29T12:41:09Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
