@@ -22952,8 +22952,8 @@
       "image": "poetry",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "0ebcab68be221c258074f1a16d34e80ba98b76fa5eb985723cf0a1ad32c360d6",
-      "source_url": "https://files.pythonhosted.org/packages/26/3e/f559134c8945bf22593ef76947faab4c279c51024a6f52a4ac98dd504c5f/poetry-2.5.3.tar.gz",
+      "sha256": "7559ed4b3d0d553cfba14f8e5f1602f089e8ee35b92552f9c1828f6ad6f701ef",
+      "source_url": "https://files.pythonhosted.org/packages/60/c8/76fdae8b75b9b2596c8e768d2036e8c1a6613aff8a29ca2003bb5adc0fd5/poetry-2.5.4.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -22963,7 +22963,7 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "libexec/bin/doesitcache",
@@ -22986,7 +22986,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.24-18-g5bcb881",
         "linkage_files": [
           "libexec/lib/python3.15/site-packages/dulwich/_diff_tree.cpython-315-darwin.so",
           "libexec/lib/python3.15/site-packages/dulwich/_objects.cpython-315-darwin.so",
@@ -22994,7 +22994,7 @@
         ],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -23072,9 +23072,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -23093,9 +23093,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1796747212
+        "source_modified_time": 1798458459
       },
-      "version": "2.5.3"
+      "version": "2.5.4"
     },
     "poppler": {
       "cellar": "/usr/local/Cellar",
@@ -31809,7 +31809,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T22:26:12Z",
+  "generated_at": "2026-12-29T22:45:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
