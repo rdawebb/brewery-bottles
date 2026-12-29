@@ -30104,8 +30104,8 @@
       "image": "vapoursynth",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "afc226565eb3b0b36fdea2cc24a077b418f478cf2355191d4b2c3282ee5ca51a",
-      "source_url": "https://files.pythonhosted.org/packages/25/2e/1a5cb192ce26077c5afe9056a11b3a2d936c4e413b4fec5eee74d45bdb01/vapoursynth-82.tar.gz",
+      "sha256": "2061a552705bbf028506433ac9f2891f34a7b5f0acee75c3b6cdebdf6cc2e872",
+      "source_url": "https://files.pythonhosted.org/packages/e4/9d/b6cd6efdcb337aacd3a18726a9f9dd2b82c58434caf50826378de81960da/vapoursynth-83.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -30115,7 +30115,7 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "libexec/bin/vapoursynth",
@@ -30124,7 +30124,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.23-12-gc2f1faf",
         "linkage_files": [
           "libexec/lib/python3.15/site-packages/vapoursynth/libvapoursynth.4.dylib",
           "libexec/lib/python3.15/site-packages/vapoursynth/libvsscript.dylib",
@@ -30132,7 +30132,7 @@
         ],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -30184,9 +30184,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -30214,9 +30214,9 @@
             "version": "3.0.6"
           }
         ],
-        "source_modified_time": 1793563780
+        "source_modified_time": 1798404010
       },
-      "version": "82"
+      "version": "83"
     },
     "vim": {
       "cellar": "/usr/local/Cellar",
@@ -31803,7 +31803,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T02:59:17Z",
+  "generated_at": "2026-12-29T02:59:42Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
