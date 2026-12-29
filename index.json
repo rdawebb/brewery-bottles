@@ -30937,7 +30937,7 @@
       "image": "xcresultparser",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "66cf06d2f6a6101e502609f82fed5012dfcacc86c4bf4047535d3a971eaf0ac7",
+      "sha256": "8a1a18cfaaf11821171b1be535a019106b793bf9f66867dc62e01647b345e177",
       "source_url": "https://github.com/a7ex/xcresultparser/archive/refs/tags/3.0.0.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -30952,7 +30952,7 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.23-12-gc2f1faf",
         "linkage_files": [],
         "runtime_dependencies": [],
         "source_modified_time": 1795383292
@@ -31803,7 +31803,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T02:47:05Z",
+  "generated_at": "2026-12-29T02:52:03Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
