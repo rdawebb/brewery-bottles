@@ -30228,8 +30228,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "vim",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "324893112462e0fff6b1d2ce9ca533f5216537ca271da5ffc421350e56550314",
+      "revision": 1,
+      "sha256": "15e35bde56502dfbc178ccac40bbf666d04ac6f47424f07394c0fe6a42273253",
       "source_url": "https://github.com/vim/vim/archive/refs/tags/v9.2.1611.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -30317,7 +30317,7 @@
           "share/man/tr.UTF-8/man1/vimtutor.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-244-ge6713d7",
+        "homebrew_version": "7.0.23-12-gc2f1faf",
         "linkage_files": [
           "bin/vim"
         ],
@@ -31809,7 +31809,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T03:55:16Z",
+  "generated_at": "2026-12-29T04:17:46Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
