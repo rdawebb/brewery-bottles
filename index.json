@@ -19597,8 +19597,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "node/24",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "af09337ea11f6fe66caef26b19657113cf9a67d10fad8c85178db896413a0034",
+      "revision": 2,
+      "sha256": "4d300d5856d1b8fbc34d68b9cfa6371722fe6a8d746f3916fdf4ebf72d13a8df",
       "source_url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0.tar.xz",
       "tab": {
         "arch": "x86_64",
@@ -19617,7 +19617,7 @@
           "include/node/config.gypi"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-2-g2717f3d",
+        "homebrew_version": "7.0.23-12-gc2f1faf",
         "linkage_files": [
           "bin/node",
           "lib/libnode.137.dylib"
@@ -19672,7 +19672,7 @@
             "version": "1.20.0"
           },
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -19692,9 +19692,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libngtcp2",
-            "pkg_version": "1.27.0",
+            "pkg_version": "1.27.1",
             "revision": 0,
-            "version": "1.27.0"
+            "version": "1.27.1"
           },
           {
             "compatibility_version": 1,
@@ -19705,12 +19705,12 @@
             "version": "1.53.0"
           },
           {
-            "compatibility_version": 6,
+            "compatibility_version": 7,
             "declared_directly": true,
             "full_name": "simdjson",
-            "pkg_version": "5.5.0",
+            "pkg_version": "5.6.0",
             "revision": 0,
-            "version": "5.5.0"
+            "version": "5.6.0"
           },
           {
             "compatibility_version": 1,
@@ -19741,9 +19741,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -31803,7 +31803,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T03:00:18Z",
+  "generated_at": "2026-12-29T03:11:15Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
