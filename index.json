@@ -16847,8 +16847,8 @@
       "image": "maturin",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "3354f6c68e069b76f4e8e48936bb4f83313c7ae8cbc4ecb5e0cd377b17a5064a",
-      "source_url": "https://github.com/PyO3/maturin/archive/refs/tags/v1.17.1.tar.gz",
+      "sha256": "84e7a19d3d13d8820b324fbaca9707d95221e1006ed968dd68fd5f2d68939aad",
+      "source_url": "https://github.com/PyO3/maturin/archive/refs/tags/v1.17.3.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -16862,7 +16862,7 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-188-g6678640",
+        "homebrew_version": "7.0.23-12-gc2f1faf",
         "linkage_files": [
           "bin/maturin"
         ],
@@ -16876,9 +16876,9 @@
             "version": "5.8.5"
           }
         ],
-        "source_modified_time": 1798214555
+        "source_modified_time": 1798480109
       },
-      "version": "1.17.1"
+      "version": "1.17.3"
     },
     "merve": {
       "cellar": ":any",
@@ -31733,7 +31733,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T00:54:33Z",
+  "generated_at": "2026-12-29T00:56:27Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
