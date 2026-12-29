@@ -27423,8 +27423,8 @@
       "image": "rsync",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ce2bced9281df916c9ac4be9844c243d313a5611c928b91727b5de771eab7cca",
-      "source_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz",
+      "sha256": "b56404231e266a40a9d735199a720346a21a5bb4a1667156655786177a25ddec",
+      "source_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -27434,11 +27434,11 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-188-g72d3935",
+        "homebrew_version": "7.0.23-12-gc2f1faf",
         "linkage_files": [
           "bin/rsync"
         ],
@@ -27480,12 +27480,12 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -27535,9 +27535,9 @@
             "version": "1.6.0"
           }
         ],
-        "source_modified_time": 1793740133
+        "source_modified_time": 1798484610
       },
-      "version": "3.5.2"
+      "version": "3.5.3"
     },
     "rtk": {
       "cellar": ":any_skip_relocation",
@@ -31733,7 +31733,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T00:47:37Z",
+  "generated_at": "2026-12-29T00:49:02Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
