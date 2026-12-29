@@ -1931,8 +1931,8 @@
       "image": "awscli",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "8126bbb32bf0cc7b8f05085ed24a1f5d501f1e3727bcc60e22fbf19d122da8f2",
-      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.44.8.tar.gz",
+      "sha256": "cc0f2dfee59a96dadabf3214538dceb4b503979f1301b21ee2c518be37643fce",
+      "source_url": "https://github.com/aws/aws-cli/archive/refs/tags/2.44.9.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1965,7 +1965,7 @@
           "libexec/pyvenv.cfg"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-86-g3879f06",
+        "homebrew_version": "7.0.23-12-gc2f1faf",
         "linkage_files": [
           "libexec/lib/python3.15/site-packages/_awscrt.abi3-darwin.so"
         ],
@@ -1979,7 +1979,7 @@
             "version": "1.0.8"
           },
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -2119,9 +2119,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -2140,9 +2140,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1798052620
+        "source_modified_time": 1798484908
       },
-      "version": "2.44.8"
+      "version": "2.44.9"
     },
     "azcopy": {
       "cellar": ":any_skip_relocation",
@@ -31733,7 +31733,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-29T00:49:02Z",
+  "generated_at": "2026-12-29T00:50:16Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
