@@ -1,5 +1,5 @@
 {
-  "bottle_count": 349,
+  "bottle_count": 350,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -13215,6 +13215,37 @@
         "source_modified_time": 1782266152
       },
       "version": "0.17.5"
+    },
+    "libblkid": {
+      "cellar": ":any",
+      "image": "libblkid",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "bcace5ac298ad22b402374cd89612bddd7ed4a0115fc4dc837b8c2a6b6d50ccb",
+      "source_url": "https://mirrors.edge.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/blkid.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.24-41-g511a86e",
+        "linkage_files": [
+          "lib/libblkid.1.dylib"
+        ],
+        "runtime_dependencies": [],
+        "source_modified_time": 1789987189
+      },
+      "version": "2.42.4"
     },
     "libcbor": {
       "cellar": ":any",
@@ -31809,7 +31840,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-30T00:03:52Z",
+  "generated_at": "2026-12-30T12:00:35Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
