@@ -28421,9 +28421,9 @@
       "cellar": ":any",
       "image": "sevenzip",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "5d9176deec5ac7e2c8f096543ff9aa8d3fb96f89db4e8298f23fcbe88ae5be0d",
-      "source_url": "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz",
+      "revision": 0,
+      "sha256": "724684feb192f8c46045615da62b30d9d8992f11a3de30bd245fd9e0901f5a6e",
+      "source_url": "https://github.com/ip7z/7zip/archive/refs/tags/26.07.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -28431,9 +28431,9 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "bin/7z",
@@ -28442,14 +28442,14 @@
           "bin/7zz"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-12-g620889d",
+        "homebrew_version": "7.0.24-62-geff6d9c",
         "linkage_files": [
           "libexec/7z.so"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1794050520
+        "source_modified_time": 1798622538
       },
-      "version": "26.06"
+      "version": "26.07"
     },
     "shaderc": {
       "cellar": ":any",
@@ -31909,7 +31909,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-30T22:14:01Z",
+  "generated_at": "2026-12-30T22:17:10Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
