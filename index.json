@@ -29659,8 +29659,8 @@
       "image": "tmux",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "89a0335748418d59093f7ab44c210332c729da7905555a9c7ae2d01e5f23ab42",
-      "source_url": "https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz",
+      "sha256": "3e12c7deab02d14f2b07073dde68f21618a9b7c7b40dd9215a7b2bd2943312ea",
+      "source_url": "https://github.com/tmux/tmux/releases/download/3.8b/tmux-3.8b.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -29668,21 +29668,21 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "share/man/man1/tmux.1"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-18-g747e68a",
+        "homebrew_version": "7.0.24-62-geff6d9c",
         "linkage_files": [
           "bin/tmux"
         ],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -29732,9 +29732,9 @@
             "version": "5.4.0"
           }
         ],
-        "source_modified_time": 1796825816
+        "source_modified_time": 1798629950
       },
-      "version": "3.8a"
+      "version": "3.8b"
     },
     "tree-sitter": {
       "cellar": ":any",
@@ -31909,7 +31909,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-30T22:13:11Z",
+  "generated_at": "2026-12-30T22:13:23Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
