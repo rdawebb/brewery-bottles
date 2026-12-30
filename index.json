@@ -29960,8 +29960,8 @@
       "cellar": "/usr/local/Cellar",
       "image": "util-linux",
       "rebuild": 0,
-      "revision": 1,
-      "sha256": "d07cf1da3ac9f75af809df7e6e7ce39a7cfe2516f35a327fa414d7708b7fefd9",
+      "revision": 2,
+      "sha256": "269454fa19093ad93b514cadcf3da784903c0a39484f9b23e1f45df2ac8374ce",
       "source_url": "https://mirrors.edge.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz",
       "tab": {
         "arch": "x86_64",
@@ -29990,8 +29990,6 @@
           "bin/uuidgen",
           "bin/uuidparse",
           "bin/whereis",
-          "lib/libblkid.1.dylib",
-          "lib/libblkid.a",
           "lib/libfdisk.1.dylib",
           "lib/libfdisk.a",
           "lib/libsmartcols.1.dylib",
@@ -30021,12 +30019,11 @@
           "xcode": "26.3"
         },
         "changed_files": [
-          "lib/pkgconfig/blkid.pc",
           "lib/pkgconfig/fdisk.pc",
           "lib/pkgconfig/smartcols.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.23-12-gc2f1faf",
+        "homebrew_version": "7.0.24-41-g511a86e",
         "linkage_files": [
           "bin/cal",
           "bin/colcrt",
@@ -30052,7 +30049,6 @@
           "bin/uuidgen",
           "bin/uuidparse",
           "bin/whereis",
-          "lib/libblkid.1.dylib",
           "lib/libfdisk.1.dylib",
           "lib/libsmartcols.1.dylib",
           "sbin/blkid",
@@ -30072,6 +30068,14 @@
           "sbin/wipefs"
         ],
         "runtime_dependencies": [
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libblkid",
+            "pkg_version": "2.42.4",
+            "revision": 0,
+            "version": "2.42.4"
+          },
           {
             "compatibility_version": 1,
             "declared_directly": true,
@@ -31840,7 +31844,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-30T12:02:33Z",
+  "generated_at": "2026-12-30T12:13:41Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
