@@ -19959,8 +19959,8 @@
       "image": "numpy",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "18278b74fb6d34b52bd75ba57f1ac8134bc713aa7c64df3a67fd57ca716107ee",
-      "source_url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+      "sha256": "76721fa710b0cca1c49ae5e29768a27ce4bc34f1dee3c90334083d547f12afa9",
+      "source_url": "https://files.pythonhosted.org/packages/fd/66/434d5e79011b6858131da5fe68ec436187e4524c5448d8b070ecfa4b7088/numpy-2.6.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -19968,9 +19968,9 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "bin/f2py",
@@ -19979,7 +19979,7 @@
           "lib/python3.15/site-packages/numpy/__config__.py"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.20-12-g620889d",
+        "homebrew_version": "7.0.24-41-g511a86e",
         "linkage_files": [
           "lib/python3.14/site-packages/numpy/_core/_multiarray_umath.cpython-314-darwin.so",
           "lib/python3.14/site-packages/numpy/linalg/_umath_linalg.cpython-314-darwin.so",
@@ -19998,13 +19998,12 @@
             "version": "6.3.0"
           },
           {
-            "bottle_rebuild": 0,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "isl",
-            "pkg_version": "0.28",
+            "pkg_version": "0.28.1",
             "revision": 0,
-            "version": "0.28"
+            "version": "0.28.1"
           },
           {
             "bottle_rebuild": 0,
@@ -20028,9 +20027,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -20060,9 +20059,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "libomp",
-            "pkg_version": "23.1.7",
+            "pkg_version": "23.1.8",
             "revision": 0,
-            "version": "23.1.7"
+            "version": "23.1.8"
           },
           {
             "bottle_rebuild": 0,
@@ -20074,9 +20073,9 @@
             "version": "0.3.34"
           }
         ],
-        "source_modified_time": 1794778353
+        "source_modified_time": 1798485239
       },
-      "version": "2.5.5"
+      "version": "2.6.0"
     },
     "ollama": {
       "cellar": ":any",
@@ -31844,7 +31843,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-30T12:13:41Z",
+  "generated_at": "2026-12-30T12:17:52Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
