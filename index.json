@@ -1,5 +1,5 @@
 {
-  "bottle_count": 350,
+  "bottle_count": 351,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -13584,6 +13584,72 @@
         "runtime_dependencies": [
           {
             "bottle_rebuild": 0,
+            "compatibility_version": 1,
+            "declared_directly": false,
+            "full_name": "ca-certificates",
+            "pkg_version": "2026-12-03",
+            "revision": 0,
+            "version": "2026-12-03"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "openssl@4",
+            "pkg_version": "4.1.1",
+            "revision": 0,
+            "version": "4.1.1"
+          },
+          {
+            "compatibility_version": 1,
+            "declared_directly": true,
+            "full_name": "libssh2",
+            "pkg_version": "1.11.1_7",
+            "revision": 7,
+            "version": "1.11.1"
+          },
+          {
+            "compatibility_version": 3,
+            "declared_directly": true,
+            "full_name": "llhttp",
+            "pkg_version": "9.5.0",
+            "revision": 0,
+            "version": "9.5.0"
+          }
+        ],
+        "source_modified_time": 1797272125
+      },
+      "version": "1.9.8"
+    },
+    "libgit2@1.9": {
+      "cellar": ":any",
+      "image": "libgit2/1.9",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "6a7129e49376077403053c479d54e30d70eaf8e3a175b363ffa76a65fef64417",
+      "source_url": "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.8.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [
+          "lib/pkgconfig/libgit2.pc"
+        ],
+        "compiler": "clang",
+        "homebrew_version": "7.0.24-62-geff6d9c",
+        "linkage_files": [
+          "bin/git2",
+          "lib/libgit2.1.9.8.dylib"
+        ],
+        "runtime_dependencies": [
+          {
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -31843,7 +31909,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-30T12:24:20Z",
+  "generated_at": "2026-12-30T22:12:32Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
