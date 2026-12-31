@@ -179,6 +179,10 @@ jobs:
           path: ${{ runner.temp }}/keg
           key: ${{ steps.keg.outputs.key }}
 
+      - name: Install the saved keg's other dependencies
+        if: steps.kept.outputs.cache-hit == 'true'
+        run: brew install --only-dependencies --include-test "$FORMULA"
+
       - name: Restore the saved keg
         id: restored
         if: steps.kept.outputs.cache-hit == 'true'
