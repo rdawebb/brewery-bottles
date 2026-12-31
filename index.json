@@ -8263,8 +8263,8 @@
       "cellar": ":any",
       "image": "gitui",
       "rebuild": 0,
-      "revision": 0,
-      "sha256": "db99c9bc109203ff580b9c934bc473e8c93dbc69efa3a4b47b90feb99d7a2d0e",
+      "revision": 1,
+      "sha256": "3843cdf63c3cbc95ee1dcb9b891923c83604bd505c9b92c50f702f9166d2cb55",
       "source_url": "https://github.com/gitui-org/gitui/archive/refs/tags/v0.28.1.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -8275,17 +8275,17 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-51-g386b59f",
+        "homebrew_version": "7.0.24-62-geff6d9c",
         "linkage_files": [
           "bin/gitui"
         ],
         "runtime_dependencies": [
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -8320,10 +8320,10 @@
           {
             "compatibility_version": 1,
             "declared_directly": true,
-            "full_name": "libgit2",
-            "pkg_version": "1.9.7_3",
-            "revision": 3,
-            "version": "1.9.7"
+            "full_name": "libgit2@1.9",
+            "pkg_version": "1.9.8",
+            "revision": 0,
+            "version": "1.9.8"
           }
         ],
         "source_modified_time": 1774394129
@@ -31909,7 +31909,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-30T23:51:30Z",
+  "generated_at": "2026-12-31T00:05:16Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
