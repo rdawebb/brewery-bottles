@@ -5292,8 +5292,8 @@
       "image": "fastfetch",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ad4a1b024f3d95896b1bc30c90915a0d9cdc881796e5f589561eb4446fb591ec",
-      "source_url": "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.73.1.tar.gz",
+      "sha256": "d1b7a01ff48fcbfeec9dfde8d113b1fea7516a44ea266de38070a31b7aae2b9b",
+      "source_url": "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.74.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -5307,7 +5307,7 @@
         },
         "changed_files": [],
         "compiler": "llvm_clang",
-        "homebrew_version": "7.0.21-193-g1a1f9ff",
+        "homebrew_version": "7.0.25-10-g6b62d59",
         "linkage_files": [
           "bin/fastfetch"
         ],
@@ -5321,9 +5321,9 @@
             "version": "0.13.0"
           }
         ],
-        "source_modified_time": 1797689164
+        "source_modified_time": 1798683974
       },
-      "version": "2.73.1"
+      "version": "2.74.0"
     },
     "fastlane": {
       "cellar": ":any",
@@ -32007,7 +32007,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-31T12:31:56Z",
+  "generated_at": "2026-12-31T12:32:38Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
