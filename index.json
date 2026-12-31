@@ -14859,8 +14859,8 @@
       "image": "librist",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "900e151b4be642538faca60f74ea5a6f9acadc22090196bb484781f81f09a111",
-      "source_url": "https://code.videolan.org/rist/librist/-/archive/v0.2.21/librist-v0.2.21.tar.gz",
+      "sha256": "53cf650bc53b4803335dd16dab380b94eb246a7a6c1916c7b4d12b258f1ccf39",
+      "source_url": "https://code.videolan.org/rist/librist/-/archive/v0.2.22/librist-v0.2.22.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -14876,7 +14876,7 @@
           "lib/pkgconfig/librist.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-48-g7dfc431",
+        "homebrew_version": "7.0.25-10-g6b62d59",
         "linkage_files": [
           "bin/rist2rist",
           "bin/ristreceiver",
@@ -14905,7 +14905,7 @@
             "version": "6.3.0"
           },
           {
-            "bottle_rebuild": 0,
+            "bottle_rebuild": 1,
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "ca-certificates",
@@ -14992,14 +14992,14 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           }
         ],
-        "source_modified_time": 1796787406
+        "source_modified_time": 1798649798
       },
-      "version": "0.2.21"
+      "version": "0.2.22"
     },
     "librsvg": {
       "cellar": ":any",
@@ -32007,7 +32007,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-31T12:28:19Z",
+  "generated_at": "2026-12-31T12:28:29Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
