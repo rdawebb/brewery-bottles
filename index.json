@@ -31168,8 +31168,8 @@
       "image": "xctesthtmlreport",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "4cbf74c1b412809a1515883c42fb65a4fcb8310a3260b379f2b07545965b3b13",
-      "source_url": "https://github.com/XCTestHTMLReport/XCTestHTMLReport/archive/refs/tags/v4.0.1.tar.gz",
+      "sha256": "cb08a4eb805948d0878d08fbccfac49cc8d3623b6ba9ebb1de984543f7005056",
+      "source_url": "https://github.com/XCTestHTMLReport/XCTestHTMLReport/archive/refs/tags/v4.1.0.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -31183,12 +31183,12 @@
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-244-ge6713d7",
+        "homebrew_version": "7.0.25-30-g5ca2793",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797305491
+        "source_modified_time": 1798744015
       },
-      "version": "4.0.1"
+      "version": "4.1.0"
     },
     "xorgproto": {
       "cellar": ":any_skip_relocation",
@@ -32007,7 +32007,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-31T13:46:23Z",
+  "generated_at": "2026-12-31T21:58:20Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
