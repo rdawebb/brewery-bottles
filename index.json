@@ -22851,8 +22851,8 @@
       "image": "pipenv",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "348e673da318541d24a353bde868c0e2ca71361a91654524bfe64b1ddee0102a",
-      "source_url": "https://files.pythonhosted.org/packages/e9/a9/9fddd2eb202084f4dc2b840510b55778ea7bda5c073ca667194f778c5588/pipenv-2026.20.1.tar.gz",
+      "sha256": "a3976e7f7e5468fb3919a7405ba71e2a4fe4d7d0fc959e9c26ba2cd057390dd3",
+      "source_url": "https://files.pythonhosted.org/packages/06/18/31ea0833b4646b87c0d8baea2a9891f86b9ed1af7971aaf43274ce39f7c7/pipenv-2026.20.3.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -22960,9 +22960,9 @@
             "version": "3.15.3"
           }
         ],
-        "source_modified_time": 1798604037
+        "source_modified_time": 1798626943
       },
-      "version": "2026.20.1"
+      "version": "2026.20.3"
     },
     "pipx": {
       "cellar": ":any_skip_relocation",
@@ -32007,7 +32007,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-31T13:07:00Z",
+  "generated_at": "2026-12-31T13:23:37Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
