@@ -1122,8 +1122,8 @@
       "image": "atuin",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "817945579cbc8c0a07476a9d2946522cc78c4bb54be6743ad2893b2710a1485e",
-      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/source.tar.gz",
+      "sha256": "4b9560d16ed9c2530a22bcc31a3d6916de977a7624a955b41f8e75a36d5282c4",
+      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/source.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1140,12 +1140,12 @@
           "sh.brew.atuin.service"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.24-62-geff6d9c",
+        "homebrew_version": "7.0.25-10-g6b62d59",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1798625396
+        "source_modified_time": 1798696432
       },
-      "version": "18.30.0"
+      "version": "18.30.1"
     },
     "automake": {
       "cellar": ":any_skip_relocation",
@@ -32007,7 +32007,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-31T12:37:08Z",
+  "generated_at": "2026-12-31T13:07:00Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
