@@ -40,7 +40,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install oras
-        uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2.0.4
+        uses: oras-project/setup-oras@7aaaa39a92a58d993bf61fb110ec1fe52ce4b965 # v2.0.5
 
       # Also gives the core commit the formula data came from, for the setup to check out: a newer core
       # could have bumped a dependency past its bottle, which brew would then build from source
