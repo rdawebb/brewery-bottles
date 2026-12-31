@@ -1,5 +1,5 @@
 {
-  "bottle_count": 352,
+  "bottle_count": 353,
   "bottles": {
     "abseil": {
       "cellar": ":any",
@@ -8535,6 +8535,33 @@
         "source_modified_time": 1797605810
       },
       "version": "2.90.3"
+    },
+    "glow": {
+      "cellar": ":any_skip_relocation",
+      "image": "glow",
+      "rebuild": 0,
+      "revision": 0,
+      "sha256": "28229c0db268e63671e5e6b479f62cd9811cbda0252fa5396f17208abf9cae3a",
+      "source_url": "https://github.com/charmbracelet/glow/archive/refs/tags/v3.1.1.tar.gz",
+      "tab": {
+        "arch": "x86_64",
+        "binary_relocation_files": [],
+        "built_on": {
+          "clt": "16.4.0.0.1.1747106510",
+          "cpu_family": "ivybridge",
+          "os": "Macintosh",
+          "os_version": "macOS 15.8",
+          "preferred_perl": "5.34",
+          "xcode": "26.3"
+        },
+        "changed_files": [],
+        "compiler": "clang",
+        "homebrew_version": "7.0.24-62-geff6d9c",
+        "linkage_files": [],
+        "runtime_dependencies": [],
+        "source_modified_time": 1798513490
+      },
+      "version": "3.1.1"
     },
     "gmp": {
       "cellar": ":any",
@@ -31980,7 +32007,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-31T02:18:53Z",
+  "generated_at": "2026-12-31T02:24:30Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
