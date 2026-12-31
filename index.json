@@ -1122,8 +1122,8 @@
       "image": "atuin",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "063b547442a597527ea4ae4233dfac8c1bcba8ae1676647c371b493858df942d",
-      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz",
+      "sha256": "817945579cbc8c0a07476a9d2946522cc78c4bb54be6743ad2893b2710a1485e",
+      "source_url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/source.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -1133,19 +1133,19 @@
           "os": "Macintosh",
           "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "sh.brew.atuin.plist",
           "sh.brew.atuin.service"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-178-g8818766",
+        "homebrew_version": "7.0.24-62-geff6d9c",
         "linkage_files": [],
         "runtime_dependencies": [],
-        "source_modified_time": 1797564641
+        "source_modified_time": 1798625396
       },
-      "version": "18.29.0"
+      "version": "18.30.0"
     },
     "automake": {
       "cellar": ":any_skip_relocation",
@@ -31980,7 +31980,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2026-12-31T00:28:39Z",
+  "generated_at": "2026-12-31T00:42:18Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
