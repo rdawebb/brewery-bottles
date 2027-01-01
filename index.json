@@ -23077,8 +23077,8 @@
       "image": "pkgconf",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "e6b19bc90faf27ca2262108a609fc1926bc632096b4c797a1578ab7ce1dc68b3",
-      "source_url": "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.11.tar.xz",
+      "sha256": "ab65098a08d0edde238cd119c340b300c3efd036bc824708ea6da2259c120ca1",
+      "source_url": "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.12.tar.xz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [
@@ -23089,15 +23089,15 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [
           "lib/pkgconfig/libpkgconf.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.14-44-g8655ee4",
+        "homebrew_version": "7.0.25-55-g191449d",
         "linkage_files": [
           "bin/bomtool",
           "bin/pccritic",
@@ -23106,9 +23106,9 @@
           "lib/libpkgconf.8.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1794698877
+        "source_modified_time": 1798576458
       },
-      "version": "3.0.11"
+      "version": "3.0.12"
     },
     "pnpm": {
       "cellar": ":any_skip_relocation",
@@ -32007,7 +32007,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2027-01-01T00:27:59Z",
+  "generated_at": "2027-01-01T12:52:57Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
