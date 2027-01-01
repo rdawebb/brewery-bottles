@@ -29363,8 +29363,8 @@
       "image": "tesseract",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "4181a9f1982d59e24a49b8eb1a69bb2d37aab06f5def6b8e06e1592ba4e15771",
-      "source_url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.6.tar.gz",
+      "sha256": "712701d804bf316b857210db5e091255d5987bab75e75c29c185600fab08abf2",
+      "source_url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.7.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -29380,7 +29380,7 @@
           "lib/pkgconfig/tesseract.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-200-gf629e4d",
+        "homebrew_version": "7.0.25-73-g592d81b",
         "linkage_files": [
           "bin/ambiguous_words",
           "bin/classifier_tester",
@@ -29453,9 +29453,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "fontconfig",
-            "pkg_version": "2.18.4",
+            "pkg_version": "2.19.0",
             "revision": 0,
-            "version": "2.18.4"
+            "version": "2.19.0"
           },
           {
             "compatibility_version": 1,
@@ -29477,9 +29477,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "xorgproto",
-            "pkg_version": "2026.1",
+            "pkg_version": "2026.2",
             "revision": 0,
-            "version": "2026.1"
+            "version": "2026.2"
           },
           {
             "bottle_rebuild": 0,
@@ -29620,9 +29620,9 @@
             "compatibility_version": 1,
             "declared_directly": false,
             "full_name": "lz4",
-            "pkg_version": "1.11.1",
+            "pkg_version": "1.12.0",
             "revision": 0,
-            "version": "1.11.1"
+            "version": "1.12.0"
           },
           {
             "compatibility_version": 1,
@@ -29678,9 +29678,9 @@
             "compatibility_version": 1,
             "declared_directly": true,
             "full_name": "libarchive",
-            "pkg_version": "3.8.11",
+            "pkg_version": "3.8.12",
             "revision": 0,
-            "version": "3.8.11"
+            "version": "3.8.12"
           },
           {
             "compatibility_version": 1,
@@ -29717,9 +29717,9 @@
             "version": "1.59.0"
           }
         ],
-        "source_modified_time": 1797705637
+        "source_modified_time": 1798822143
       },
-      "version": "5.5.6"
+      "version": "5.5.7"
     },
     "tilt": {
       "cellar": ":any_skip_relocation",
@@ -32006,7 +32006,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2027-01-01T22:30:17Z",
+  "generated_at": "2027-01-01T22:36:10Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
