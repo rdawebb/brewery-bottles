@@ -379,8 +379,8 @@
       "cellar": ":any",
       "image": "ada-url",
       "rebuild": 0,
-      "revision": 2,
-      "sha256": "7ef8f8abe68e5c860fcdc08464387bed16c3748da6cdf2baddc93cd58581ace3",
+      "revision": 3,
+      "sha256": "128e1040a5a2ee4cdb6314716aaef68b92e4f35f391bb8e611ca97cb72f05d45",
       "source_url": "https://github.com/ada-url/ada/archive/refs/tags/v4.1.1.tar.gz",
       "tab": {
         "arch": "x86_64",
@@ -397,7 +397,7 @@
           "lib/pkgconfig/ada.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.21-200-gf629e4d",
+        "homebrew_version": "7.0.25-106-gd032e38",
         "linkage_files": [
           "bin/adaparse",
           "lib/libada.4.1.1.dylib"
@@ -420,12 +420,12 @@
             "version": "79.1"
           },
           {
-            "compatibility_version": 10,
+            "compatibility_version": 11,
             "declared_directly": true,
             "full_name": "simdutf",
-            "pkg_version": "9.6.0",
+            "pkg_version": "9.7.0",
             "revision": 0,
-            "version": "9.6.0"
+            "version": "9.7.0"
           }
         ],
         "source_modified_time": 1795119570
@@ -32006,7 +32006,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2027-01-02T14:00:37Z",
+  "generated_at": "2027-01-02T14:00:50Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
