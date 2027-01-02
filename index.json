@@ -15322,8 +15322,8 @@
       "image": "libslirp",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "d89004cb8d076fd055f8cd64b3cb307e4de20b19eebcab05a6fa95df0dbf8d3f",
-      "source_url": "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.9/libslirp-v4.9.9.tar.gz",
+      "sha256": "a0bec6b4ce330c207ba4d5fa27343d3aa50deb0d9d8df14f0a54bd3a59c85fe7",
+      "source_url": "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.10/libslirp-v4.9.10.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -15339,7 +15339,7 @@
           "lib/pkgconfig/slirp.pc"
         ],
         "compiler": "clang",
-        "homebrew_version": "7.0.22-48-g7dfc431",
+        "homebrew_version": "7.0.25-106-gd032e38",
         "linkage_files": [
           "lib/libslirp.0.dylib"
         ],
@@ -15385,9 +15385,9 @@
             "version": "2.90.3"
           }
         ],
-        "source_modified_time": 1797970626
+        "source_modified_time": 1798849545
       },
-      "version": "4.9.9"
+      "version": "4.9.10"
     },
     "libsodium": {
       "cellar": ":any",
@@ -32006,7 +32006,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2027-01-01T22:36:10Z",
+  "generated_at": "2027-01-02T11:37:29Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
