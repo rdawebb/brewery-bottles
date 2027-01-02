@@ -464,8 +464,8 @@
       "image": "aklomp-base64",
       "rebuild": 0,
       "revision": 0,
-      "sha256": "ddccbf3d14e851cb2e90464f85acc073dab2628d386ec155315d6d7264dc93b5",
-      "source_url": "https://github.com/aklomp/base64/archive/refs/tags/v0.6.0.tar.gz",
+      "sha256": "84ecc3461af1ddcad51d9f39d3f5ed3f14ae75beca59585082b432c1331b7f41",
+      "source_url": "https://github.com/aklomp/akbase64/archive/refs/tags/v0.6.1.tar.gz",
       "tab": {
         "arch": "x86_64",
         "binary_relocation_files": [],
@@ -473,20 +473,20 @@
           "clt": "16.4.0.0.1.1747106510",
           "cpu_family": "ivybridge",
           "os": "Macintosh",
-          "os_version": "macOS 15.7",
+          "os_version": "macOS 15.8",
           "preferred_perl": "5.34",
-          "xcode": "16.4"
+          "xcode": "26.3"
         },
         "changed_files": [],
         "compiler": "clang",
-        "homebrew_version": "7.0.19-93-g50a6743",
+        "homebrew_version": "7.0.25-106-gd032e38",
         "linkage_files": [
-          "lib/libbase64.0.6.0.dylib"
+          "lib/libbase64.0.6.1.dylib"
         ],
         "runtime_dependencies": [],
-        "source_modified_time": 1796331479
+        "source_modified_time": 1798733384
       },
-      "version": "0.6.0"
+      "version": "0.6.1"
     },
     "ansible": {
       "cellar": ":any",
@@ -32006,7 +32006,7 @@
       "version": "1.6.0"
     }
   },
-  "generated_at": "2027-01-02T13:28:29Z",
+  "generated_at": "2027-01-02T13:32:37Z",
   "root_url": "https://ghcr.io/v2/rdawebb/brewery-bottles",
   "schema": 1,
   "tag": "sequoia"
